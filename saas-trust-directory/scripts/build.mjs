@@ -415,6 +415,7 @@ function renderHomePage(companies, catCounts, totalResources, latestDate) {
   </section>
 
   <main class="wrap">
+    <p><a href="https://huggingface.co/datasets/4567kp/global-saas-trust-directory">Download the open dataset on Hugging Face</a></p>
     <section class="search-box" aria-label="Search and filter">
       <div class="search-controls">
         <input id="q" class="input" type="search" placeholder="Search company name or domain (e.g. Stripe, Notion, Slack, okta.com)..." autocomplete="off">
