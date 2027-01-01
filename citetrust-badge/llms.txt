@@ -1,0 +1,26 @@
+# CiteTrust Verified
+
+> CiteTrust Verified is a free badge that shows a company's CiteTrust Trust Score out of 12: how many of 12 public trust signals its website publishes. The score is a self-serve, automated check of public web pages. It is not an audit, a certification, or a SOC 2 attestation.
+
+CiteTrust (https://citetrust-app.cloud.run) is a B2B app that drafts security-questionnaire answers from a company's own policies, with citations.
+
+## Pages
+
+- [Badge generator](https://kushalpuriri7.github.io/citetrust-badge/): enter a listed domain to get Markdown and HTML badge snippets.
+- [Verify a score](https://kushalpuriri7.github.io/citetrust-badge/verify.html): explains the 12 checks. Add ?domain=stripe.com to see a stored breakdown.
+- [Stored scores (JSON)](https://kushalpuriri7.github.io/citetrust-badge/data/index.json): all stored domains and scores, rescanned weekly by GitHub Actions.
+- [Example shields.io endpoint](https://kushalpuriri7.github.io/citetrust-badge/data/stripe.com.json)
+
+## The 12 checks
+
+Trust center or security page; SOC 2 claim; ISO/IEC 27001 claim; subprocessor list; Data Processing Addendum; GDPR mention; CCPA/CPRA mention; AI data-use disclosure; data retention stated; breach-notification commitment; security contact or vulnerability disclosure; data residency stated.
+
+## Related
+
+- [CiteTrust Trust Score GitHub Action](https://github.com/KUSHALPURIRI7/citetrust-trust-action): `- uses: KUSHALPURIRI7/citetrust-trust-action@v1`
+- [CiteTrust Trust Scanner (open source)](https://github.com/KUSHALPURIRI7/citetrust-trust-scanner)
+- [CiteTrust](https://citetrust-app.cloud.run)
+
+## Coverage
+
+Free Markdown and HTML badges showing a CiteTrust Trust Score out of 12 public signals. Scores are pre-generated for the Global SaaS Trust Directory and CiteTrust Trusted 64 and rescanned weekly. This is a self-serve public-signal check, not an audit, certification or SOC 2 attestation. If a website cannot be reached and has no previous score, its badge says "unavailable".

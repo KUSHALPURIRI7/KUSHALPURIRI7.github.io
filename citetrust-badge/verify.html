@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verify a CiteTrust Trust Score | CiteTrust Verified</title>
+<meta name="description" content="See how a CiteTrust Trust Score was calculated: the 12 public trust signals checked, with evidence. A self-serve public-signal check, not an audit, certification or SOC 2 attestation.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CiteTrust Verified">
+<meta property="og:title" content="Verify a CiteTrust Trust Score">
+<meta property="og:description" content="The 12 public trust signals behind every CiteTrust Trust Score badge. Self-serve check, not an audit or certification.">
+<meta property="og:image" content="https://kushalpuriri7.github.io/citetrust-badge/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://kushalpuriri7.github.io/citetrust-badge/verify.html">
+</head>
+<body>
+<header class="top"><div class="wrap nav"><a class="brand" href="./"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.4 9.4-8 11-4.6-1.6-8-6-8-11V5l8-3z" fill="#22d3ee"/><path d="M8 12.2l2.6 2.6L16.2 9" stroke="#071a33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>CiteTrust Verified</a><nav><a href="./#generate">Get a badge</a><a href="./#checks">The 12 checks</a><a href="./verify.html">Verify a score</a><a href="https://github.com/KUSHALPURIRI7/citetrust-trust-action">GitHub Action</a><a href="https://citetrust-app.cloud.run">CiteTrust</a></nav></div></header>
+<section class="hero" style="padding:40px 0"><div class="wrap">
+<div class="pill">Verification · Self-serve public-signal check</div>
+<h1 style="font-size:clamp(2rem,4vw,3rem)">Verify a CiteTrust Trust Score</h1>
+<p class="lead">Every CiteTrust Trust Score badge links here, so anyone can see which public signals were found and when.</p>
+</div></section>
+<section><div class="wrap">
+<div id="verify"></div>
+<div id="checks-explainer">
+<h2>How a score is calculated</h2>
+<p class="sub">The open-source <a href="https://github.com/KUSHALPURIRI7/citetrust-trust-scanner">CiteTrust Trust Scanner</a> reads a company's public pages (home page, privacy policy, security or trust pages, subprocessor list and security.txt), respecting robots.txt. It awards 1 point for each signal it finds, for a maximum of 12.</p>
+<div class="grid">
+<div class="check"><span class="n">1</span><b>Trust center or security page</b></div>
+<div class="check"><span class="n">2</span><b>SOC 2 claim</b></div>
+<div class="check"><span class="n">3</span><b>ISO/IEC 27001 claim</b></div>
+<div class="check"><span class="n">4</span><b>Subprocessor list</b></div>
+<div class="check"><span class="n">5</span><b>Data Processing Addendum (DPA)</b></div>
+<div class="check"><span class="n">6</span><b>GDPR mention</b></div>
+<div class="check"><span class="n">7</span><b>CCPA/CPRA mention</b></div>
+<div class="check"><span class="n">8</span><b>AI data-use disclosure</b></div>
+<div class="check"><span class="n">9</span><b>Data retention stated</b></div>
+<div class="check"><span class="n">10</span><b>Breach-notification commitment</b></div>
+<div class="check"><span class="n">11</span><b>Security contact or vulnerability disclosure</b></div>
+<div class="check"><span class="n">12</span><b>Data residency stated</b></div>
+</div>
+<div class="notice"><strong>What this is not.</strong> A CiteTrust Trust Score is a self-serve, automated check of public web pages. It is <strong>not</strong> an audit, a certification, a penetration test, a legal opinion or a SOC 2 attestation. Where a SOC 2 or ISO 27001 check passes, that only means the company publicly says so on its own website. Scores can change when a website changes, and listed domains are rescanned weekly. To check any domain yourself, run <code>npx github:KUSHALPURIRI7/citetrust-trust-scanner example.com</code>.</div>
+<p style="margin-top:18px">Add <code>?domain=example.com</code> to this page's address to look up a stored score, or <a href="./#generate">generate a badge</a>.</p>
+</div>
+</div></section>
+<section style="padding-top:0"><div class="wrap"><div class="cta">
+<h2>Turn your policies into security answers</h2>
+<p>CiteTrust drafts security-questionnaire answers from your company's own policies, with citations, and helps you publish a public trust page.</p>
+<a class="btn" href="https://citetrust-app.cloud.run">Try CiteTrust free</a>
+</div></div></section>
+<footer><div class="wrap"><p><strong>CiteTrust Verified</strong> is a free, self-serve badge from <a href="https://citetrust-app.cloud.run">CiteTrust</a>. Scores are automated checks of public web pages. They are not an audit, a certification, or a SOC 2 attestation.</p><p>Built by Kushal Puri, founder of CiteTrust. <a href="https://github.com/KUSHALPURIRI7/citetrust-trust-scanner">Trust Scanner</a> · <a href="https://github.com/KUSHALPURIRI7/citetrust-trust-action">Trust Score Action</a> · <a href="./llms.txt">llms.txt</a></p></div></footer>
+<script src="app.js" defer></script>
+</body>
+</html>

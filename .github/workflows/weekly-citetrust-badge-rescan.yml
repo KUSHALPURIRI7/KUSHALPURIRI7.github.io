@@ -1,0 +1,40 @@
+name: Weekly CiteTrust badge rescan
+
+on:
+  schedule:
+    - cron: "23 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: citetrust-badge-rescan
+  cancel-in-progress: false
+
+jobs:
+  rescan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Rescan badge domains
+        run: node citetrust-badge/scripts/rescan.mjs --concurrency 24
+      - name: Commit updated badges
+        run: |
+          git config user.name "Kushal Puri"
+          git config user.email "KUSHALPURIRI7@users.noreply.github.com"
+          git add citetrust-badge/data citetrust-badge/badges citetrust-badge/sitemap.xml
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Weekly CiteTrust badge rescan"
+            for attempt in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              sleep 10
+            done
+            exit 1
+          fi

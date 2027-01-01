@@ -12,6 +12,8 @@ Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.
 
 ## CiteTrust and related resources
 
+- [CiteTrust Verified trust badge](https://kushalpuriri7.github.io/citetrust-badge/): Free badge generator for a Trust Score based on 12 public signals. A self-serve check, not an audit, certification or SOC 2 attestation. [GitHub Action](https://github.com/KUSHALPURIRI7/citetrust-trust-action).
+
 - [CiteTrust web app](https://citetrust-app.cloud.run): The CiteTrust product.
 - [About CiteTrust (facts hub and FAQ)](https://kushalpuriri7.github.io/citetrust-press/about/): Canonical facts: definition, features, pricing, founder and FAQ.
 - [CiteTrust comparisons](https://kushalpuriri7.github.io/citetrust-press/compare/): Fair comparisons with Vanta, Drata, Conveyor, Loopio and SafeBase, and a guide to questionnaire tools for startups.

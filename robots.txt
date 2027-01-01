@@ -64,3 +64,4 @@ Sitemap: https://kushalpuriri7.github.io/dpdp-penalty-calculator/sitemap.xml
 Sitemap: https://kushalpuriri7.github.io/citetrust-chrome-extension/sitemap.xml
 Sitemap: https://kushalpuriri7.github.io/security-policy-templates/sitemap.xml
 Sitemap: https://kushalpuriri7.github.io/citetrust-trusted-100/sitemap.xml
+Sitemap: https://kushalpuriri7.github.io/citetrust-badge/sitemap.xml
