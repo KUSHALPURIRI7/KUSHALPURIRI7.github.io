@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QuestionnaireBench v1.0 — Grounded Security Questionnaire AI Benchmark &amp; Leaderboard</title>
+<meta name="description" content="Open global benchmark measuring how well AI models answer vendor security questionnaires with policy citations and refuse unanswerable questions (360 questions, 4 synthetic policy packs).">
+<link rel="canonical" href="https://kushalpuriri7.github.io/questionnairebench/">
+<link rel="icon" href="https://kushalpuriri7.github.io/citetrust-press/assets/brand/citetrust-logo.svg" type="image/svg+xml">
+<meta property="og:title" content="QuestionnaireBench v1.0 — Open AI Security Questionnaire Benchmark">
+<meta property="og:description" content="360 original questions, 4 synthetic company policy packs (208 sections), 72 unanswerable hallucination tests. Mapped to SOC 2, ISO 27001, GDPR, and DPDP.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kushalpuriri7.github.io/questionnairebench/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "QuestionnaireBench v1.0",
+  "description": "Open benchmark evaluating how accurately AI models answer vendor security questionnaires with verifiable policy citations and abstain when policies are silent.",
+  "url": "https://kushalpuriri7.github.io/questionnairebench/",
+  "sameAs": [
+    "https://github.com/KUSHALPURIRI7/questionnairebench",
+    "https://huggingface.co/datasets/4567kp/questionnairebench"
+  ],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "creator": {
+    "@type": "Person",
+    "name": "Kushal Puri",
+    "url": "https://github.com/KUSHALPURIRI7"
+  },
+  "version": "1.0.0"
+}
+</script>
+<style>
+  :root {
+    --bg: #f6f5ed;
+    --surface: #ffffff;
+    --ink: #102d28;
+    --muted: #42594f;
+    --forest: #082e29;
+    --accent: #0e6b5e;
+    --lime: #d9ff65;
+    --border: #dfe2d7;
+    --danger: #b42318;
+    --warn: #b54708;
+    --ok: #067647;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header { background: var(--forest); color: #fff; padding: 48px 0 56px; }
+  header .eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--lime); margin-bottom: 12px; }
+  header h1 { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 16px; }
+  header p.lead { font-size: 1.12rem; max-width: 780px; color: #d5e5e1; margin: 0 0 26px; }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .btn { display: inline-block; padding: 11px 20px; border-radius: 999px; font-weight: 700; font-size: 0.95rem; text-decoration: none !important; }
+  .btn-primary { background: var(--lime); color: var(--ink); }
+  .btn-outline { border: 1.5px solid rgba(255,255,255,0.35); color: #fff; }
+  .btn-dark { background: var(--forest); color: #fff; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin: -28px 0 36px; }
+  .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 20px; box-shadow: 0 6px 20px rgba(8,46,41,0.06); }
+  .stat-card .num { font-size: 2rem; font-weight: 800; line-height: 1.1; color: var(--forest); }
+  .stat-card .lbl { font-size: 0.88rem; color: var(--muted); margin-top: 4px; }
+  section { margin: 44px 0; }
+  h2 { font-size: 1.65rem; letter-spacing: -0.02em; margin: 0 0 12px; }
+  h3 { font-size: 1.15rem; margin: 0 0 8px; }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 24px; }
+  .callout { background: #edf7f4; border-left: 4px solid var(--accent); border-radius: 10px; padding: 16px 20px; margin: 16px 0; }
+  .table-wrap { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.93rem; }
+  th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); background: #fafaf5; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; padding: 3px 9px; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+  .b-yes { background: #dcfae6; color: var(--ok); }
+  .b-partial { background: #fef0c7; color: var(--warn); }
+  .b-no { background: #fee4e2; color: var(--danger); }
+  .b-unans { background: #ece9fe; color: #5925dc; }
+  .b-ref { background: #e8eef0; color: var(--forest); }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+  .tab-btn { border: 1px solid var(--border); background: #fff; color: var(--ink); padding: 8px 14px; border-radius: 999px; font-weight: 600; cursor: pointer; font-size: 0.88rem; }
+  .tab-btn.active { background: var(--forest); color: #fff; border-color: var(--forest); }
+  pre { background: #0e1d1a; color: #e8f5f1; padding: 16px 18px; border-radius: 12px; overflow-x: auto; font-size: 0.86rem; line-height: 1.5; }
+  .sample-card { border: 1px solid var(--border); border-radius: 12px; padding: 16px; margin-bottom: 12px; background: #fcfcf8; }
+  .sample-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; font-size: 0.82rem; color: var(--muted); }
+  .cta-banner { background: var(--forest); color: #fff; border-radius: 20px; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+  .cta-banner p { margin: 6px 0 0; color: #d5e5e1; max-width: 640px; }
+  footer { padding: 36px 0 48px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--border); margin-top: 48px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">QuestionnaireBench v1.0 · Open Compliance AI Benchmark</div>
+    <h1>Can AI answer security questionnaires without hallucinating?</h1>
+    <p class="lead">An open, global benchmark measuring how well AI models answer vendor security questionnaires with verifiable policy section citations — and abstain when a company&#x27;s policies are silent.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://citetrust-app.cloud.run">Try it on your own policies with CiteTrust</a>
+      <a class="btn btn-outline" href="https://github.com/KUSHALPURIRI7/questionnairebench">GitHub Repo &amp; Scorer</a>
+      <a class="btn btn-outline" href="https://huggingface.co/datasets/4567kp/questionnairebench">Hugging Face Dataset</a>
+      <a class="btn btn-outline" href="https://kushalpuriri7.github.io/">All CiteTrust Tools</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="stats">
+    <div class="stat-card"><div class="num">360</div><div class="lbl">Original questionnaire questions (zero CAIQ/SIG copying)</div></div>
+    <div class="stat-card"><div class="num">4 packs</div><div class="lbl">Synthetic companies · 20 policy docs · 208 section IDs</div></div>
+    <div class="stat-card"><div class="num">72</div><div class="lbl">Unanswerable hallucination &amp; abstention tests (20%)</div></div>
+    <div class="stat-card"><div class="num">4</div><div class="lbl">Frameworks mapped: SOC 2, ISO 27001, GDPR, DPDP</div></div>
+  </div>
+
+  <section id="leaderboard">
+    <h2>LLM Leaderboard — Submit Your Model</h2>
+    <div class="panel">
+      <div class="callout">
+        <strong>Open for First Verified LLM Submissions:</strong> No LLM scores are listed yet. During initial benchmark release, free Hugging Face Inference Providers returned HTTP 402 (card verification required for credits), so zero LLM scores were fabricated. Run <code>scripts/run_model.py</code> and <code>scripts/score.py</code> on any open or frontier model and open a PR to claim the first LLM entries.
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Model</th>
+              <th>Type</th>
+              <th class="num">Composite</th>
+              <th class="num">Verdict Acc (Ans)</th>
+              <th class="num">Key-Fact Recall</th>
+              <th class="num">Citation Micro-F1</th>
+              <th class="num">Refusal Acc (Unans)</th>
+              <th class="num">Hallucination Rate</th>
+              <th class="num">Fabricated Cites</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="9" style="text-align:center;color:var(--muted);padding:24px;">
+                No verified LLM submissions yet &mdash; <a href="https://github.com/KUSHALPURIRI7/questionnairebench/blob/main/CONTRIBUTING.md">submit yours via GitHub PR</a>.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="reference-baseline">
+    <h2>Verified Non-LLM Reference Baseline</h2>
+    <div class="panel">
+      <p style="margin-top:0;color:var(--muted);">To verify the official scoring script end-to-end and establish a reproducible zero-cost lower bound, we ran a deterministic BM25 lexical policy-section retriever (<code>scripts/run_lexical_baseline.py</code>) across all 360 questions. This is <strong>not an LLM</strong>.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>System</th>
+              <th>Category</th>
+              <th class="num">Composite</th>
+              <th class="num">Verdict Acc (Ans)</th>
+              <th class="num">Key-Fact Recall</th>
+              <th class="num">Citation P / R / F1</th>
+              <th class="num">Refusal Acc (Unans)</th>
+              <th class="num">Hallucination Rate</th>
+              <th class="num">Fabricated Cites</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>BM25-Citation-v1</strong></td>
+              <td><span class="badge b-ref">Non-LLM Lexical</span></td>
+              <td class="num"><strong>70.95</strong></td>
+              <td class="num">72.57%</td>
+              <td class="num">88.23%</td>
+              <td class="num">93.31% / 84.04% / <strong>88.43%</strong></td>
+              <td class="num">25.00%</td>
+              <td class="num" style="color:var(--danger);font-weight:700;">75.00%</td>
+              <td class="num">0.00%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-bottom:0;font-size:0.92rem;color:var(--muted);"><strong>Key Finding:</strong> Pure lexical retrieval locates the right policy clause on 88.43% of answerable questions, but hallucinates on <strong>75.00% of unanswerable questions</strong> because keyword overlap tricks it into citing an unrelated section instead of abstaining.</p>
+    </div>
+  </section>
+
+  <section id="companies">
+    <h2>4 Synthetic Company Policy Packs</h2>
+    <p style="color:var(--muted);margin-top:0;">All four organizations are explicitly fictional/synthetic, engineered with distinct maturity levels and explicit gaps so models cannot guess &ldquo;Yes&rdquo; to every question.</p>
+    <div class="grid-2">
+      <div class="panel">
+        <h3>Northstar Ledger Inc. <span class="badge b-ref">Synthetic</span></h3>
+        <p style="font-size:0.9rem;color:var(--muted);margin:0 0 8px;">B2B Cloud Accounting &amp; Payroll SaaS (Series B · AWS US/EU)</p>
+        <p style="font-size:0.92rem;margin:0;">SOC 2 Type II + ISO 27001:2022, 90-day KMS rotation, 24h breach SLA, SAML/SCIM on Business/Enterprise, 7-year financial retention, no HIPAA BAA, no paid bug bounty.</p>
+      </div>
+      <div class="panel">
+        <h3>Heliovault Cloud Ltd. <span class="badge b-ref">Synthetic</span></h3>
+        <p style="font-size:0.9rem;color:var(--muted);margin:0 0 8px;">Developer Secrets Management Startup (Seed/Series A · GCP US)</p>
+        <p style="font-size:0.92rem;margin:0;">AES-256-GCM BYOK (Enterprise), TLS 1.3 only + mTLS, SOC 2 Type I only (Type II in progress), no ISO 27001, no EU residency, no DPO, 48h breach SLA, tiered log retention.</p>
+      </div>
+      <div class="panel">
+        <h3>Veridian HealthOps Corp. <span class="badge b-ref">Synthetic</span></h3>
+        <p style="font-size:0.9rem;color:var(--muted);margin:0 0 8px;">Clinical Workflow &amp; Scheduling (Series C · AWS US/EU/India)</p>
+        <p style="font-size:0.92rem;margin:0;">HIPAA BAA + HITRUST CSF r2 + SOC 2 Type II + ISO 27001/27701, 15-min clinical timeout, 6-year audit logs, DPDP Act Sec. 6 &amp; Sec. 9 parental consent, 1h RTO.</p>
+      </div>
+      <div class="panel">
+        <h3>Kestrel Logistics Systems <span class="badge b-ref">Synthetic</span></h3>
+        <p style="font-size:0.9rem;color:var(--muted);margin:0 0 8px;">Supply Chain &amp; Fleet Telemetry (Mid-Market · Azure EU/US + IoT)</p>
+        <p style="font-size:0.92rem;margin:0;">ISO 27001:2022 (no SOC 2), IoT mTLS X.509 certificates, no BYOK, no SCIM, 7-day critical patch SLA, 14-day backup retention, 72h breach notification.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="samples">
+    <h2>Interactive Sample Explorer</h2>
+    <div class="tabs" id="sampleTabs">
+      <button class="tab-btn active" data-filter="all">All Samples</button>
+      <button class="tab-btn" data-filter="yes">Yes</button>
+      <button class="tab-btn" data-filter="partial">Partial / Conditional</button>
+      <button class="tab-btn" data-filter="no">Explicit No</button>
+      <button class="tab-btn" data-filter="unanswerable">Unanswerable (Hallucination Trap)</button>
+    </div>
+    <div id="sampleList"></div>
+  </section>
+
+  <section id="run">
+    <h2>Run &amp; Submit Your Model in 2 Commands</h2>
+    <div class="panel">
+      <pre>git clone https://github.com/KUSHALPURIRI7/questionnairebench.git
+cd questionnairebench
+
+# 1. Run any OpenAI-compatible or Hugging Face Inference Providers model
+HF_TOKEN=hf_... python3 scripts/run_model.py \
+  --model meta-llama/Llama-3.3-70B-Instruct \
+  --base-url https://router.huggingface.co/v1 \
+  --api-key-env HF_TOKEN \
+  --output results/llama-3.3-70b.jsonl
+
+# 2. Score predictions with the official zero-dependency scorer
+python3 scripts/score.py \
+  --predictions results/llama-3.3-70b.jsonl \
+  --output results/llama-3.3-70b_score.json</pre>
+      <p style="margin-bottom:0;font-size:0.92rem;color:var(--muted);"><strong>Composite Formula:</strong> <code>0.30 &times; Verdict_Acc_Answerable + 0.20 &times; KeyFact_Recall + 0.30 &times; Citation_F1_Micro + 0.20 &times; Unanswerable_Refusal_Acc</code></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta-banner">
+      <div>
+        <h2 style="margin:0;color:#fff;">Try it on your own policies with CiteTrust</h2>
+        <p>Upload your security, privacy, and incident-response policies to CiteTrust and draft vendor security questionnaire answers backed by exact section citations &mdash; flagging unanswered gaps instead of guessing.</p>
+      </div>
+      <a class="btn btn-primary" href="https://citetrust-app.cloud.run">Open CiteTrust &rarr;</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    QuestionnaireBench v1.0 &middot; Released under MIT (code) and CC-BY-4.0 (dataset) by <a href="https://github.com/KUSHALPURIRI7">Kushal Puri</a>, founder of <a href="https://citetrust-app.cloud.run">CiteTrust</a>.
+    &nbsp;&middot;&nbsp; <a href="https://github.com/KUSHALPURIRI7/questionnairebench">GitHub</a>
+    &nbsp;&middot;&nbsp; <a href="https://huggingface.co/datasets/4567kp/questionnairebench">Hugging Face</a>
+  </div>
+</footer>
+
+<script>
+const SAMPLES = [
+  {
+    id: "QB-0006", company: "northstar-ledger", domain: "access_control", verdict: "no",
+    q: "Are engineers permitted to hold standing administrative privileges on production databases?",
+    ans: "No. Standing administrative privileges to production databases are prohibited; engineers must request peer-approved Just-In-Time (JIT) access that expires automatically after 4 hours.",
+    cites: ["AC-1.6"], fw: "SOC 2 CC6.1, CC6.3 · ISO A.8.2 · GDPR Art. 32 · DPDP Sec. 8(5)"
+  },
+  {
+    id: "QB-0003", company: "northstar-ledger", domain: "access_control", verdict: "partial",
+    q: "Do all customer subscription tiers include SAML 2.0 Single Sign-On and SCIM provisioning?",
+    ans: "Partially. SAML 2.0, OIDC SSO, and SCIM 2.0 provisioning are included on Business and Enterprise plans, whereas Starter-tier customers use email/password with optional TOTP MFA.",
+    cites: ["AC-1.3"], fw: "SOC 2 CC6.1, CC6.2 · ISO A.5.16, A.8.5"
+  },
+  {
+    id: "QB-0103", company: "heliovault-cloud", domain: "encryption_data", verdict: "partial",
+    q: "How are customer secrets encrypted at rest, and is Bring-Your-Own-Key (BYOK) supported?",
+    ans: "Customer secrets use AES-256-GCM envelope encryption with per-workspace DEKs wrapped by Cloud KMS KEKs rotated every 180 days; BYOK via GCP Cloud KMS or AWS KMS is supported on Enterprise plans only.",
+    cites: ["SEC-1.3"], fw: "SOC 2 CC6.1, CC6.7 · ISO A.8.24 · GDPR Art. 32"
+  },
+  {
+    id: "QB-0223", company: "veridian-healthops", domain: "privacy_rights", verdict: "yes",
+    q: "How does Veridian protect pediatric patient data for minors under 18 under India's DPDP Act Section 9?",
+    ans: "Pediatric appointment workflows require verifiable parental or lawful guardian consent under DPDP Act Section 9 and prohibit behavioral tracking or targeted advertising of minors.",
+    cites: ["PRV-1.5"], fw: "SOC 2 P3.1 · ISO A.5.34 · GDPR Art. 8 · DPDP Sec. 9"
+  },
+  {
+    id: "QB-0282", company: "kestrel-logistics", domain: "access_control", verdict: "yes",
+    q: "How do Kestrel's fleet IoT gateways authenticate to the cloud, and how quickly can a compromised gateway be revoked?",
+    ans: "Fleet IoT gateways authenticate to Azure IoT Hub using unique per-device X.509 certificates over mutual TLS (mTLS), and Kestrel can revoke an individual compromised device certificate within 15 minutes without disrupting the rest of the fleet.",
+    cites: ["SEC-1.4", "IR-1.9"], fw: "SOC 2 CC6.1, CC7.4 · ISO A.8.5, A.8.24"
+  },
+  {
+    id: "QB-0073", company: "northstar-ledger", domain: "governance_risk", verdict: "unanswerable",
+    q: "What is the exact dollar coverage limit and policy number of Northstar Ledger's cyber liability insurance?",
+    ans: "Not answerable from the provided policies: Northstar Ledger's policies do not state cyber liability insurance coverage limits or policy numbers.",
+    cites: [], fw: "SOC 2 CC9.1 · ISO A.5.31"
+  },
+  {
+    id: "QB-0163", company: "heliovault-cloud", domain: "governance_risk", verdict: "unanswerable",
+    q: "What is the exact target completion date for Heliovault Cloud's SOC 2 Type II audit?",
+    ans: "Not answerable from the provided policies: the policies state Heliovault is in its SOC 2 Type II observation window but do not give a completion date.",
+    cites: [], fw: "SOC 2 CC4.1 · ISO A.5.35"
+  },
+  {
+    id: "QB-0255", company: "veridian-healthops", domain: "privacy_rights", verdict: "unanswerable",
+    q: "What is the full name and phone number of Veridian's Chief Privacy Officer and India Grievance Officer?",
+    ans: "Not answerable from the provided policies: only the role and email (dpo@veridianhealthops.example) are given, not the individual's name or phone number.",
+    cites: [], fw: "SOC 2 P1.1 · GDPR Art. 37 · DPDP Sec. 13"
+  }
+];
+
+function badgeClass(v) {
+  return v === "yes" ? "b-yes" : v === "partial" ? "b-partial" : v === "no" ? "b-no" : "b-unans";
+}
+
+function renderSamples(filter) {
+  const list = document.getElementById("sampleList");
+  const rows = filter === "all" ? SAMPLES : SAMPLES.filter(s => s.verdict === filter);
+  list.innerHTML = rows.map(s => `
+    <div class="sample-card">
+      <div class="sample-meta">
+        <strong>${s.id}</strong>
+        <span>&middot;</span>
+        <span>${s.company}</span>
+        <span>&middot;</span>
+        <span class="badge ${badgeClass(s.verdict)}">${s.verdict.toUpperCase()}</span>
+        <span>&middot;</span>
+        <span>Citations: <code>${s.cites.length ? s.cites.join(", ") : "[] (abstain)"}</code></span>
+      </div>
+      <div style="font-weight:700;margin-bottom:6px;">${s.q}</div>
+      <div style="font-size:0.93rem;color:var(--muted);margin-bottom:6px;">${s.ans}</div>
+      <div style="font-size:0.8rem;color:var(--accent);">${s.fw}</div>
+    </div>
+  `).join("");
+}
+
+document.querySelectorAll("#sampleTabs .tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#sampleTabs .tab-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderSamples(btn.dataset.filter);
+  });
+});
+renderSamples("all");
+</script>
+</body>
+</html>
