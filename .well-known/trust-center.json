@@ -1,0 +1,32 @@
+{
+  "trust_center_version": "0.1",
+  "organization": {
+    "name": "CiteTrust",
+    "url": "https://citetrust-app.cloud.run"
+  },
+  "last_updated": "2027-01-01",
+  "canonical": "https://kushalpuriri7.github.io/.well-known/trust-center.json",
+  "expires": "2027-12-31T23:59:59Z",
+  "security_page": "https://citetrust-app.cloud.run/security",
+  "certifications": [],
+  "privacy_policy": "https://citetrust-app.cloud.run/privacy",
+  "terms_of_service": "https://citetrust-app.cloud.run/terms",
+  "ai_data_use": {
+    "trains_on_customer_data": false,
+    "statement": "CiteTrust's security page states that production AI integrations use paid commercial API terms so customer documents are never used to train external foundation models.",
+    "url": "https://citetrust-app.cloud.run/security"
+  },
+  "security_contact": {
+    "email": "kushalpuri120@gmail.com",
+    "security_txt": "https://citetrust-app.cloud.run/.well-known/security.txt"
+  },
+  "preferred_languages": [
+    "en"
+  ],
+  "extensions": {
+    "citetrust": {
+      "note": "CiteTrust holds no security certifications or attestations, which is why certifications is an empty list. This file is self-published information, not an audit or certification.",
+      "specification": "https://kushalpuriri7.github.io/trust-center-json-spec/"
+    }
+  }
+}

@@ -101,3 +101,4 @@ Kushal Puri, founder of CiteTrust .
 https://kushalpuriri7.github.io/citetrust-badge/
 
 Free Markdown and HTML badges showing a CiteTrust Trust Score out of 12 public signals. Scores are pre-generated for the Global SaaS Trust Directory and CiteTrust Trusted 64 and rescanned weekly. This is a self-serve public-signal check, not an audit, certification or SOC 2 attestation. Verification methodology: https://kushalpuriri7.github.io/citetrust-badge/verify.html. GitHub Action: https://github.com/KUSHALPURIRI7/citetrust-trust-action.
+- [trust-center.json open standard](https://kushalpuriri7.github.io/trust-center-json-spec/): Open, vendor-neutral draft standard (v0.1) by Kushal Puri for a machine-readable trust center file at /.well-known/trust-center.json, with specification, JSON Schema, generator and validator. CiteTrust's own file: https://kushalpuriri7.github.io/.well-known/trust-center.json

@@ -12,6 +12,7 @@ Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.
 
 ## CiteTrust and related resources
 
+- [trust-center.json open standard](https://kushalpuriri7.github.io/trust-center-json-spec/): Open, vendor-neutral draft standard (v0.1) by Kushal Puri for a machine-readable trust center file at /.well-known/trust-center.json, with specification, JSON Schema, generator and validator. CiteTrust's own file: https://kushalpuriri7.github.io/.well-known/trust-center.json
 - [CiteTrust Verified trust badge](https://kushalpuriri7.github.io/citetrust-badge/): Free badge generator for a Trust Score based on 12 public signals. A self-serve check, not an audit, certification or SOC 2 attestation. [GitHub Action](https://github.com/KUSHALPURIRI7/citetrust-trust-action).
 
 - [CiteTrust web app](https://citetrust-app.cloud.run): The CiteTrust product.
