@@ -22,6 +22,8 @@ Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.
 - [Global SaaS Trust Readiness Report 2027](https://kushalpuriri7.github.io/global-saas-trust-report-2027/): Benchmark of 137 global B2B SaaS companies against 12 public trust signals.
 - [India DPDP Readiness Report 2027](https://kushalpuriri7.github.io/india-dpdp-readiness-report-2027/): Benchmark of 85 Indian startup privacy policies against the DPDP Act 2023 and DPDP Rules 2025.
 - [Trust Center Kit (live demo)](https://kushalpuriri7.github.io/trust-center-kit/): Open-source template to launch a public trust center on GitHub Pages; the demo shows a fictional company.
+- [Vendor Security Questionnaire Builder](https://kushalpuriri7.github.io/vendor-questionnaire-builder/): Free builder for buyers: create a vendor security questionnaire from Lite or Standard presets, add DPDP/GDPR privacy or AI data-use questions, and download XLSX or CSV. Runs entirely in your browser.
+- [Questionnaire Citation Checker](https://kushalpuriri7.github.io/questionnaire-citation-checker/): Free checker for buyers: open a vendor's answered XLSX or CSV to find cited, uncited, empty and vague answers, and export a flagged report. Your file never leaves your browser.
 - [SOC 2 Readiness Self-Assessment](https://kushalpuriri7.github.io/soc2-readiness-assessment/): Free 22-question SOC 2 readiness self-assessment.
 - [DPDP Privacy Notice Generator](https://kushalpuriri7.github.io/dpdp-privacy-notice-generator/): Free generator for a draft DPDP consent notice and checklist.
 - [DPDP Act Penalty & Readiness Calculator](https://kushalpuriri7.github.io/dpdp-penalty-calculator/): Free DPDP readiness check with maximum penalties per gap.
@@ -59,6 +61,10 @@ Fair comparisons with Vanta, Drata, Conveyor, Loopio and SafeBase, and a guide t
 CiteTrust Press Room
 Press releases, research charts, founder bio and media kit.
 Free tools and research
+Vendor Security Questionnaire Builder
+Free builder for buyers: create a vendor security questionnaire from Lite or Standard presets, add DPDP/GDPR privacy or AI data-use questions, and download XLSX or CSV. Runs entirely in your browser.
+Questionnaire Citation Checker
+Free checker for buyers: open a vendor's answered XLSX or CSV to find cited, uncited, empty and vague answers, and export a flagged report. Your file never leaves your browser.
 Security & Compliance Answer Library
 270 guides to security-questionnaire questions across SOC 2, ISO 27001, DPDP, GDPR and HIPAA.
 Global SaaS Trust Readiness Report 2027
