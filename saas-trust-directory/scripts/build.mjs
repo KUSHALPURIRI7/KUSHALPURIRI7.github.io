@@ -304,7 +304,11 @@ function renderCompanyPage(c, scan, resources, related, totalCount) {
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:url" content="${esc(canonical)}">
   <meta property="og:site_name" content="CiteTrust Global SaaS Trust Directory">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://kushalpuriri7.github.io/saas-trust-directory/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://kushalpuriri7.github.io/saas-trust-directory/assets/og.png">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(desc)}">
   <link rel="stylesheet" href="${BASE_URL}/assets/style.css">
@@ -385,7 +389,11 @@ function renderHomePage(companies, catCounts, totalResources, latestDate) {
   <meta property="og:title" content="${esc(title)}">
   <meta property="og:description" content="${esc(desc)}">
   <meta property="og:url" content="${esc(canonical)}">
-  <meta name="twitter:card" content="summary">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://kushalpuriri7.github.io/saas-trust-directory/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:image" content="https://kushalpuriri7.github.io/saas-trust-directory/assets/og.png">
   <meta name="twitter:title" content="${esc(title)}">
   <meta name="twitter:description" content="${esc(desc)}">
   <link rel="stylesheet" href="${BASE_URL}/assets/style.css">
