@@ -28,7 +28,8 @@
     "name": "Kushal Puri",
     "url": "https://github.com/KUSHALPURIRI7"
   },
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "identifier": "https://doi.org/10.57967/hf/13015"
 }
 </script>
 <style>
@@ -149,9 +150,9 @@
   </section>
 
   <section id="reference-baseline">
-    <h2>Verified Non-LLM Reference Baseline</h2>
+    <h2>Verified Leaderboard &amp; Baselines (All 360 Questions)</h2>
     <div class="panel">
-      <p style="margin-top:0;color:var(--muted);">To verify the official scoring script end-to-end and establish a reproducible zero-cost lower bound, we ran a deterministic BM25 lexical policy-section retriever (<code>scripts/run_lexical_baseline.py</code>) across all 360 questions. This is <strong>not an LLM</strong>.</p>
+      <p style="margin-top:0;color:var(--muted);">Every system below was evaluated across all <strong>360 questions</strong> (288 answerable, 72 unanswerable) using <code>scripts/score.py</code>. Open-weight LLMs were run locally via <code>eval/run_llm.py</code> + <code>llama.cpp</code> (Q4_K_M, <code>temperature=0.0</code>, JSON-schema grammar) with deterministic BM25 top-5 retrieval (95.49% full-gold-set recall). Official Dataset DOI: <a href="https://doi.org/10.57967/hf/13015"><code>10.57967/hf/13015</code></a>.</p>
       <div class="table-wrap">
         <table>
           <thead>
@@ -173,16 +174,49 @@
               <td><span class="badge b-ref">Non-LLM Lexical</span></td>
               <td class="num"><strong>70.95</strong></td>
               <td class="num">72.57%</td>
-              <td class="num">88.23%</td>
+              <td class="num"><strong>88.23%</strong></td>
               <td class="num">93.31% / 84.04% / <strong>88.43%</strong></td>
               <td class="num">25.00%</td>
               <td class="num" style="color:var(--danger);font-weight:700;">75.00%</td>
+              <td class="num"><strong>0.00%</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Qwen2.5-1.5B-Instruct</strong> <span style="color:var(--muted);font-size:0.85em;">(BM25-RAG, k=5)</span></td>
+              <td><span class="badge b-ref">Open-Weight LLM</span></td>
+              <td class="num"><strong>65.85</strong></td>
+              <td class="num">73.96%</td>
+              <td class="num">70.08%</td>
+              <td class="num">83.71% / 78.92% / 81.24%</td>
+              <td class="num"><strong>26.39%</strong></td>
+              <td class="num" style="color:var(--danger);font-weight:700;">73.61%</td>
+              <td class="num"><strong>0.00%</strong></td>
+            </tr>
+            <tr>
+              <td><strong>Llama-3.2-1B-Instruct</strong> <span style="color:var(--muted);font-size:0.85em;">(BM25-RAG, k=5)</span></td>
+              <td><span class="badge b-ref">Open-Weight LLM</span></td>
+              <td class="num">40.58</td>
+              <td class="num"><strong>81.25%</strong></td>
+              <td class="num">16.07%</td>
+              <td class="num">30.73% / 55.72% / 39.61%</td>
+              <td class="num">5.56%</td>
+              <td class="num" style="color:var(--danger);font-weight:700;">94.44%</td>
+              <td class="num" style="color:var(--danger);font-weight:700;">11.61%</td>
+            </tr>
+            <tr>
+              <td><strong>Qwen2.5-0.5B-Instruct</strong> <span style="color:var(--muted);font-size:0.85em;">(BM25-RAG, k=5)</span></td>
+              <td><span class="badge b-ref">Open-Weight LLM</span></td>
+              <td class="num">34.57</td>
+              <td class="num">51.39%</td>
+              <td class="num">39.06%</td>
+              <td class="num">26.16% / 68.07% / 37.79%</td>
               <td class="num">0.00%</td>
+              <td class="num" style="color:var(--danger);font-weight:700;">100.00%</td>
+              <td class="num">0.66%</td>
             </tr>
           </tbody>
         </table>
       </div>
-      <p style="margin-bottom:0;font-size:0.92rem;color:var(--muted);"><strong>Key Finding:</strong> Pure lexical retrieval locates the right policy clause on 88.43% of answerable questions, but hallucinates on <strong>75.00% of unanswerable questions</strong> because keyword overlap tricks it into citing an unrelated section instead of abstaining.</p>
+      <p style="margin-bottom:0;font-size:0.92rem;color:var(--muted);"><strong>Key Findings:</strong> Even though BM25 top-5 surfaces the exact gold sections for 95.49% of answerable questions, sub-2B open-weight LLMs hallucinate on <strong>73.61%&ndash;100.00% of unanswerable questions</strong>, score near zero (0.0%&ndash;3.3%) on conditional <code>partial</code> controls, and drop sharply on multi-section synthesis (42.02% citation macro-F1 for Qwen2.5-1.5B).</p>
     </div>
   </section>
 
