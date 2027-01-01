@@ -1,0 +1,211 @@
+{
+ "company": "Mattermost",
+ "domain": "mattermost.com",
+ "tier": "Platinum",
+ "scannerScore": 12,
+ "verifiedScore": 12,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.mattermost.com/",
+   "quote": "Mattermost Trust Center | Powered by Conveyor"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://trust.mattermost.com/",
+   "quote": "a status page has a privacy policy featured documents soc 2 type ii report (2026) responsible disclosure policy 2025: mattermost mobile"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://trust.mattermost.com/",
+   "quote": "rability management policy view all documents → badges iso 27001:2022 iso 27001 soc 2 type ii soc 3 gdpr hellios joscar ccpa eu-us"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://mattermost.com/subprocessors/",
+   "quote": "Mattermost Subprocessor Addendum - Mattermost Terms of Use - Mattermost"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "aws, and the processing of customer data is governed by any data processing agreement between mattermost and the customer in addition to this privacy policy. the cus"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "telemetry data from self-hosted products is subject to the gdpr, the legal bases for such processing include gdpr art. 6(1)(b) (performance of"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "ntacts”) who are california residents have rights under the california consumer privacy act (“ccpa”) regarding personal information we collect about them. personal infor"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "ligence tools, including those who may use information to train large language models. with respect to information collected through our services, we make such info"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "is privacy policy. retention of personal information we retain the personal information we collect for as long as we need to provide our sites and/or services or as required to comply with our"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "t, investigate, prevent, and respond to potential or actual security incidents and other malicious, deceptive, fraudulent, or illegal activity. we also use technical information to help us improve performance and content"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "tory about us leadership careers brand guidelines responsible disclosure professional certification for engineers a new tier to validate your technic"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://mattermost.com/privacy-policy/",
+   "quote": "service provider) within the meaning of applicable privacy laws, and the processing of customer data is governed by any data processing agreement between mattermost and t"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "mattermost.com",
+  "reachable": true,
+  "homeUrl": "https://mattermost.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.mattermost.com/",
+    "quote": "Mattermost Trust Center | Powered by Conveyor",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://trust.mattermost.com/",
+    "quote": "a status page has a privacy policy featured documents soc 2 type ii report (2026) responsible disclosure policy 2025: mattermost mobile",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://trust.mattermost.com/",
+    "quote": "rability management policy view all documents → badges iso 27001:2022 iso 27001 soc 2 type ii soc 3 gdpr hellios joscar ccpa eu-us",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://mattermost.com/subprocessors/",
+    "quote": "Mattermost Subprocessor Addendum - Mattermost Terms of Use - Mattermost",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "aws, and the processing of customer data is governed by any data processing agreement between mattermost and the customer in addition to this privacy policy. the cus",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "telemetry data from self-hosted products is subject to the gdpr, the legal bases for such processing include gdpr art. 6(1)(b) (performance of",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "ntacts”) who are california residents have rights under the california consumer privacy act (“ccpa”) regarding personal information we collect about them. personal infor",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "ligence tools, including those who may use information to train large language models. with respect to information collected through our services, we make such info",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "is privacy policy. retention of personal information we retain the personal information we collect for as long as we need to provide our sites and/or services or as required to comply with our",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "t, investigate, prevent, and respond to potential or actual security incidents and other malicious, deceptive, fraudulent, or illegal activity. we also use technical information to help us improve performance and content",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "tory about us leadership careers brand guidelines responsible disclosure professional certification for engineers a new tier to validate your technic",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://mattermost.com/privacy-policy/",
+    "quote": "service provider) within the meaning of applicable privacy laws, and the processing of customer data is governed by any data processing agreement between mattermost and t",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://mattermost.com/privacy-policy/",
+   "security": "https://mattermost.com/platform/security/",
+   "trustCenter": "https://trust.mattermost.com/",
+   "subprocessors": "https://mattermost.com/subprocessors/",
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://mattermost.com/privacy-policy/",
+   "https://trust.mattermost.com/",
+   "https://mattermost.com/platform/security/",
+   "https://mattermost.com/subprocessors/",
+   "https://mattermost.com/legal/",
+   "https://mattermost.com/terms-of-use/",
+   "https://mattermost.com/resources/help/support/support-terms/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:50:22.512Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

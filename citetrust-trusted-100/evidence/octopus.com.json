@@ -1,0 +1,211 @@
+{
+ "company": "Octopus Deploy",
+ "domain": "octopus.com",
+ "tier": "Platinum",
+ "scannerScore": 12,
+ "verifiedScore": 12,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.octopus.com/",
+   "quote": "Octopus Deploy Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://octopus.com/legal/privacy",
+   "quote": "rt help from smart, technical people trust and security soc 2, iso 27001, and legal information changelog latest changes in octopus inte"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://octopus.com/legal/privacy",
+   "quote": "p from smart, technical people trust and security soc 2, iso 27001, and legal information changelog latest changes in octopus integrations h"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://octopus.com/legal/gdpr",
+   "quote": "rver or octopus cloud. for a comprehensive and up-to-date list of our subprocessors, including their roles, data transfer locations, and processing purposes, pleas"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://octopus.com/legal/privacy",
+   "quote": "d that processing is governed by our customer agreement and data processing agreement. information we collect and receive 1. information that you give to us dire"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://octopus.com/legal/privacy",
+   "quote": "party. we process personal data in accordance with the uk gdpr (as tailored by the data protection act 2018) and the eu gdpr (regulation (eu)"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://octopus.com/legal/privacy",
+   "quote": "es, products or services. your california privacy rights (ccpa/cpra notice) if you are a california resident, you may have additional rights"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://octopus.com/legal/gdpr",
+   "quote": "rity through the following principles: sub-processing and training: we leverage pre-trained foundational models from enterprise vendors such as openai and anthropic. we"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://octopus.com/legal/privacy",
+   "quote": "eded for legal or compliance reasons. data retention we retain personal data for as long as necessary to provide our services, fulfill the purposes described in this privacy policy,"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://octopus.com/legal/gdpr",
+   "quote": "subject’s personal data, please contact our support team. data breaches: in the event of a data breach, octopus is ready to respond and notify you in accordance with our gdpr obligations. need assistance? our support te"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://octopus.com/.well-known/security.txt",
+   "quote": "Contact: mailto:security@octopus.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://octopus.com/legal/gdpr",
+   "quote": "c to us, eu, or global models based on their organization’s data residency needs. sanitization: all logs related to ai features are actively sanitized t"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "octopus.com",
+  "reachable": true,
+  "homeUrl": "https://octopus.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.octopus.com/",
+    "quote": "Octopus Deploy Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/privacy",
+    "quote": "rt help from smart, technical people trust and security soc 2, iso 27001, and legal information changelog latest changes in octopus inte",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/privacy",
+    "quote": "p from smart, technical people trust and security soc 2, iso 27001, and legal information changelog latest changes in octopus integrations h",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/gdpr",
+    "quote": "rver or octopus cloud. for a comprehensive and up-to-date list of our subprocessors, including their roles, data transfer locations, and processing purposes, pleas",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/privacy",
+    "quote": "d that processing is governed by our customer agreement and data processing agreement. information we collect and receive 1. information that you give to us dire",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/privacy",
+    "quote": "party. we process personal data in accordance with the uk gdpr (as tailored by the data protection act 2018) and the eu gdpr (regulation (eu)",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/privacy",
+    "quote": "es, products or services. your california privacy rights (ccpa/cpra notice) if you are a california resident, you may have additional rights",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/gdpr",
+    "quote": "rity through the following principles: sub-processing and training: we leverage pre-trained foundational models from enterprise vendors such as openai and anthropic. we",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/privacy",
+    "quote": "eded for legal or compliance reasons. data retention we retain personal data for as long as necessary to provide our services, fulfill the purposes described in this privacy policy,",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/gdpr",
+    "quote": "subject’s personal data, please contact our support team. data breaches: in the event of a data breach, octopus is ready to respond and notify you in accordance with our gdpr obligations. need assistance? our support te",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://octopus.com/.well-known/security.txt",
+    "quote": "Contact: mailto:security@octopus.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://octopus.com/legal/gdpr",
+    "quote": "c to us, eu, or global models based on their organization’s data residency needs. sanitization: all logs related to ai features are actively sanitized t",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://octopus.com/legal/privacy",
+   "security": "https://octopus.com/docs/security",
+   "trustCenter": "https://trust.octopus.com/",
+   "subprocessors": null,
+   "securityTxt": "https://octopus.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://octopus.com/legal/privacy",
+   "https://trust.octopus.com/",
+   "https://octopus.com/docs/security",
+   "https://octopus.com/company/trust",
+   "https://octopus.com/legal/gdpr",
+   "https://octopus.com/legal/customer-agreement",
+   "https://octopus.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:49:32.162Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

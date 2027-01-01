@@ -1,0 +1,209 @@
+{
+ "company": "HiBob",
+ "domain": "hibob.com",
+ "tier": "Gold",
+ "scannerScore": 12,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [
+  {
+   "signal": "dpa_available",
+   "reason": "quote is navigation or menu text"
+  }
+ ],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://www.hibob.com/privacy/security/",
+   "quote": "HiBob's data security: Bob's secure environment for employee data"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.hibob.com/privacy/security/",
+   "quote": "ecurity level. hibob is iso 27001:2022, iso 27018:2025, and soc2 type 2 certified. complete control over role-based segregated data : your dat"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.hibob.com/privacy/security/",
+   "quote": "needed to improve our information security level. hibob is iso 27001:2022, iso 27018:2025, and soc2 type 2 certified. complete control over role-b"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.hibob.com/privacy/hibob-subsidiaries-and-sub-processors/",
+   "quote": "HiBob's Subsidiaries and Sub-Processors"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+   "quote": "e your rights under applicable laws (including the eu or uk general data protection regulation (gdpr), the ccpa or other us state privacy laws), you may do so by contacting u"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+   "quote": "-mail message brought them there. for the purposes of the california consumer privacy act (“ ccpa ”), specifically in the last 12 months, we have collected the personal"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.hibob.com/privacy/security/",
+   "quote": "e credentials. our staff – a small number of periodically trained authorized bob personnel can gain access to your data. any bob team member doing so will be performing specific"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+   "quote": "n the us, eu, uk, australia, canada and israel. we may also retain your personal data in other locations as reasonably necessary for the proper performance and delivery of our services, or as may be required"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.hibob.com/privacy/security/",
+   "quote": "porate networks. security incident event management our security incident event management (siem) system gathers extensive logs from essential network devices and host systems. the siem alerts on triggers that notify the"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.hibob.com/privacy/security/",
+   "quote": "on different applications within our family of products. bug bounty program through our partnership with bugcrowd, our bug bounty program gives s"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+   "quote": "previously indicated by a user. under some data protection laws, like the ccpa and other us state privacy laws, our disclosure of this data to third parties for targeted a"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "hibob.com",
+  "reachable": true,
+  "homeUrl": "https://www.hibob.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/security/",
+    "quote": "HiBob's data security: Bob's secure environment for employee data",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/security/",
+    "quote": "ecurity level. hibob is iso 27001:2022, iso 27018:2025, and soc2 type 2 certified. complete control over role-based segregated data : your dat",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/security/",
+    "quote": "needed to improve our information security level. hibob is iso 27001:2022, iso 27018:2025, and soc2 type 2 certified. complete control over role-b",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/hibob-subsidiaries-and-sub-processors/",
+    "quote": "HiBob's Subsidiaries and Sub-Processors",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+    "quote": "licy privacy policy terms of use subscription terms dpa security cookie policy service providers ai trust center events terms",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+    "quote": "e your rights under applicable laws (including the eu or uk general data protection regulation (gdpr), the ccpa or other us state privacy laws), you may do so by contacting u",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+    "quote": "-mail message brought them there. for the purposes of the california consumer privacy act (“ ccpa ”), specifically in the last 12 months, we have collected the personal",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/security/",
+    "quote": "e credentials. our staff – a small number of periodically trained authorized bob personnel can gain access to your data. any bob team member doing so will be performing specific",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+    "quote": "n the us, eu, uk, australia, canada and israel. we may also retain your personal data in other locations as reasonably necessary for the proper performance and delivery of our services, or as may be required",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/security/",
+    "quote": "porate networks. security incident event management our security incident event management (siem) system gathers extensive logs from essential network devices and host systems. the siem alerts on triggers that notify the",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/security/",
+    "quote": "on different applications within our family of products. bug bounty program through our partnership with bugcrowd, our bug bounty program gives s",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.hibob.com/privacy/privacy-policy/",
+    "quote": "previously indicated by a user. under some data protection laws, like the ccpa and other us state privacy laws, our disclosure of this data to third parties for targeted a",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.hibob.com/privacy/privacy-policy/",
+   "security": "https://www.hibob.com/privacy/security/",
+   "trustCenter": null,
+   "subprocessors": "https://www.hibob.com/privacy/hibob-subsidiaries-and-sub-processors/",
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.hibob.com/privacy/privacy-policy/",
+   "https://www.hibob.com/privacy/privacy-policy-end-users/",
+   "https://www.hibob.com/privacy/bob-hiring-privacy-notice-for-applicants/",
+   "https://www.hibob.com/privacy/security/",
+   "https://www.hibob.com/privacy/hibob-subsidiaries-and-sub-processors/",
+   "https://www.hibob.com/privacy/data-processing-addendum/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:49:18.608Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

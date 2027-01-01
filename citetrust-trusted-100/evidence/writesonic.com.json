@@ -1,0 +1,203 @@
+{
+ "company": "Writesonic",
+ "domain": "writesonic.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://writesonic.trust.site/",
+   "quote": "Writesonic - Trust Center - Security & Privacy"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://writesonic.com/legal/privacy-policy",
+   "quote": "safeguards designed to protect personal information. we are soc 2 type 2 audited and publish details about our security program at our trust cent"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://writesonic.com/legal/dpa",
+   "quote": "Data Processing Agreement | Writesonic"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://writesonic.com/legal/privacy-policy",
+   "quote": "the controller and writesonic acts as a processor under our data processing agreement . as between writesonic and the customer, the customer's own privacy notice gov"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://writesonic.com/legal/privacy-policy",
+   "quote": "g described in §4. where we rely on legal bases under the gdpr or uk gdpr, we rely on: performance of a contract , to provide the services,"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://writesonic.com/legal/privacy-policy",
+   "quote": ".eu ; the uk authority is at ico.org.uk . 9.2 california (ccpa and cpra) if you are a california resident, you have the right to: know wha"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://writesonic.com/legal/privacy-policy",
+   "quote": "awal. 4. ai features and your data the services include ai features that use machine-learning and generative-ai models, including (a) models developed or fine-tuned by writesonic, and (b) third-par"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://writesonic.com/legal/privacy-policy",
+   "quote": "ial terms and anthropic dpa . trust-and-safety logs may be retained for a limited period. we use anthropic's commercial api under their commercial terms and dpa. mic"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://writesonic.com/legal/privacy-policy",
+   "quote": "ed to protect personal information. if we become aware of a security incident affecting personal information, we will investigate the incident and provide notifications as required by applicable law and our contractual o"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://writesonic.com/.well-known/security.txt",
+   "quote": "Contact: mailto:security@writesonic.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://writesonic.com/legal/terms",
+   "quote": "or applicable non-u.s. trade-sanctions or economic-control laws, or in any manner that would cause writesonic to violate those laws; (m) use the service or outputs in connecti"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "writesonic.com",
+  "reachable": true,
+  "homeUrl": "https://writesonic.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://writesonic.trust.site/",
+    "quote": "Writesonic - Trust Center - Security & Privacy",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/privacy-policy",
+    "quote": "safeguards designed to protect personal information. we are soc 2 type 2 audited and publish details about our security program at our trust cent",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/dpa",
+    "quote": "Data Processing Agreement | Writesonic",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/privacy-policy",
+    "quote": "the controller and writesonic acts as a processor under our data processing agreement . as between writesonic and the customer, the customer's own privacy notice gov",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/privacy-policy",
+    "quote": "g described in §4. where we rely on legal bases under the gdpr or uk gdpr, we rely on: performance of a contract , to provide the services,",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/privacy-policy",
+    "quote": ".eu ; the uk authority is at ico.org.uk . 9.2 california (ccpa and cpra) if you are a california resident, you have the right to: know wha",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/privacy-policy",
+    "quote": "awal. 4. ai features and your data the services include ai features that use machine-learning and generative-ai models, including (a) models developed or fine-tuned by writesonic, and (b) third-par",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/privacy-policy",
+    "quote": "ial terms and anthropic dpa . trust-and-safety logs may be retained for a limited period. we use anthropic's commercial api under their commercial terms and dpa. mic",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/privacy-policy",
+    "quote": "ed to protect personal information. if we become aware of a security incident affecting personal information, we will investigate the incident and provide notifications as required by applicable law and our contractual o",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://writesonic.com/.well-known/security.txt",
+    "quote": "Contact: mailto:security@writesonic.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://writesonic.com/legal/terms",
+    "quote": "or applicable non-u.s. trade-sanctions or economic-control laws, or in any manner that would cause writesonic to violate those laws; (m) use the service or outputs in connecti",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://writesonic.com/legal/privacy-policy",
+   "security": "https://writesonic.trust.site/",
+   "trustCenter": null,
+   "subprocessors": "https://writesonic.com/legal/dpa",
+   "securityTxt": "https://writesonic.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://writesonic.com/legal/privacy-policy",
+   "https://writesonic.trust.site/",
+   "https://writesonic.com/legal/dpa",
+   "https://writesonic.com/legal/terms",
+   "https://writesonic.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T07:53:40.014Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

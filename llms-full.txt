@@ -16,6 +16,7 @@ Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.
 - [About CiteTrust (facts hub and FAQ)](https://kushalpuriri7.github.io/citetrust-press/about/): Canonical facts: definition, features, pricing, founder and FAQ.
 - [CiteTrust comparisons](https://kushalpuriri7.github.io/citetrust-press/compare/): Fair comparisons with Vanta, Drata, Conveyor, Loopio and SafeBase, and a guide to questionnaire tools for startups.
 - [CiteTrust Press Room](https://kushalpuriri7.github.io/citetrust-press/): Press releases, research charts, founder bio and media kit.
+- [CiteTrust Trusted 64 (2027)](https://kushalpuriri7.github.io/citetrust-trusted-100/): 64 companies recognized for public trust transparency: 14 Platinum (12/12) and 50 Gold (11/12), with evidence links and a published methodology. Each listed company has its own evidence page and badge.
 - [CiteTrust Global SaaS Trust Directory](https://kushalpuriri7.github.io/saas-trust-directory/): Public security, SOC 2, trust center, subprocessor, and DPA links for 1,150 SaaS and software vendors, updated weekly.
 - [Security & Compliance Answer Library](https://kushalpuriri7.github.io/security-compliance-answers/): 270 guides to security-questionnaire questions across SOC 2, ISO 27001, DPDP, GDPR and HIPAA.
 - [Global SaaS Trust Readiness Report 2027](https://kushalpuriri7.github.io/global-saas-trust-report-2027/): Benchmark of 137 global B2B SaaS companies against 12 public trust signals.

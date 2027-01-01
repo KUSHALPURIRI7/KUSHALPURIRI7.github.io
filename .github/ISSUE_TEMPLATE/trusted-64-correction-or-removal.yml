@@ -1,0 +1,38 @@
+name: Trusted 64 correction or removal
+description: Request a correction or removal for a company listed in CiteTrust Trusted 64 (2027).
+title: "Trusted 64 correction or removal: [Company Name]"
+labels: ["trusted-64-request"]
+body:
+  - type: markdown
+    attributes:
+      value: Use this form for the [CiteTrust Trusted 64 (2027)](https://kushalpuriri7.github.io/citetrust-trusted-100/). Please do not include confidential information.
+  - type: input
+    id: company
+    attributes:
+      label: Company name and domain
+      placeholder: "Example Corp (example.com)"
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Trusted 64 page URL
+      placeholder: "https://kushalpuriri7.github.io/citetrust-trusted-100/company/example.com.html"
+    validations:
+      required: false
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request type
+      options:
+        - Correct a detail or evidence link
+        - Remove this company from the Trusted 64
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Describe the correction and share public evidence URLs, or confirm that you would like the company removed.
+    validations:
+      required: true

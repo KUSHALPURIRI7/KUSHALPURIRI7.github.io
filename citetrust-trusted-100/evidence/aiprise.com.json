@@ -1,0 +1,203 @@
+{
+ "company": "AiPrise",
+ "domain": "aiprise.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.aiprise.com/",
+   "quote": "AiPrise Inc Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "intains the following security and privacy certifications: soc 2 type ii: independently audited controls for security, availability, and confide"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "ork with over 80 verification partners worldwide. a current list of sub-processors is available upon request. government databases and registries. we may access"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "erned by our agreements with those customers, including our data processing agreement. if you are an individual whose data was submitted for verification, the custom"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "d controls for security, availability, and confidentiality gdpr compliance: adherence to the eu general data protection regulation annual pene"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "ata. however, under certain state privacy laws (such as the california consumer privacy act), some types of data sharing described below may be broadly classified as a “sa"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "interest in preventing fraud and promoting trust within the aiprise ecosystem. customers are informed of this cross-customer data use through our customer agreements. if you are an individual whose data may be"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "equest. data retention this section explains how long we retain your personal data and the factors that determine retention periods. general retention principles we retain personal data only for as long as ne"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "uired by applicable law and their own privacy policies for security incidents or to report vulnerabilities, contact our security team at security@aiprise.com . sub-proce"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "or to report vulnerabilities, contact our security team at security@aiprise.com . sub-processor security we require all sub-processors and service"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.aiprise.com/privacy-policy",
+   "quote": "measures in support of the obligations under the foregoing laws using an appropriate and accepted control standard or framework and assessment pro"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "aiprise.com",
+  "reachable": true,
+  "homeUrl": "https://www.aiprise.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.aiprise.com/",
+    "quote": "AiPrise Inc Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "intains the following security and privacy certifications: soc 2 type ii: independently audited controls for security, availability, and confide",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "ork with over 80 verification partners worldwide. a current list of sub-processors is available upon request. government databases and registries. we may access",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "erned by our agreements with those customers, including our data processing agreement. if you are an individual whose data was submitted for verification, the custom",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "d controls for security, availability, and confidentiality gdpr compliance: adherence to the eu general data protection regulation annual pene",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "ata. however, under certain state privacy laws (such as the california consumer privacy act), some types of data sharing described below may be broadly classified as a “sa",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "interest in preventing fraud and promoting trust within the aiprise ecosystem. customers are informed of this cross-customer data use through our customer agreements. if you are an individual whose data may be",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "equest. data retention this section explains how long we retain your personal data and the factors that determine retention periods. general retention principles we retain personal data only for as long as ne",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "uired by applicable law and their own privacy policies for security incidents or to report vulnerabilities, contact our security team at security@aiprise.com . sub-proce",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "or to report vulnerabilities, contact our security team at security@aiprise.com . sub-processor security we require all sub-processors and service",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.aiprise.com/privacy-policy",
+    "quote": "measures in support of the obligations under the foregoing laws using an appropriate and accepted control standard or framework and assessment pro",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.aiprise.com/privacy-policy",
+   "security": null,
+   "trustCenter": "https://trust.aiprise.com/",
+   "subprocessors": null,
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.aiprise.com/privacy-policy",
+   "https://www.aiprise.com/california-consumer-privacy-notice",
+   "https://trust.aiprise.com/",
+   "https://www.aiprise.com/website-terms-of-use",
+   "https://www.aiprise.com/biometric-data-policy"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T07:54:14.583Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

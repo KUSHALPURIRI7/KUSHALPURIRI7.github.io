@@ -1,0 +1,205 @@
+{
+ "company": "Rootly",
+ "domain": "rootly.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://rootly.com/security",
+   "quote": "Rootly for security teams"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://rootly.com/security",
+   "quote": "e trust center enterprise-grade security and compliance. soc 2 type ii attested, built to support hipaa, gdpr, and ccpa, and provisioned as co"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://docs.rootly.com/configuration/subprocessors",
+   "quote": "Subprocessors - Rootly"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://rootly.com/legal/privacy",
+   "quote": "similar country, such transfers will be made pursuant to a data processing agreement incorporating standard data protection clauses promulgated by the european comm"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://rootly.com/legal/privacy",
+   "quote": "(see the \"california resident rights\" section below) or the gdpr (please see the \"european data subject rights\" section below). personal data o"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://rootly.com/legal/privacy",
+   "quote": "wise set forth in applicable data privacy laws, such as the california consumer privacy act (the \"ccpa\"). marketing the services marketing and selling the services. cor"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://rootly.com/legal/privacy",
+   "quote": "half. they may include companies specializing in generative ai or large language models. the ai providers we currently engage are identified in our subprocessors list"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://rootly.com/legal/privacy",
+   "quote": "ternet or storing data is completely secure. generally, we retain personal data about you for as long as you have an open account with us, until you request deletion of your personal d"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://rootly.com/security",
+   "quote": "ue\" width=\"3600\" height=\"1800\" class=\"hreport__art\"> rootly security incident report · december 2026 security incidents are up 62%. everything else is down 19%. dec"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://rootly.com/.well-known/security.txt",
+   "quote": "Contact: mailto:security@rootly.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://rootly.com/legal/privacy",
+   "quote": "on 3 of the european union (withdrawal) act 2018, or other laws implementing the eu gdpr (collectively, the \"gdpr\") with respect to your personal data, as outlined"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "rootly.com",
+  "reachable": true,
+  "homeUrl": "https://rootly.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://rootly.com/security",
+    "quote": "Rootly for security teams",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://rootly.com/security",
+    "quote": "e trust center enterprise-grade security and compliance. soc 2 type ii attested, built to support hipaa, gdpr, and ccpa, and provisioned as co",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://docs.rootly.com/configuration/subprocessors",
+    "quote": "Subprocessors - Rootly",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://rootly.com/legal/privacy",
+    "quote": "similar country, such transfers will be made pursuant to a data processing agreement incorporating standard data protection clauses promulgated by the european comm",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://rootly.com/legal/privacy",
+    "quote": "(see the \"california resident rights\" section below) or the gdpr (please see the \"european data subject rights\" section below). personal data o",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://rootly.com/legal/privacy",
+    "quote": "wise set forth in applicable data privacy laws, such as the california consumer privacy act (the \"ccpa\"). marketing the services marketing and selling the services. cor",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://rootly.com/legal/privacy",
+    "quote": "half. they may include companies specializing in generative ai or large language models. the ai providers we currently engage are identified in our subprocessors list",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://rootly.com/legal/privacy",
+    "quote": "ternet or storing data is completely secure. generally, we retain personal data about you for as long as you have an open account with us, until you request deletion of your personal d",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://rootly.com/security",
+    "quote": "ue\" width=\"3600\" height=\"1800\" class=\"hreport__art\"> rootly security incident report · december 2026 security incidents are up 62%. everything else is down 19%. dec",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://rootly.com/.well-known/security.txt",
+    "quote": "Contact: mailto:security@rootly.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://rootly.com/legal/privacy",
+    "quote": "on 3 of the european union (withdrawal) act 2018, or other laws implementing the eu gdpr (collectively, the \"gdpr\") with respect to your personal data, as outlined",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://rootly.com/legal/privacy",
+   "security": "https://rootly.com/security",
+   "trustCenter": null,
+   "subprocessors": "https://docs.rootly.com/configuration/subprocessors",
+   "securityTxt": "https://rootly.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://rootly.com/legal/privacy",
+   "https://rootly.com/security",
+   "https://docs.rootly.com/configuration/subprocessors",
+   "https://rootly.com/legal/terms",
+   "https://rootly.com/legal/vulnerability-disclosure-policy",
+   "https://rootly.com/legal/accessibility",
+   "https://rootly.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T07:53:13.180Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

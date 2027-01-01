@@ -1,0 +1,211 @@
+{
+ "company": "Linear",
+ "domain": "linear.app",
+ "tier": "Platinum",
+ "scannerScore": 12,
+ "verifiedScore": 12,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.linear.app/",
+   "quote": "Linear Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://linear.app/security",
+   "quote": "d to keep your work safe and secure. visit trust center ↗ soc 2 soc 2 compliance linear undergoes regular service organization controls audit"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://linear.app/security",
+   "quote": "n (phi) is appropriately safeguarded. request baa → iso iso 27001 certified linear has achieved iso/iec 27001:2022 certification for its informa"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://linear.app/dpa",
+   "quote": "hat linear may (1) engage its affiliates and the authorized sub-processors listed in exhibit b (the “ list ”) to this dpa to access and process personal data i"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://linear.app/privacy",
+   "quote": "to the transfer of your data to the u.s. pursuant to: (i) a data processing agreement incorporating standard data protection clauses promulgated by the european comm"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://linear.app/privacy",
+   "quote": "way or iceland, you may have additional rights under the eu general data protection regulation (the “gdpr”) with respect to your personal data, as outlined below. for this s"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://linear.app/dpa",
+   "quote": "o the use or processing of personal data including: (i) the california consumer privacy act (“ccpa”), (ii) the general data protection regulation (regulation (eu) 2016/679"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://linear.app/terms",
+   "quote": "between this agreement and the ai addendum with respect to ai services, the ai addendum will control. customer data processed in connection with ai services shall remain subject to the data prote"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://linear.app/privacy",
+   "quote": "over the internet or storing data is completely secure. we retain personal data about you for as long as you have an open account with us or as otherwise necessary to provide you with our services. in some cases we retai"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://linear.app/dpa",
+   "quote": "rotection laws or supervisory authority. in the event of a personal data breach, linear shall, without undue delay, inform customer of the personal data breach and take such steps as linear in its sole"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://linear.app/.well-known/security.txt",
+   "quote": "Contact: mailto:security@linear.app"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://linear.app/privacy",
+   "quote": "t reside in the u.s., laws in the u.s. may differ from the laws where you reside. by using the services, you acknowledge that any personal data about you, regardless o"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "linear.app",
+  "reachable": true,
+  "homeUrl": "https://linear.app/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.linear.app/",
+    "quote": "Linear Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://linear.app/security",
+    "quote": "d to keep your work safe and secure. visit trust center ↗ soc 2 soc 2 compliance linear undergoes regular service organization controls audit",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://linear.app/security",
+    "quote": "n (phi) is appropriately safeguarded. request baa → iso iso 27001 certified linear has achieved iso/iec 27001:2022 certification for its informa",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://linear.app/dpa",
+    "quote": "hat linear may (1) engage its affiliates and the authorized sub-processors listed in exhibit b (the “ list ”) to this dpa to access and process personal data i",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://linear.app/privacy",
+    "quote": "to the transfer of your data to the u.s. pursuant to: (i) a data processing agreement incorporating standard data protection clauses promulgated by the european comm",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://linear.app/privacy",
+    "quote": "way or iceland, you may have additional rights under the eu general data protection regulation (the “gdpr”) with respect to your personal data, as outlined below. for this s",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://linear.app/dpa",
+    "quote": "o the use or processing of personal data including: (i) the california consumer privacy act (“ccpa”), (ii) the general data protection regulation (regulation (eu) 2016/679",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://linear.app/terms",
+    "quote": "between this agreement and the ai addendum with respect to ai services, the ai addendum will control. customer data processed in connection with ai services shall remain subject to the data prote",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://linear.app/privacy",
+    "quote": "over the internet or storing data is completely secure. we retain personal data about you for as long as you have an open account with us or as otherwise necessary to provide you with our services. in some cases we retai",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://linear.app/dpa",
+    "quote": "rotection laws or supervisory authority. in the event of a personal data breach, linear shall, without undue delay, inform customer of the personal data breach and take such steps as linear in its sole",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://linear.app/.well-known/security.txt",
+    "quote": "Contact: mailto:security@linear.app",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://linear.app/privacy",
+    "quote": "t reside in the u.s., laws in the u.s. may differ from the laws where you reside. by using the services, you acknowledge that any personal data about you, regardless o",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://linear.app/privacy",
+   "security": "https://linear.app/security",
+   "trustCenter": "https://trust.linear.app/",
+   "subprocessors": null,
+   "securityTxt": "https://linear.app/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://linear.app/privacy",
+   "https://trust.linear.app/",
+   "https://linear.app/security",
+   "https://linear.app/terms",
+   "https://linear.app/legal",
+   "https://linear.app/dpa",
+   "https://linear.app/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 15,
+  "scannedAt": "2027-01-01T07:46:52.489Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

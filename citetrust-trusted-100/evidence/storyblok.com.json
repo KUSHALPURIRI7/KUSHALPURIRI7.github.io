@@ -1,0 +1,212 @@
+{
+ "company": "Storyblok",
+ "domain": "storyblok.com",
+ "tier": "Platinum",
+ "scannerScore": 12,
+ "verifiedScore": 12,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://www.storyblok.com/trust-center",
+   "quote": "Storyblok Enterprise Security | Storyblok"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.storyblok.com/trust-center",
+   "quote": "olicies & certifications adheres to iso 27001 , tisax and soc 2 type 2 industry standards for data security and compliance. risk management"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.storyblok.com/legal/privacy-policy",
+   "quote": "plemented an information security system that complies with iso 27001 standards. the isms is audited and certified to ensure that the appropriate sta"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.storyblok.com/legal/subprocessors",
+   "quote": "Subprocessors | Storyblok"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.storyblok.com/legal/privacy-policy",
+   "quote": "customer agrees to enter into and be bound by the storyblok data processing agreement and all attachments thereto, which shall govern the processing of personal data"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.storyblok.com/legal/privacy-policy",
+   "quote": "le privacy and data protection laws, including the european general data protection regulation (gdpr), austrian data protection act (datenschutzgesetz, dsg), austrian telecom"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.storyblok.com/legal/privacy-policy",
+   "quote": "rian telecommunications act (telekommunikationsgestz, tkg), california consumer privacy act (ccpa) as amended by the california privacy rights and enforcement act (cpra),"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.storyblok.com/legal/terms-us-enterprise",
+   "quote": "y other documents agreed or incorporated by reference. 2.3 ai features means functionality using large-language models, machine learning, or similar technologies, as described in the storyblok ai t"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.storyblok.com/legal/privacy-policy",
+   "quote": ". participation in such interviews is entirely voluntary.we retain the video recordings and related analysis only as long as necessary to fulfill the purposes described above, unless a longer retention is required"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.storyblok.com/legal/applicants-privacy-policy",
+   "quote": "so have procedures in place to deal with any suspected data security breach. we will notify you and any applicable regulator of a data security breach where we are legall"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.storyblok.com/legal/privacy-policy",
+   "quote": ".com for matters related to security, please contact us at security@storyblok.com . for storyblok, inc. privacy-related inquiries or concerns regar"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.storyblok.com/legal/privacy-policy",
+   "quote": "we comply with all applicable privacy and data protection laws, including the european general data protection regulation (gdpr), austrian data protection act ("
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "storyblok.com",
+  "reachable": true,
+  "homeUrl": "https://www.storyblok.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/trust-center",
+    "quote": "Storyblok Enterprise Security | Storyblok",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/trust-center",
+    "quote": "olicies & certifications adheres to iso 27001 , tisax and soc 2 type 2 industry standards for data security and compliance. risk management",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/privacy-policy",
+    "quote": "plemented an information security system that complies with iso 27001 standards. the isms is audited and certified to ensure that the appropriate sta",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/subprocessors",
+    "quote": "Subprocessors | Storyblok",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/privacy-policy",
+    "quote": "customer agrees to enter into and be bound by the storyblok data processing agreement and all attachments thereto, which shall govern the processing of personal data",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/privacy-policy",
+    "quote": "le privacy and data protection laws, including the european general data protection regulation (gdpr), austrian data protection act (datenschutzgesetz, dsg), austrian telecom",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/privacy-policy",
+    "quote": "rian telecommunications act (telekommunikationsgestz, tkg), california consumer privacy act (ccpa) as amended by the california privacy rights and enforcement act (cpra),",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/terms-us-enterprise",
+    "quote": "y other documents agreed or incorporated by reference. 2.3 ai features means functionality using large-language models, machine learning, or similar technologies, as described in the storyblok ai t",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/privacy-policy",
+    "quote": ". participation in such interviews is entirely voluntary.we retain the video recordings and related analysis only as long as necessary to fulfill the purposes described above, unless a longer retention is required",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/applicants-privacy-policy",
+    "quote": "so have procedures in place to deal with any suspected data security breach. we will notify you and any applicable regulator of a data security breach where we are legall",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/privacy-policy",
+    "quote": ".com for matters related to security, please contact us at security@storyblok.com . for storyblok, inc. privacy-related inquiries or concerns regar",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.storyblok.com/legal/privacy-policy",
+    "quote": "we comply with all applicable privacy and data protection laws, including the european general data protection regulation (gdpr), austrian data protection act (",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.storyblok.com/legal/privacy-policy",
+   "security": "https://www.storyblok.com/trust-center",
+   "trustCenter": null,
+   "subprocessors": "https://www.storyblok.com/legal/subprocessors",
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.storyblok.com/legal/privacy-policy",
+   "https://www.storyblok.com/legal/applicants-privacy-policy",
+   "https://www.storyblok.com/legal/privacy-policy-archive",
+   "https://www.storyblok.com/trust-center",
+   "https://www.storyblok.com/legal/subprocessors",
+   "https://www.storyblok.com/legal/terms",
+   "https://www.storyblok.com/legal/legal-notice",
+   "https://www.storyblok.com/legal/terms-us-enterprise"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:47:51.447Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

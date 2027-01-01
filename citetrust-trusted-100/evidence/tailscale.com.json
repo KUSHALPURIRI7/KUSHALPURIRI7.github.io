@@ -1,0 +1,205 @@
+{
+ "company": "Tailscale",
+ "domain": "tailscale.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://tailscale.com/security",
+   "quote": "Security | Tailscale"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://tailscale.com/security",
+   "quote": "tion between devices. tailscale cannot read your traffic. soc 2 tailscale has completed a soc 2 type ii certification, meeting aicpa's trust s"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://tailscale.com/dpa-subprocessors",
+   "quote": "Subprocessors List · Tailscale"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://tailscale.com/privacy-policy",
+   "quote": "provider\" (depending on applicable law) as set forth in our data processing addendum with customers. this means that our customers are responsible for processing in"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://tailscale.com/privacy-policy",
+   "quote": "olicy applies where tailscale is a “data controller” (under gdpr) or “business” (under california law) of your information. this includes when w"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://tailscale.com/privacy-policy",
+   "quote": "and disclose your “personal information” (as defined in the california consumer privacy act (“ccpa”)). notice at collection the ccpa requires us to provide you with ce"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://tailscale.com/privacy-policy",
+   "quote": "pi requests and responses (“customer ai content”). customer ai content includes headers and message bodies of prompts and model outputs, which may contain your information. in addition to customer ai content"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://tailscale.com/privacy-policy",
+   "quote": "applicable law or in a good faith belief that such access, retention or disclosure is reasonably necessary to: (a) enforce any contracts with you; (b) respond to claims that any content"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://tailscale.com/dpa",
+   "quote": "of the risk to the rights and freedoms of data subjects. data breaches . we will notify you without undue delay (and in any event within seventy-two (72) hours) of any known breach of security leading to the accidental,"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://tailscale.com/.well-known/security.txt",
+   "quote": "Contact: mailto:security@tailscale.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://tailscale.com/privacy-policy",
+   "quote": "in the “contact us” section below at any time. your local laws (e.g., if you are a citizen or resident of the european economic area or a u.s. state that has a data privacy law offering consum"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "tailscale.com",
+  "reachable": true,
+  "homeUrl": "https://tailscale.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://tailscale.com/security",
+    "quote": "Security | Tailscale",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://tailscale.com/security",
+    "quote": "tion between devices. tailscale cannot read your traffic. soc 2 tailscale has completed a soc 2 type ii certification, meeting aicpa's trust s",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://tailscale.com/dpa-subprocessors",
+    "quote": "Subprocessors List · Tailscale",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://tailscale.com/privacy-policy",
+    "quote": "provider\" (depending on applicable law) as set forth in our data processing addendum with customers. this means that our customers are responsible for processing in",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://tailscale.com/privacy-policy",
+    "quote": "olicy applies where tailscale is a “data controller” (under gdpr) or “business” (under california law) of your information. this includes when w",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://tailscale.com/privacy-policy",
+    "quote": "and disclose your “personal information” (as defined in the california consumer privacy act (“ccpa”)). notice at collection the ccpa requires us to provide you with ce",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://tailscale.com/privacy-policy",
+    "quote": "pi requests and responses (“customer ai content”). customer ai content includes headers and message bodies of prompts and model outputs, which may contain your information. in addition to customer ai content",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://tailscale.com/privacy-policy",
+    "quote": "applicable law or in a good faith belief that such access, retention or disclosure is reasonably necessary to: (a) enforce any contracts with you; (b) respond to claims that any content",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://tailscale.com/dpa",
+    "quote": "of the risk to the rights and freedoms of data subjects. data breaches . we will notify you without undue delay (and in any event within seventy-two (72) hours) of any known breach of security leading to the accidental, ",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://tailscale.com/.well-known/security.txt",
+    "quote": "Contact: mailto:security@tailscale.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://tailscale.com/privacy-policy",
+    "quote": "in the “contact us” section below at any time. your local laws (e.g., if you are a citizen or resident of the european economic area or a u.s. state that has a data privacy law offering consum",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://tailscale.com/privacy-policy",
+   "security": "https://tailscale.com/security",
+   "trustCenter": null,
+   "subprocessors": "https://tailscale.com/dpa-subprocessors",
+   "securityTxt": "https://tailscale.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://tailscale.com/privacy-policy",
+   "https://tailscale.com/security",
+   "https://tailscale.com/dpa-subprocessors",
+   "https://tailscale.com/terms",
+   "https://tailscale.com/legal",
+   "https://tailscale.com/dpa",
+   "https://tailscale.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:47:26.446Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

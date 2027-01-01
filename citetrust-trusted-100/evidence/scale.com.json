@@ -1,0 +1,207 @@
+{
+ "company": "Scale AI",
+ "domain": "scale.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.scale.com/",
+   "quote": "Scale AI Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://scale.com/security",
+   "quote": "ertifications and reports, please visit our trust center. soc 2 type ii soc stands for the service organization controls created by the americ"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://scale.com/security",
+   "quote": "ease find the most recent report in scale's trust center. iso 27001 the international organization for standardization (iso) is an independent, gl"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://scale.com/legal/subprocessors",
+   "quote": "Scale Subprocessors | Scale AI"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://scale.com/legal/privacy",
+   "quote": "uk or switzerland can reach out to scale for a copy of its data processing addendum by contacting us at privacy@scale.com . in addition, scale has self-certified"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://scale.com/legal/privacy",
+   "quote": "103. if you are in an eu member state, you may contact our gdpr eu representative at scale@lionheartsquared.eu or by mail: lionheart squared ("
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://scale.com/legal/privacy",
+   "quote": "ection, “personal information” has the meaning given in the california consumer privacy act of 2018 (“ccpa”) but does not include information exempted from the scope of th"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://scale.com/blog/next-phase-us-ai-policy",
+   "quote": "ss, others will. china has already begun to export not only ai technologies, but also the standards and governance models that accompany them. the strategic consequences of losing that contest would e"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://scale.com/legal/privacy",
+   "quote": "privacy framework notice below. 8. data retention we will retain your personal information only for as long as is necessary for the purposes set out in section 4. how and why we use personal information."
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://scale.com/.well-known/security.txt",
+   "quote": "Contact: mailto:security@scale.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://scale.com/legal/modern-slavery-statement",
+   "quote": "our commitment to integrity begins with complying with all laws and regulations where we do business and is centered around respect for the individual, with zero tolerance for"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "scale.com",
+  "reachable": true,
+  "homeUrl": "https://scale.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.scale.com/",
+    "quote": "Scale AI Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://scale.com/security",
+    "quote": "ertifications and reports, please visit our trust center. soc 2 type ii soc stands for the service organization controls created by the americ",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://scale.com/security",
+    "quote": "ease find the most recent report in scale's trust center. iso 27001 the international organization for standardization (iso) is an independent, gl",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://scale.com/legal/subprocessors",
+    "quote": "Scale Subprocessors | Scale AI",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://scale.com/legal/privacy",
+    "quote": "uk or switzerland can reach out to scale for a copy of its data processing addendum by contacting us at privacy@scale.com . in addition, scale has self-certified",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://scale.com/legal/privacy",
+    "quote": "103. if you are in an eu member state, you may contact our gdpr eu representative at scale@lionheartsquared.eu or by mail: lionheart squared (",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://scale.com/legal/privacy",
+    "quote": "ection, “personal information” has the meaning given in the california consumer privacy act of 2018 (“ccpa”) but does not include information exempted from the scope of th",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://scale.com/blog/next-phase-us-ai-policy",
+    "quote": "ss, others will. china has already begun to export not only ai technologies, but also the standards and governance models that accompany them. the strategic consequences of losing that contest would e",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://scale.com/legal/privacy",
+    "quote": "privacy framework notice below. 8. data retention we will retain your personal information only for as long as is necessary for the purposes set out in section 4. how and why we use personal information.",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://scale.com/.well-known/security.txt",
+    "quote": "Contact: mailto:security@scale.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://scale.com/legal/modern-slavery-statement",
+    "quote": "our commitment to integrity begins with complying with all laws and regulations where we do business and is centered around respect for the individual, with zero tolerance for",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://scale.com/legal/privacy",
+   "security": "https://scale.com/security",
+   "trustCenter": "https://trust.scale.com/",
+   "subprocessors": "https://scale.com/legal/subprocessors",
+   "securityTxt": "https://scale.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://scale.com/legal/privacy",
+   "https://scale.com/legal/hr-privacy",
+   "https://trust.scale.com/",
+   "https://scale.com/security",
+   "https://scale.com/legal/subprocessors",
+   "https://scale.com/blog/next-phase-us-ai-policy",
+   "https://scale.com/legal/terms",
+   "https://scale.com/legal/modern-slavery-statement",
+   "https://scale.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 16,
+  "scannedAt": "2027-01-01T07:50:48.075Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

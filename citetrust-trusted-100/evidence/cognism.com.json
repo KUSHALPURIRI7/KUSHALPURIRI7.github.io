@@ -1,0 +1,204 @@
+{
+ "company": "Cognism",
+ "domain": "cognism.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.cognism.com/",
+   "quote": "Cognism Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.cognism.com/security",
+   "quote": "ive information security program aligned with iso 27001 and soc 2 frameworks, supported by dedicated security and compliance teams. contact sec"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.cognism.com/security",
+   "quote": "s a comprehensive information security program aligned with iso 27001 and soc 2 frameworks, supported by dedicated security and compliance teams. c"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.cognism.com/en/privacy-policy",
+   "quote": "ller or processor. where cognism is acting as a processor a data processing agreement with customers is in place and we act on the customer’s instructions. thereby t"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.cognism.com/security",
+   "quote": "-first data practices and independently audited controls. gdpr fully aligned with eu data protection regulations and privacy-first data hand"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.cognism.com/security",
+   "quote": "a protection regulations and privacy-first data handling. ccpa compliant with us state-level privacy laws including california regulations."
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.cognism.com/security",
+   "quote": "ns. workforce training: all employees complete security training during onboarding, with annual refresher training. role-specific technical training is provided where required. vulnerabili"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.cognism.com/en/privacy-policy",
+   "quote": "ith ” section. we have added a section on indicative data retention periods. overall updates and clarifications to improve readability and understanding"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.cognism.com/en/privacy-policy",
+   "quote": "and maintain, no security system can prevent all potential security breaches. if you have found a vulnerability or would like to report a security incident , you may send an email to security@cognism.com . 13. cha"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.cognism.com/en/privacy-policy",
+   "quote": "ke to report a security incident , you may send an email to security@cognism.com . 13. changes to this policy we may update this privacy policy,"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.cognism.com/en/privacy-policy",
+   "quote": "note : if you are a resident of united states with privacy laws click here for our us state-specific privacy policy to find out more about your privacy rights under"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "cognism.com",
+  "reachable": true,
+  "homeUrl": "https://www.cognism.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.cognism.com/",
+    "quote": "Cognism Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.cognism.com/security",
+    "quote": "ive information security program aligned with iso 27001 and soc 2 frameworks, supported by dedicated security and compliance teams. contact sec",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.cognism.com/security",
+    "quote": "s a comprehensive information security program aligned with iso 27001 and soc 2 frameworks, supported by dedicated security and compliance teams. c",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.cognism.com/en/privacy-policy",
+    "quote": "ller or processor. where cognism is acting as a processor a data processing agreement with customers is in place and we act on the customer’s instructions. thereby t",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.cognism.com/security",
+    "quote": "-first data practices and independently audited controls. gdpr fully aligned with eu data protection regulations and privacy-first data hand",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.cognism.com/security",
+    "quote": "a protection regulations and privacy-first data handling. ccpa compliant with us state-level privacy laws including california regulations.",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.cognism.com/security",
+    "quote": "ns. workforce training: all employees complete security training during onboarding, with annual refresher training. role-specific technical training is provided where required. vulnerabili",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.cognism.com/en/privacy-policy",
+    "quote": "ith ” section. we have added a section on indicative data retention periods. overall updates and clarifications to improve readability and understanding",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.cognism.com/en/privacy-policy",
+    "quote": "and maintain, no security system can prevent all potential security breaches. if you have found a vulnerability or would like to report a security incident , you may send an email to security@cognism.com . 13. cha",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.cognism.com/en/privacy-policy",
+    "quote": "ke to report a security incident , you may send an email to security@cognism.com . 13. changes to this policy we may update this privacy policy,",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.cognism.com/en/privacy-policy",
+    "quote": "note : if you are a resident of united states with privacy laws click here for our us state-specific privacy policy to find out more about your privacy rights under",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.cognism.com/en/privacy-policy",
+   "security": "https://www.cognism.com/security",
+   "trustCenter": "https://trust.cognism.com/",
+   "subprocessors": null,
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.cognism.com/en/privacy-policy",
+   "https://www.cognism.com/nl/privacy-policy",
+   "https://www.cognism.com/es/privacy-policy",
+   "https://trust.cognism.com/",
+   "https://www.cognism.com/security",
+   "https://www.cognism.com/terms-of-website-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T07:48:27.845Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

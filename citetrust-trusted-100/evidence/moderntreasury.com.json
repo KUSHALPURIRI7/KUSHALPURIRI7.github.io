@@ -1,0 +1,207 @@
+{
+ "company": "Modern Treasury",
+ "domain": "moderntreasury.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.moderntreasury.com/",
+   "quote": "Modern Treasury Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.moderntreasury.com/security",
+   "quote": "with the highest level of security for payment card data. soc 2 type ii and soc 1 type ii compliant soc 2 type ii and soc 1 type ii frameworks"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.moderntreasury.com/legal/subprocessor-list",
+   "quote": "Subprocessor List | Modern Treasury"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.moderntreasury.com/security",
+   "quote": "protect, detect, respond, and recover from cyber threats. dpa complying with gdpr, ccpa and cpra we understand the complexities of data proc"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+   "quote": "national. 12.1. scope. this section applies when the eu general data protection regulation, the uk general data protection regulation, or the swiss federal act on data pr"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+   "quote": "ntelligence technologies. for personal information that the california consumer privacy act covers, sardine acts as m-cubed’s service provider. see sardine’s privacy polic"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+   "quote": "icial intelligence. we do not use personal information to train large language models. we use ai tools from third-party providers in our work. those providers process personal"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.moderntreasury.com/legal/privacy-policy/2026-11-24",
+   "quote": "poses (for example, fraud detection) that requires a longer retention period. a “last interaction” means either the date which you last communicated with us"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+   "quote": "use for other confidential and sensitive information. if a security incident involves biometric data, m-cubed will notify affected individuals as the law requires. 4.11. questions and access. you"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.moderntreasury.com/legal/privacy-policy/2026-11-24",
+   "quote": "rovisions, including for international/eu/uk citizens 12.0 bug bounty 13.0 policy changes 14.0 contact us document version january 1, 2027 curre"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+   "quote": "ed to an individual. it includes “personal data” under the laws that use that term. section 1 explains which company is responsible for each activity"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "moderntreasury.com",
+  "reachable": true,
+  "homeUrl": "https://www.moderntreasury.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.moderntreasury.com/",
+    "quote": "Modern Treasury Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/security",
+    "quote": "with the highest level of security for payment card data. soc 2 type ii and soc 1 type ii compliant soc 2 type ii and soc 1 type ii frameworks",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/subprocessor-list",
+    "quote": "Subprocessor List | Modern Treasury",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/security",
+    "quote": "protect, detect, respond, and recover from cyber threats. dpa complying with gdpr, ccpa and cpra we understand the complexities of data proc",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+    "quote": "national. 12.1. scope. this section applies when the eu general data protection regulation, the uk general data protection regulation, or the swiss federal act on data pr",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+    "quote": "ntelligence technologies. for personal information that the california consumer privacy act covers, sardine acts as m-cubed’s service provider. see sardine’s privacy polic",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+    "quote": "icial intelligence. we do not use personal information to train large language models. we use ai tools from third-party providers in our work. those providers process personal",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/privacy-policy/2026-11-24",
+    "quote": "poses (for example, fraud detection) that requires a longer retention period. a “last interaction” means either the date which you last communicated with us",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+    "quote": "use for other confidential and sensitive information. if a security incident involves biometric data, m-cubed will notify affected individuals as the law requires. 4.11. questions and access. you",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/privacy-policy/2026-11-24",
+    "quote": "rovisions, including for international/eu/uk citizens 12.0 bug bounty 13.0 policy changes 14.0 contact us document version january 1, 2027 curre",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.moderntreasury.com/legal/privacy-policy",
+    "quote": "ed to an individual. it includes “personal data” under the laws that use that term. section 1 explains which company is responsible for each activity",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.moderntreasury.com/legal/privacy-policy",
+   "security": "https://www.moderntreasury.com/security",
+   "trustCenter": "https://trust.moderntreasury.com/",
+   "subprocessors": "https://www.moderntreasury.com/legal/subprocessor-list",
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.moderntreasury.com/legal/privacy-policy",
+   "https://www.moderntreasury.com/legal/privacy-policy/2026-11-24",
+   "https://www.moderntreasury.com/legal/privacy-policy/2025-12-01",
+   "https://trust.moderntreasury.com/",
+   "https://www.moderntreasury.com/security",
+   "https://www.moderntreasury.com/legal/subprocessor-list",
+   "https://www.moderntreasury.com/legal",
+   "https://www.moderntreasury.com/legal/customer-agreement",
+   "https://www.moderntreasury.com/legal/terms-of-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:47:09.016Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

@@ -1,0 +1,209 @@
+{
+ "company": "Humaans",
+ "domain": "humaans.io",
+ "tier": "Gold",
+ "scannerScore": 12,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [
+  {
+   "signal": "gdpr_mention",
+   "reason": "quote is navigation or menu text"
+  }
+ ],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.humaans.io/",
+   "quote": "Humaans Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "res and maintains multiple certifications, including soc 1, soc 2, soc 3 and iso 27001. in addition, all data is encrypted both in transit and at"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "multiple certifications, including soc 1, soc 2, soc 3 and iso 27001. in addition, all data is encrypted both in transit and at rest using strong en"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "d. within the applicable region, we may select among the ai sub-processors listed in annex c of our data processing addendum , subject to our data protection,"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "alf as a data processor. this processing is governed by our data processing addendum . controller: for data we collect independently — such as account registration"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://humaans.io/data-processing",
+   "quote": "not “sell” personal data (as that term is defined under the california consumer privacy act or any similar legislation). 4. confidentiality 4.1. humaans shall ensure tha"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "e do not use this data for the development, improvement, or training of general artificial intelligence or machine learning models. for more details, please see our ai terms . artificial intelligence fe"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "will need to make sure we know who we are dealing with. we retain this information only for as long as needed for the relevant purpose, as explained in the data retention section bel"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "we have put in place procedures to deal with any suspected personal data breach and will notify you and any applicable regulator of a breach where we are legally required to"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://humaans.io/security",
+   "quote": "oduct or have a security incident to report, please contact security@humaans.io . by providing a submission, you agree that you may not publicly disc"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://humaans.io/privacy",
+   "quote": "olicy. where do we store your data? our infrastructure is hosted on servers based in the european union. this allows us to meet specific regulatory"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "humaans.io",
+  "reachable": true,
+  "homeUrl": "https://humaans.io/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.humaans.io/",
+    "quote": "Humaans Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "res and maintains multiple certifications, including soc 1, soc 2, soc 3 and iso 27001. in addition, all data is encrypted both in transit and at",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "multiple certifications, including soc 1, soc 2, soc 3 and iso 27001. in addition, all data is encrypted both in transit and at rest using strong en",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "d. within the applicable region, we may select among the ai sub-processors listed in annex c of our data processing addendum , subject to our data protection,",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "alf as a data processor. this processing is governed by our data processing addendum . controller: for data we collect independently — such as account registration",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "about careers press kit referral programme partner with us gdpr security trust center legal cookie settings terms privacy dpa dora connect",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://humaans.io/data-processing",
+    "quote": "not “sell” personal data (as that term is defined under the california consumer privacy act or any similar legislation). 4. confidentiality 4.1. humaans shall ensure tha",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "e do not use this data for the development, improvement, or training of general artificial intelligence or machine learning models. for more details, please see our ai terms . artificial intelligence fe",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "will need to make sure we know who we are dealing with. we retain this information only for as long as needed for the relevant purpose, as explained in the data retention section bel",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "we have put in place procedures to deal with any suspected personal data breach and will notify you and any applicable regulator of a breach where we are legally required to",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://humaans.io/security",
+    "quote": "oduct or have a security incident to report, please contact security@humaans.io . by providing a submission, you agree that you may not publicly disc",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://humaans.io/privacy",
+    "quote": "olicy. where do we store your data? our infrastructure is hosted on servers based in the european union. this allows us to meet specific regulatory",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://humaans.io/privacy",
+   "security": "https://humaans.io/security",
+   "trustCenter": "https://trust.humaans.io/",
+   "subprocessors": null,
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://humaans.io/privacy",
+   "https://trust.humaans.io/",
+   "https://humaans.io/security",
+   "https://humaans.io/terms",
+   "https://humaans.io/data-processing",
+   "https://humaans.io/ai-terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 16,
+  "scannedAt": "2027-01-01T07:53:00.705Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

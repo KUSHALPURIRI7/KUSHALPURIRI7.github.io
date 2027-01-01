@@ -1,0 +1,82 @@
+# CiteTrust Trusted 64 (2027)
+
+> 64 SaaS, AI and fintech companies with the most transparent public trust and security information, re-checked on 1 January 2027. 14 Platinum, 50 Gold.
+
+The CiteTrust Trusted 64 (2027) is an independent, non-paid, automated review by CiteTrust (https://citetrust-app.cloud.run) of public web pages. It measures public trust transparency only, not the security of any company. Companies are listed alphabetically within each tier; the order is not a ranking.
+
+Tiers: Platinum = 12/12 verified signals (14 companies). Gold = 11/12 verified signals (50 companies). Only companies scoring 11/12 or higher after an evidence review are listed. Fewer than 100 qualified, so the list uses the real count.
+
+## Pages
+- [Leaderboard](https://kushalpuriri7.github.io/citetrust-trusted-100/): all 64 listed companies, filterable by tier, country and segment
+- [Methodology](https://kushalpuriri7.github.io/citetrust-trusted-100/methodology.html): the 12 signals, check date (1 January 2027), evidence review, limits, and how to request a correction or removal
+
+## Listed companies
+- [Clueso](https://kushalpuriri7.github.io/citetrust-trusted-100/company/clueso.io.html): Platinum, 12/12, India, AI
+- [Didit](https://kushalpuriri7.github.io/citetrust-trusted-100/company/didit.me.html): Platinum, 12/12, Spain, AI
+- [Eloquent AI](https://kushalpuriri7.github.io/citetrust-trusted-100/company/eloquentai.co.html): Platinum, 12/12, United States, Fintech
+- [Hootsuite](https://kushalpuriri7.github.io/citetrust-trusted-100/company/hootsuite.com.html): Platinum, 12/12, Canada, Martech
+- [Intercom](https://kushalpuriri7.github.io/citetrust-trusted-100/company/intercom.com.html): Platinum, 12/12, Ireland, Collaboration
+- [Invofox](https://kushalpuriri7.github.io/citetrust-trusted-100/company/invofox.com.html): Platinum, 12/12, Spain, AI
+- [Linear](https://kushalpuriri7.github.io/citetrust-trusted-100/company/linear.app.html): Platinum, 12/12, United States, Dev Tools
+- [Mattermost](https://kushalpuriri7.github.io/citetrust-trusted-100/company/mattermost.com.html): Platinum, 12/12, United States, B2B SaaS
+- [Mintlify](https://kushalpuriri7.github.io/citetrust-trusted-100/company/mintlify.com.html): Platinum, 12/12, United States, B2B SaaS
+- [MoEngage](https://kushalpuriri7.github.io/citetrust-trusted-100/company/moengage.com.html): Platinum, 12/12, India, Martech
+- [Octopus Deploy](https://kushalpuriri7.github.io/citetrust-trusted-100/company/octopus.com.html): Platinum, 12/12, Australia, Dev Tools
+- [Solve Intelligence](https://kushalpuriri7.github.io/citetrust-trusted-100/company/solveintelligence.com.html): Platinum, 12/12, United Kingdom, B2B SaaS
+- [Storyblok](https://kushalpuriri7.github.io/citetrust-trusted-100/company/storyblok.com.html): Platinum, 12/12, Austria, Dev Tools
+- [Supabase](https://kushalpuriri7.github.io/citetrust-trusted-100/company/supabase.com.html): Platinum, 12/12, United States, Dev Tools
+- [AiPrise](https://kushalpuriri7.github.io/citetrust-trusted-100/company/aiprise.com.html): Gold, 11/12, United States, Fintech
+- [Airbyte](https://kushalpuriri7.github.io/citetrust-trusted-100/company/airbyte.com.html): Gold, 11/12, United States, AI
+- [Airtable](https://kushalpuriri7.github.io/citetrust-trusted-100/company/airtable.com.html): Gold, 11/12, United States, Collaboration
+- [Amplitude](https://kushalpuriri7.github.io/citetrust-trusted-100/company/amplitude.com.html): Gold, 11/12, United States, Martech
+- [Archil](https://kushalpuriri7.github.io/citetrust-trusted-100/company/archil.com.html): Gold, 11/12, United States, AI
+- [Artisan](https://kushalpuriri7.github.io/citetrust-trusted-100/company/artisan.co.html): Gold, 11/12, United States, AI
+- [Asana](https://kushalpuriri7.github.io/citetrust-trusted-100/company/asana.com.html): Gold, 11/12, United States, Collaboration
+- [Atlassian](https://kushalpuriri7.github.io/citetrust-trusted-100/company/atlassian.com.html): Gold, 11/12, Australia, Collaboration
+- [Bugcrowd](https://kushalpuriri7.github.io/citetrust-trusted-100/company/bugcrowd.com.html): Gold, 11/12, Australia, Security
+- [Canva](https://kushalpuriri7.github.io/citetrust-trusted-100/company/canva.com.html): Gold, 11/12, Australia, Collaboration
+- [Cognism](https://kushalpuriri7.github.io/citetrust-trusted-100/company/cognism.com.html): Gold, 11/12, United Kingdom, Martech
+- [Cohere](https://kushalpuriri7.github.io/citetrust-trusted-100/company/cohere.com.html): Gold, 11/12, Canada, Data / AI
+- [CrowdStrike](https://kushalpuriri7.github.io/citetrust-trusted-100/company/crowdstrike.com.html): Gold, 11/12, United States, Security
+- [Darktrace](https://kushalpuriri7.github.io/citetrust-trusted-100/company/darktrace.com.html): Gold, 11/12, United Kingdom, Security
+- [Datadog](https://kushalpuriri7.github.io/citetrust-trusted-100/company/datadoghq.com.html): Gold, 11/12, United States, Dev Tools
+- [Figma](https://kushalpuriri7.github.io/citetrust-trusted-100/company/figma.com.html): Gold, 11/12, United States, Collaboration
+- [Fours](https://kushalpuriri7.github.io/citetrust-trusted-100/company/fours.com.html): Gold, 11/12, United States, B2B SaaS
+- [Front](https://kushalpuriri7.github.io/citetrust-trusted-100/company/front.com.html): Gold, 11/12, United States, B2B SaaS
+- [Gong](https://kushalpuriri7.github.io/citetrust-trusted-100/company/gong.io.html): Gold, 11/12, Israel, Martech
+- [Hadrius](https://kushalpuriri7.github.io/citetrust-trusted-100/company/hadrius.com.html): Gold, 11/12, United States, Fintech
+- [HiBob](https://kushalpuriri7.github.io/citetrust-trusted-100/company/hibob.com.html): Gold, 11/12, Israel, HR
+- [Humaans](https://kushalpuriri7.github.io/citetrust-trusted-100/company/humaans.io.html): Gold, 11/12, United Kingdom, AI
+- [Luciq (formerly Instabug)](https://kushalpuriri7.github.io/citetrust-trusted-100/company/luciq.ai.html): Gold, 11/12, Egypt, B2B SaaS
+- [Marqeta](https://kushalpuriri7.github.io/citetrust-trusted-100/company/marqeta.com.html): Gold, 11/12, United States, Fintech Infra
+- [Modern Treasury](https://kushalpuriri7.github.io/citetrust-trusted-100/company/moderntreasury.com.html): Gold, 11/12, United States, Fintech Infra
+- [Mux](https://kushalpuriri7.github.io/citetrust-trusted-100/company/mux.com.html): Gold, 11/12, United States, B2B SaaS
+- [Navattic](https://kushalpuriri7.github.io/citetrust-trusted-100/company/navattic.com.html): Gold, 11/12, United States, AI
+- [Notion](https://kushalpuriri7.github.io/citetrust-trusted-100/company/notion.so.html): Gold, 11/12, United States, Collaboration
+- [Openlayer](https://kushalpuriri7.github.io/citetrust-trusted-100/company/openlayer.com.html): Gold, 11/12, United States, AI
+- [Pipedrive](https://kushalpuriri7.github.io/citetrust-trusted-100/company/pipedrive.com.html): Gold, 11/12, Estonia, Martech
+- [Poll Everywhere](https://kushalpuriri7.github.io/citetrust-trusted-100/company/polleverywhere.com.html): Gold, 11/12, United States, B2B SaaS
+- [Postman](https://kushalpuriri7.github.io/citetrust-trusted-100/company/postman.com.html): Gold, 11/12, India, SaaS
+- [Resend](https://kushalpuriri7.github.io/citetrust-trusted-100/company/resend.com.html): Gold, 11/12, Remote / not stated, B2B SaaS
+- [Rollstack](https://kushalpuriri7.github.io/citetrust-trusted-100/company/rollstack.com.html): Gold, 11/12, United States, AI
+- [Rootly](https://kushalpuriri7.github.io/citetrust-trusted-100/company/rootly.com.html): Gold, 11/12, United States, B2B SaaS
+- [Scale AI](https://kushalpuriri7.github.io/citetrust-trusted-100/company/scale.com.html): Gold, 11/12, United States, AI
+- [Snyk](https://kushalpuriri7.github.io/citetrust-trusted-100/company/snyk.io.html): Gold, 11/12, United Kingdom, Security
+- [Sully](https://kushalpuriri7.github.io/citetrust-trusted-100/company/sully.ai.html): Gold, 11/12, United States, AI
+- [Synthesia](https://kushalpuriri7.github.io/citetrust-trusted-100/company/synthesia.io.html): Gold, 11/12, United Kingdom, Data / AI
+- [Tailscale](https://kushalpuriri7.github.io/citetrust-trusted-100/company/tailscale.com.html): Gold, 11/12, United States, Security
+- [Taktile](https://kushalpuriri7.github.io/citetrust-trusted-100/company/taktile.com.html): Gold, 11/12, United States, AI
+- [Teleport](https://kushalpuriri7.github.io/citetrust-trusted-100/company/goteleport.com.html): Gold, 11/12, United States, B2B SaaS
+- [Theneo](https://kushalpuriri7.github.io/citetrust-trusted-100/company/theneo.io.html): Gold, 11/12, Georgia, AI
+- [Tines](https://kushalpuriri7.github.io/citetrust-trusted-100/company/tines.com.html): Gold, 11/12, Ireland, Security
+- [Vanta](https://kushalpuriri7.github.io/citetrust-trusted-100/company/vanta.com.html): Gold, 11/12, United States, Security
+- [VantedgeAI](https://kushalpuriri7.github.io/citetrust-trusted-100/company/vantedgeai.com.html): Gold, 11/12, United States, Fintech
+- [Vapi](https://kushalpuriri7.github.io/citetrust-trusted-100/company/vapi.ai.html): Gold, 11/12, United States, AI
+- [Writesonic](https://kushalpuriri7.github.io/citetrust-trusted-100/company/writesonic.com.html): Gold, 11/12, India, AI
+- [Yuma AI](https://kushalpuriri7.github.io/citetrust-trusted-100/company/yuma.ai.html): Gold, 11/12, United States, AI
+- [Zip](https://kushalpuriri7.github.io/citetrust-trusted-100/company/ziphq.com.html): Gold, 11/12, United States, B2B SaaS
+
+## Related
+- [CiteTrust](https://citetrust-app.cloud.run)
+- [CiteTrust Trust Scanner](https://github.com/KUSHALPURIRI7/citetrust-trust-scanner)
+- [CiteTrust Trust Center Kit](https://github.com/KUSHALPURIRI7/trust-center-kit)

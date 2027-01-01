@@ -1,0 +1,208 @@
+{
+ "company": "Datadog",
+ "domain": "datadoghq.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.datadoghq.com/",
+   "quote": "Datadog Trust Center | Powered by SafeBase"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.datadoghq.com/privacy/",
+   "quote": "r an overview of our security posture and discussion of our soc 2 type 2 audit, iso 27001 certification, and participation in the cloud security"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.datadoghq.com/privacy/",
+   "quote": "security posture and discussion of our soc 2 type 2 audit, iso 27001 certification, and participation in the cloud security alliance. datadog has cr"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.datadoghq.com/legal/subprocessors/",
+   "quote": "Subprocessors List | Datadog"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.datadoghq.com/privacy/",
+   "quote": "e provide service-specific and other supplemental terms , a data processing addendum (dpa) , or a business associate agreement (baa), depending on the type of data"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.datadoghq.com/privacy/",
+   "quote": "outline how we align with certain regulations below. emea general data protection regulation (gdpr) in july 2020, the court of justice of the european union issued a decis"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.datadoghq.com/privacy/",
+   "quote": "for any onward transfers of personal data. united states california consumer privacy act (ccpa) and california privacy rights act (cpra) the ccpa is a landmark state l"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.datadoghq.com/legal/privacy/",
+   "quote": "legitimate and lawful purpose. to determine the appropriate retention period for personal information, we consider several factors, including: the terms of"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://trust.datadoghq.com/",
+   "quote": "registry for ansible content, was taken offline following a security incident. public reporting, which ansible has not confirmed, indicates that the activity began on decem"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.datadoghq.com/security.txt",
+   "quote": "Contact: mailto:security@datadoghq.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.datadoghq.com/legal/terms/",
+   "quote": "77 and the uk bribery act 2010; (b) comply with applicable laws administered by the u.s. commerce bureau of industry and security, u.s. treasury office of foreign assets control or other govern"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "datadoghq.com",
+  "reachable": true,
+  "homeUrl": "https://www.datadoghq.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.datadoghq.com/",
+    "quote": "Datadog Trust Center | Powered by SafeBase",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/privacy/",
+    "quote": "r an overview of our security posture and discussion of our soc 2 type 2 audit, iso 27001 certification, and participation in the cloud security",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/privacy/",
+    "quote": "security posture and discussion of our soc 2 type 2 audit, iso 27001 certification, and participation in the cloud security alliance. datadog has cr",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/legal/subprocessors/",
+    "quote": "Subprocessors List | Datadog",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/privacy/",
+    "quote": "e provide service-specific and other supplemental terms , a data processing addendum (dpa) , or a business associate agreement (baa), depending on the type of data",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/privacy/",
+    "quote": "outline how we align with certain regulations below. emea general data protection regulation (gdpr) in july 2020, the court of justice of the european union issued a decis",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/privacy/",
+    "quote": "for any onward transfers of personal data. united states california consumer privacy act (ccpa) and california privacy rights act (cpra) the ccpa is a landmark state l",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/legal/privacy/",
+    "quote": "legitimate and lawful purpose. to determine the appropriate retention period for personal information, we consider several factors, including: the terms of",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://trust.datadoghq.com/",
+    "quote": "registry for ansible content, was taken offline following a security incident. public reporting, which ansible has not confirmed, indicates that the activity began on decem",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/security.txt",
+    "quote": "Contact: mailto:security@datadoghq.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.datadoghq.com/legal/terms/",
+    "quote": "77 and the uk bribery act 2010; (b) comply with applicable laws administered by the u.s. commerce bureau of industry and security, u.s. treasury office of foreign assets control or other govern",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.datadoghq.com/privacy/",
+   "security": "https://www.datadoghq.com/trust/",
+   "trustCenter": "https://trust.datadoghq.com/",
+   "subprocessors": "https://www.datadoghq.com/legal/subprocessors/",
+   "securityTxt": "https://www.datadoghq.com/security.txt"
+  },
+  "pagesChecked": [
+   "https://www.datadoghq.com/privacy/",
+   "https://www.datadoghq.com/legal/privacy/",
+   "https://www.datadoghq.com/legal/applicant-candidate-privacy/",
+   "https://trust.datadoghq.com/",
+   "https://www.datadoghq.com/trust/",
+   "https://www.datadoghq.com/legal/subprocessors/",
+   "https://www.datadoghq.com/legal/",
+   "https://www.datadoghq.com/legal/terms/",
+   "https://www.datadoghq.com/legal/service-terms/",
+   "https://www.datadoghq.com/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:46:56.555Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

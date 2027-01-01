@@ -1,0 +1,207 @@
+{
+ "company": "Asana",
+ "domain": "asana.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://asana.com/trust",
+   "quote": "Trust at Asana • Asana"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://asana.com/privacy",
+   "quote": "and iso 27701 : 2019 certifications. we have also undergone soc 2 type 1 + hipaa and soc 2 type 2 + privacy audits. for more information on asana"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://asana.com/trust",
+   "quote": "lifornia, colorado, virginia, and more read documentation iso/iec 27001:2022 global standard for information security management systems read documen"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://asana.com/terms/subprocessors",
+   "quote": "Asana Subprocessors • Asana"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://asana.com/privacy",
+   "quote": "starter, advanced, enterprise, and enterprise+ customers a data processing addendum that incorporates data privacy frameworks between the eu, uk, switzerland, and"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://asana.com/privacy",
+   "quote": "a globally. eu / uk asana has established a comprehensive gdpr/uk gdpr compliance program and is committed to partnering with customers and ve"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://asana.com/privacy",
+   "quote": "r trust center . u.s. (federal and state) california the ccpa (as amended by cpra) is a law that provides california consumers certain rights"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://asana.com/terms/privacy-statement",
+   "quote": "project recommendations based on a collaborative filtering machine learning model, which infers relationships between users and projects based on which asana pro"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://asana.com/terms/privacy-statement",
+   "quote": "h as standard contractual clauses. data retention we will retain your information for the period necessary to fulfill the purposes outlined in this privacy statement, to make our product"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://asana.com/.well-known/security.txt",
+   "quote": "Contact: https://bugcrowd.com/asana"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://asana.com/privacy",
+   "quote": "rol your data regional data centers asana offers global data residency options with data centers in europe, australia, japan, and us so customers have"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "asana.com",
+  "reachable": true,
+  "homeUrl": "https://asana.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://asana.com/trust",
+    "quote": "Trust at Asana • Asana",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://asana.com/privacy",
+    "quote": "and iso 27701 : 2019 certifications. we have also undergone soc 2 type 1 + hipaa and soc 2 type 2 + privacy audits. for more information on asana",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://asana.com/trust",
+    "quote": "lifornia, colorado, virginia, and more read documentation iso/iec 27001:2022 global standard for information security management systems read documen",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://asana.com/terms/subprocessors",
+    "quote": "Asana Subprocessors • Asana",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://asana.com/privacy",
+    "quote": "starter, advanced, enterprise, and enterprise+ customers a data processing addendum that incorporates data privacy frameworks between the eu, uk, switzerland, and",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://asana.com/privacy",
+    "quote": "a globally. eu / uk asana has established a comprehensive gdpr/uk gdpr compliance program and is committed to partnering with customers and ve",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://asana.com/privacy",
+    "quote": "r trust center . u.s. (federal and state) california the ccpa (as amended by cpra) is a law that provides california consumers certain rights",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://asana.com/terms/privacy-statement",
+    "quote": "project recommendations based on a collaborative filtering machine learning model, which infers relationships between users and projects based on which asana pro",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://asana.com/terms/privacy-statement",
+    "quote": "h as standard contractual clauses. data retention we will retain your information for the period necessary to fulfill the purposes outlined in this privacy statement, to make our product",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://asana.com/.well-known/security.txt",
+    "quote": "Contact: https://bugcrowd.com/asana",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://asana.com/privacy",
+    "quote": "rol your data regional data centers asana offers global data residency options with data centers in europe, australia, japan, and us so customers have",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://asana.com/privacy",
+   "security": "https://trustcenter.asana.com/",
+   "trustCenter": "https://asana.com/trust",
+   "subprocessors": "https://asana.com/terms/subprocessors",
+   "securityTxt": "https://asana.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://asana.com/privacy",
+   "https://asana.com/terms/privacy-statement",
+   "https://asana.com/trust",
+   "https://trustcenter.asana.com/",
+   "https://asana.com/terms/subprocessors",
+   "https://asana.com/terms/terms-of-service",
+   "https://asana.com/terms/modern-slavery-statement",
+   "https://asana.com/terms",
+   "https://asana.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:47:47.469Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

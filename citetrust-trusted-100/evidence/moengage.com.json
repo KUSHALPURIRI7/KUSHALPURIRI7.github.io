@@ -1,0 +1,210 @@
+{
+ "company": "MoEngage",
+ "domain": "moengage.com",
+ "tier": "Platinum",
+ "scannerScore": 12,
+ "verifiedScore": 12,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.moengage.com/",
+   "quote": "Trust Vault"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.moengage.com/scale-and-security/",
+   "quote": "22301 - 2019 learn more iso 27001 - 2022 learn more soc 2 type 2 attestation learn more csa star level 2 learn more ccpa complian"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.moengage.com/scale-and-security/",
+   "quote": "- 2019 learn more bcms iso 22301 - 2019 learn more iso 27001 - 2022 learn more soc 2 type 2 attestation learn more csa star level 2"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.moengage.com/moengage-list-of-sub-processors/",
+   "quote": "MoEngage List of sub-processors | MoEngage"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.moengage.com/privacy-policy/",
+   "quote": "the transfer is through one of the following mechanisms: data processing agreements (dpas) with standard contractual clauses (sccs) approved by the european commi"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.moengage.com/privacy-policy/",
+   "quote": "nal information outside your country of residence (example: gdpr). if your jurisdiction requires consent to process your personal information wh"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.moengage.com/privacy-policy/",
+   "quote": "16. additional information for california residents the california consumer privacy act 2018 (ccpa) and its upcoming amendments such as the california privacy rights a"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.moengage.com/privacy-policy/",
+   "quote": "bligations on the parties to the transfer. for further details, see the european commission model contracts for the transfer of personal information to third countries. the enti"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.moengage.com/privacy-policy/",
+   "quote": "ically, at your option. 20. data retention we will only retain your personal information for as long as necessary to fulfill the purposes we collected it for legal and regulatory retention requ"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.moengage.com/privacy-policy/",
+   "quote": "“personal data” (as defined in applicable state statutes on security breach notification) via email or conspicuous posting on our platform in the most expedient"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.moengage.com/security.txt",
+   "quote": "Contact: mailto:security@moengage.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.moengage.com/privacy-policy/",
+   "quote": "e required time frame under the applicable data protection laws by using appropriate apis. 15.1.1 for end users: moengage is a service provider t"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "moengage.com",
+  "reachable": true,
+  "homeUrl": "https://www.moengage.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.moengage.com/",
+    "quote": "Trust Vault",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.moengage.com/scale-and-security/",
+    "quote": "22301 - 2019 learn more iso 27001 - 2022 learn more soc 2 type 2 attestation learn more csa star level 2 learn more ccpa complian",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.moengage.com/scale-and-security/",
+    "quote": "- 2019 learn more bcms iso 22301 - 2019 learn more iso 27001 - 2022 learn more soc 2 type 2 attestation learn more csa star level 2",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.moengage.com/moengage-list-of-sub-processors/",
+    "quote": "MoEngage List of sub-processors | MoEngage",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.moengage.com/privacy-policy/",
+    "quote": "the transfer is through one of the following mechanisms: data processing agreements (dpas) with standard contractual clauses (sccs) approved by the european commi",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.moengage.com/privacy-policy/",
+    "quote": "nal information outside your country of residence (example: gdpr). if your jurisdiction requires consent to process your personal information wh",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.moengage.com/privacy-policy/",
+    "quote": "16. additional information for california residents the california consumer privacy act 2018 (ccpa) and its upcoming amendments such as the california privacy rights a",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.moengage.com/privacy-policy/",
+    "quote": "bligations on the parties to the transfer. for further details, see the european commission model contracts for the transfer of personal information to third countries. the enti",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.moengage.com/privacy-policy/",
+    "quote": "ically, at your option. 20. data retention we will only retain your personal information for as long as necessary to fulfill the purposes we collected it for legal and regulatory retention requ",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.moengage.com/privacy-policy/",
+    "quote": "“personal data” (as defined in applicable state statutes on security breach notification) via email or conspicuous posting on our platform in the most expedient",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.moengage.com/security.txt",
+    "quote": "Contact: mailto:security@moengage.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.moengage.com/privacy-policy/",
+    "quote": "e required time frame under the applicable data protection laws by using appropriate apis. 15.1.1 for end users: moengage is a service provider t",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.moengage.com/privacy-policy/",
+   "security": "https://www.moengage.com/scale-and-security/",
+   "trustCenter": "https://trust.moengage.com/",
+   "subprocessors": "https://www.moengage.com/moengage-list-of-sub-processors/",
+   "securityTxt": "https://www.moengage.com/security.txt"
+  },
+  "pagesChecked": [
+   "https://www.moengage.com/privacy-policy/",
+   "https://trust.moengage.com/",
+   "https://www.moengage.com/scale-and-security/",
+   "https://www.moengage.com/moengage-list-of-sub-processors/",
+   "https://www.moengage.com/terms-of-use/",
+   "https://www.moengage.com/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T07:48:52.309Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

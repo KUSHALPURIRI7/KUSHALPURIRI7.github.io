@@ -1,0 +1,206 @@
+{
+ "company": "Atlassian",
+ "domain": "atlassian.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://www.atlassian.com/trust",
+   "quote": "Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.atlassian.com/trust",
+   "quote": "ipaa\",\"https://www.atlassian.com/trust/compliance/resources/soc2\",\"https://www.atlassian.com/trust/compliance/resources/vpat\",\"https://www.atlas"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.atlassian.com/trust/data-protection",
+   "quote": "435p284jwu30f3po78r.png\"},\"alttext\":{\"type\":\"text\",\"value\":\"iso 27001 logo\"},\"objectfit\":{\"type\":\"select\",\"value\":\"contain\"},\"tabletheight\":{\"type\":\""
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.atlassian.com/legal/sub-processors",
+   "quote": "List of Data Subprocessors | Atlassian"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.atlassian.com/legal/privacy-policy",
+   "quote": "der on behalf of our customers, as further specified in the data processing addendum entered into with those customers. when atlassian processes personal informatio"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.atlassian.com/legal/privacy-policy",
+   "quote": "r de-identify data. legitimate interests (article 6(1)(f) gdpr) to provide the services and personalize your experience; to develop and imp"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.atlassian.com/legal/privacy-policy",
+   "quote": "sts for assistance, to analyze crash information, and to repair and improve the services, including for development, training, or fine-tuning of machine learning and artificial intelligence models. we may"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.atlassian.com/legal/privacy-policy",
+   "quote": "r use until deletion is possible. account information: we retain your account information for as long as your account is active and a reasonable period thereafter in case you decide to re-activate the services. we also r"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.atlassian.com/legal/data-processing-addendum",
+   "quote": "ity of the cloud products during a subscription term. 3.2 security incidents . atlassian must notify customer without undue delay and, where feasible, no later than seventy-two (72) hours after becoming aware of a securi"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.atlassian.com/.well-known/security.txt",
+   "quote": "Contact: https://www.atlassian.com/trust/security/report-a-vulnerability"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.atlassian.com/legal/privacy-policy",
+   "quote": "legal bases for doing so under applicable data protection laws. the legal bases depend on the services you use and how you use them. this means we collect and use your information only wher"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "atlassian.com",
+  "reachable": true,
+  "homeUrl": "https://www.atlassian.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/trust",
+    "quote": "Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/trust",
+    "quote": "ipaa\",\"https://www.atlassian.com/trust/compliance/resources/soc2\",\"https://www.atlassian.com/trust/compliance/resources/vpat\",\"https://www.atlas",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/trust/data-protection",
+    "quote": "435p284jwu30f3po78r.png\"},\"alttext\":{\"type\":\"text\",\"value\":\"iso 27001 logo\"},\"objectfit\":{\"type\":\"select\",\"value\":\"contain\"},\"tabletheight\":{\"type\":\"",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/legal/sub-processors",
+    "quote": "List of Data Subprocessors | Atlassian",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/legal/privacy-policy",
+    "quote": "der on behalf of our customers, as further specified in the data processing addendum entered into with those customers. when atlassian processes personal informatio",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/legal/privacy-policy",
+    "quote": "r de-identify data. legitimate interests (article 6(1)(f) gdpr) to provide the services and personalize your experience; to develop and imp",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/legal/privacy-policy",
+    "quote": "sts for assistance, to analyze crash information, and to repair and improve the services, including for development, training, or fine-tuning of machine learning and artificial intelligence models. we may",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/legal/privacy-policy",
+    "quote": "r use until deletion is possible. account information: we retain your account information for as long as your account is active and a reasonable period thereafter in case you decide to re-activate the services. we also r",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/legal/data-processing-addendum",
+    "quote": "ity of the cloud products during a subscription term. 3.2 security incidents . atlassian must notify customer without undue delay and, where feasible, no later than seventy-two (72) hours after becoming aware of a securi",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/.well-known/security.txt",
+    "quote": "Contact: https://www.atlassian.com/trust/security/report-a-vulnerability",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.atlassian.com/legal/privacy-policy",
+    "quote": "legal bases for doing so under applicable data protection laws. the legal bases depend on the services you use and how you use them. this means we collect and use your information only wher",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.atlassian.com/legal/privacy-policy",
+   "security": "https://www.atlassian.com/trust/data-protection",
+   "trustCenter": "https://www.atlassian.com/trust",
+   "subprocessors": "https://www.atlassian.com/legal/sub-processors",
+   "securityTxt": "https://www.atlassian.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://www.atlassian.com/legal/privacy-policy",
+   "https://www.atlassian.com/trust",
+   "https://www.atlassian.com/trust/data-protection",
+   "https://www.atlassian.com/legal/sub-processors",
+   "https://www.atlassian.com/legal",
+   "https://www.atlassian.com/legal/data-processing-addendum",
+   "https://www.atlassian.com/legal/data-transfer-impact-assessment",
+   "https://www.atlassian.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:49:55.181Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

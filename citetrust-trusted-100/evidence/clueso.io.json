@@ -1,0 +1,209 @@
+{
+ "company": "Clueso",
+ "domain": "clueso.io",
+ "tier": "Platinum",
+ "scannerScore": 12,
+ "verifiedScore": 12,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://www.clueso.io/security",
+   "quote": "Clueso Security: SOC 2, ISO 27001, GDPR, and AI Privacy"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.clueso.io/legal/privacy",
+   "quote": "and a documented incident response process. clueso holds a soc 2 type ii report from an independent cpa firm and is certified to iso/iec 27001."
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.clueso.io/legal/privacy",
+   "quote": "ii report from an independent cpa firm and is certified to iso/iec 27001. no method of transmission or storage is completely secure, and we cannot guara"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.clueso.io/legal/subprocessors",
+   "quote": "Sub-processors | Clueso"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.clueso.io/legal/privacy",
+   "quote": "the controller. where we act as a processor, the applicable data processing agreement governs. our standard data processing agreement applies automatically to every"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.clueso.io/legal/privacy",
+   "quote": "how to opt out. 6. lawful bases for processing where the gdpr or uk gdpr applies and clueso acts as a controller , we rely on the following l"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.clueso.io/legal/privacy",
+   "quote": "hts this section applies to california residents under the california consumer privacy act, as amended by the california privacy rights act (together, the “ccpa”). cate"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.clueso.io/legal/privacy",
+   "quote": "iceover script or audio to monitor the quality and cost of ai features, model inputs and outputs on some paths are also recorded by our llm observability pro"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.clueso.io/legal/privacy",
+   "quote": "video and html/dom data associated with your recordings is retained for the duration of your subscription and for up to thirty (30) days following account closure or deletion of the relevant content, after which it i"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.clueso.io/security",
+   "quote": "he deletion in writing on request. incident response. if a security incident affects your data, we'll tell you without undue delay and within 72 hours. we don't train ai on your content clueso doesn't train ai models on"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.clueso.io/security",
+   "quote": "data-⁠flow diagrams, including one for clueso agents. email security@clueso.io with anything else. security questions is clueso soc 2 compliant?"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.clueso.io/security",
+   "quote": "eso stores recordings, videos, and articles in one of three aws regions: mumbai, frankfurt, or california. enterprise customers tell us which region t"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "clueso.io",
+  "reachable": true,
+  "homeUrl": "https://www.clueso.io/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://www.clueso.io/security",
+    "quote": "Clueso Security: SOC 2, ISO 27001, GDPR, and AI Privacy",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/privacy",
+    "quote": "and a documented incident response process. clueso holds a soc 2 type ii report from an independent cpa firm and is certified to iso/iec 27001.",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/privacy",
+    "quote": "ii report from an independent cpa firm and is certified to iso/iec 27001. no method of transmission or storage is completely secure, and we cannot guara",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/subprocessors",
+    "quote": "Sub-processors | Clueso",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/privacy",
+    "quote": "the controller. where we act as a processor, the applicable data processing agreement governs. our standard data processing agreement applies automatically to every",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/privacy",
+    "quote": "how to opt out. 6. lawful bases for processing where the gdpr or uk gdpr applies and clueso acts as a controller , we rely on the following l",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/privacy",
+    "quote": "hts this section applies to california residents under the california consumer privacy act, as amended by the california privacy rights act (together, the “ccpa”). cate",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/privacy",
+    "quote": "iceover script or audio to monitor the quality and cost of ai features, model inputs and outputs on some paths are also recorded by our llm observability pro",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.clueso.io/legal/privacy",
+    "quote": "video and html/dom data associated with your recordings is retained for the duration of your subscription and for up to thirty (30) days following account closure or deletion of the relevant content, after which it i",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.clueso.io/security",
+    "quote": "he deletion in writing on request. incident response. if a security incident affects your data, we'll tell you without undue delay and within 72 hours. we don't train ai on your content clueso doesn't train ai models on ",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.clueso.io/security",
+    "quote": "data-⁠flow diagrams, including one for clueso agents. email security@clueso.io with anything else. security questions is clueso soc 2 compliant?",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.clueso.io/security",
+    "quote": "eso stores recordings, videos, and articles in one of three aws regions: mumbai, frankfurt, or california. enterprise customers tell us which region t",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.clueso.io/legal/privacy",
+   "security": "https://www.clueso.io/security",
+   "trustCenter": null,
+   "subprocessors": "https://www.clueso.io/legal/subprocessors",
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.clueso.io/legal/privacy",
+   "https://www.clueso.io/security",
+   "https://www.clueso.io/legal/subprocessors",
+   "https://www.clueso.io/legal/terms",
+   "https://www.clueso.io/legal/dpa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:54:38.458Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

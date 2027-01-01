@@ -1,0 +1,207 @@
+{
+ "company": "Airtable",
+ "domain": "airtable.com",
+ "tier": "Gold",
+ "scannerScore": 11,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://www.airtable.com/company/trust-and-security",
+   "quote": "Trust & Security | Airtable"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.airtable.com/company/trust-and-security",
+   "quote": "erprise plan. compliance and certifications at airtable soc 2 type 2 airtable has undergone a service organization controls audit (soc 2 ty"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://www.airtable.com/company/trust-and-security",
+   "quote": "es@airtable.com to request airtable's most recent report. iso/iec 27001 iso/iec 27001:2022 is a specification for an information security management"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.airtable.com/company/subprocessors",
+   "quote": "Airtable Subprocessors | Airtable"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.airtable.com/company/trust-and-security",
+   "quote": "bout airtable’s privacy practices in our privacy policy . data processing addendum you can sign our data processing addendum (dpa) by entering your information"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.airtable.com/company/privacy",
+   "quote": "g b. marketing and advertising c. your privacy rights d. general data protection regulation (gdpr) representatives: 11. disclosures to residents of alabama, california, c"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.airtable.com/company/privacy",
+   "quote": "ders” or “processors” (as these terms are defined under the ccpa or other applicable us state privacy laws). to learn more about gpc, please vi"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.airtable.com/company/privacy",
+   "quote": "ion in any such program, which may involve the provision by airtable partners of implementation, training, app-building, base-building, or other similar services. consent. this include"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.airtable.com/company/privacy",
+   "quote": "anding the foregoing, you acknowledge and agree that we may retain, take possession of, delete, or deny you access to your content if we believe, in our sole discretion, that"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.airtable.com/company/trust-and-security",
+   "quote": "ed a security-related issue, please report the issue on our hackerone bug bounty program or contact us at security@airtable.com. contact security t"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.airtable.com/company/trust-and-security",
+   "quote": "acy program is designed for compliance with global privacy laws and regulations, including europe’s general data protection regulation (gdpr) and the united kingdom gdpr.you"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "airtable.com",
+  "reachable": true,
+  "homeUrl": "https://www.airtable.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/trust-and-security",
+    "quote": "Trust & Security | Airtable",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/trust-and-security",
+    "quote": "erprise plan. compliance and certifications at airtable soc 2 type 2 airtable has undergone a service organization controls audit (soc 2 ty",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/trust-and-security",
+    "quote": "es@airtable.com to request airtable's most recent report. iso/iec 27001 iso/iec 27001:2022 is a specification for an information security management",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/subprocessors",
+    "quote": "Airtable Subprocessors | Airtable",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/trust-and-security",
+    "quote": "bout airtable’s privacy practices in our privacy policy . data processing addendum you can sign our data processing addendum (dpa) by entering your information",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/privacy",
+    "quote": "g b. marketing and advertising c. your privacy rights d. general data protection regulation (gdpr) representatives: 11. disclosures to residents of alabama, california, c",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/privacy",
+    "quote": "ders” or “processors” (as these terms are defined under the ccpa or other applicable us state privacy laws). to learn more about gpc, please vi",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/privacy",
+    "quote": "ion in any such program, which may involve the provision by airtable partners of implementation, training, app-building, base-building, or other similar services. consent. this include",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/privacy",
+    "quote": "anding the foregoing, you acknowledge and agree that we may retain, take possession of, delete, or deny you access to your content if we believe, in our sole discretion, that",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": false,
+    "evidence": null,
+    "quote": null,
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/trust-and-security",
+    "quote": "ed a security-related issue, please report the issue on our hackerone bug bounty program or contact us at security@airtable.com. contact security t",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.airtable.com/company/trust-and-security",
+    "quote": "acy program is designed for compliance with global privacy laws and regulations, including europe’s general data protection regulation (gdpr) and the united kingdom gdpr.you",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.airtable.com/company/privacy",
+   "security": "https://www.airtable.com/company/trust-and-security",
+   "trustCenter": null,
+   "subprocessors": "https://www.airtable.com/company/subprocessors",
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.airtable.com/company/privacy",
+   "https://www.airtable.com/company/trust-and-security",
+   "https://www.airtable.com/company/subprocessors",
+   "https://www.airtable.com/company/terms-and-policies",
+   "https://www.airtable.com/company/tos"
+  ],
+  "robotsSkipped": [
+   "https://airtable.com/shrxzlIweOYYaBBuv"
+  ],
+  "notes": [
+   "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:47:35.932Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

@@ -1,0 +1,520 @@
+{
+ "title": "CiteTrust Trusted 64 (2027)",
+ "count": 64,
+ "platinum": 14,
+ "gold": 50,
+ "companies": [
+  {
+   "name": "Clueso",
+   "domain": "clueso.io",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "India",
+   "segment": "AI"
+  },
+  {
+   "name": "Didit",
+   "domain": "didit.me",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "Spain",
+   "segment": "AI"
+  },
+  {
+   "name": "Eloquent AI",
+   "domain": "eloquentai.co",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "United States",
+   "segment": "Fintech"
+  },
+  {
+   "name": "Hootsuite",
+   "domain": "hootsuite.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "Canada",
+   "segment": "Martech"
+  },
+  {
+   "name": "Intercom",
+   "domain": "intercom.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "Ireland",
+   "segment": "Collaboration"
+  },
+  {
+   "name": "Invofox",
+   "domain": "invofox.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "Spain",
+   "segment": "AI"
+  },
+  {
+   "name": "Linear",
+   "domain": "linear.app",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "United States",
+   "segment": "Dev Tools"
+  },
+  {
+   "name": "Mattermost",
+   "domain": "mattermost.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Mintlify",
+   "domain": "mintlify.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "MoEngage",
+   "domain": "moengage.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "India",
+   "segment": "Martech"
+  },
+  {
+   "name": "Octopus Deploy",
+   "domain": "octopus.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "Australia",
+   "segment": "Dev Tools"
+  },
+  {
+   "name": "Solve Intelligence",
+   "domain": "solveintelligence.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "United Kingdom",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Storyblok",
+   "domain": "storyblok.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "Austria",
+   "segment": "Dev Tools"
+  },
+  {
+   "name": "Supabase",
+   "domain": "supabase.com",
+   "tier": "Platinum",
+   "score": 12,
+   "country": "United States",
+   "segment": "Dev Tools"
+  },
+  {
+   "name": "AiPrise",
+   "domain": "aiprise.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Fintech"
+  },
+  {
+   "name": "Airbyte",
+   "domain": "airbyte.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Airtable",
+   "domain": "airtable.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Collaboration"
+  },
+  {
+   "name": "Amplitude",
+   "domain": "amplitude.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Martech"
+  },
+  {
+   "name": "Archil",
+   "domain": "archil.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Artisan",
+   "domain": "artisan.co",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Asana",
+   "domain": "asana.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Collaboration"
+  },
+  {
+   "name": "Atlassian",
+   "domain": "atlassian.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Australia",
+   "segment": "Collaboration"
+  },
+  {
+   "name": "Bugcrowd",
+   "domain": "bugcrowd.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Australia",
+   "segment": "Security"
+  },
+  {
+   "name": "Canva",
+   "domain": "canva.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Australia",
+   "segment": "Collaboration"
+  },
+  {
+   "name": "Cognism",
+   "domain": "cognism.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United Kingdom",
+   "segment": "Martech"
+  },
+  {
+   "name": "Cohere",
+   "domain": "cohere.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Canada",
+   "segment": "Data / AI"
+  },
+  {
+   "name": "CrowdStrike",
+   "domain": "crowdstrike.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Security"
+  },
+  {
+   "name": "Darktrace",
+   "domain": "darktrace.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United Kingdom",
+   "segment": "Security"
+  },
+  {
+   "name": "Datadog",
+   "domain": "datadoghq.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Dev Tools"
+  },
+  {
+   "name": "Figma",
+   "domain": "figma.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Collaboration"
+  },
+  {
+   "name": "Fours",
+   "domain": "fours.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Front",
+   "domain": "front.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Gong",
+   "domain": "gong.io",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Israel",
+   "segment": "Martech"
+  },
+  {
+   "name": "Hadrius",
+   "domain": "hadrius.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Fintech"
+  },
+  {
+   "name": "HiBob",
+   "domain": "hibob.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Israel",
+   "segment": "HR"
+  },
+  {
+   "name": "Humaans",
+   "domain": "humaans.io",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United Kingdom",
+   "segment": "AI"
+  },
+  {
+   "name": "Luciq (formerly Instabug)",
+   "domain": "luciq.ai",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Egypt",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Marqeta",
+   "domain": "marqeta.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Fintech Infra"
+  },
+  {
+   "name": "Modern Treasury",
+   "domain": "moderntreasury.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Fintech Infra"
+  },
+  {
+   "name": "Mux",
+   "domain": "mux.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Navattic",
+   "domain": "navattic.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Notion",
+   "domain": "notion.so",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Collaboration"
+  },
+  {
+   "name": "Openlayer",
+   "domain": "openlayer.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Pipedrive",
+   "domain": "pipedrive.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Estonia",
+   "segment": "Martech"
+  },
+  {
+   "name": "Poll Everywhere",
+   "domain": "polleverywhere.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Postman",
+   "domain": "postman.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "India",
+   "segment": "SaaS"
+  },
+  {
+   "name": "Resend",
+   "domain": "resend.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Remote / not stated",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Rollstack",
+   "domain": "rollstack.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Rootly",
+   "domain": "rootly.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Scale AI",
+   "domain": "scale.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Snyk",
+   "domain": "snyk.io",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United Kingdom",
+   "segment": "Security"
+  },
+  {
+   "name": "Sully",
+   "domain": "sully.ai",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Synthesia",
+   "domain": "synthesia.io",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United Kingdom",
+   "segment": "Data / AI"
+  },
+  {
+   "name": "Tailscale",
+   "domain": "tailscale.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Security"
+  },
+  {
+   "name": "Taktile",
+   "domain": "taktile.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Teleport",
+   "domain": "goteleport.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  },
+  {
+   "name": "Theneo",
+   "domain": "theneo.io",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Georgia",
+   "segment": "AI"
+  },
+  {
+   "name": "Tines",
+   "domain": "tines.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "Ireland",
+   "segment": "Security"
+  },
+  {
+   "name": "Vanta",
+   "domain": "vanta.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Security"
+  },
+  {
+   "name": "VantedgeAI",
+   "domain": "vantedgeai.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "Fintech"
+  },
+  {
+   "name": "Vapi",
+   "domain": "vapi.ai",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Writesonic",
+   "domain": "writesonic.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "India",
+   "segment": "AI"
+  },
+  {
+   "name": "Yuma AI",
+   "domain": "yuma.ai",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "AI"
+  },
+  {
+   "name": "Zip",
+   "domain": "ziphq.com",
+   "tier": "Gold",
+   "score": 11,
+   "country": "United States",
+   "segment": "B2B SaaS"
+  }
+ ]
+}

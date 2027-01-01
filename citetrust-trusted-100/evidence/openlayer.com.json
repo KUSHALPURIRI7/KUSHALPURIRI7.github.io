@@ -1,0 +1,208 @@
+{
+ "company": "Openlayer",
+ "domain": "openlayer.com",
+ "tier": "Gold",
+ "scannerScore": 12,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [
+  {
+   "signal": "iso27001_claim",
+   "reason": "quote does not support a certification claim"
+  }
+ ],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://trust.openlayer.com/",
+   "quote": "Openlayer Trust Center"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "with leading industry frameworks and regulations, including soc 2, iso 27001, gdpr, and hipaa (in each case, as applicable to our operations). fo"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "ode, manage projects, and build our software. an up-to-date list of our subprocessors is available on our trust center at trust.openlayer.com . the cookies and track"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "ed by our agreement with the relevant client, including our data processing agreement , and by that client’s own privacy policy. it is our policy to treat all custom"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "try frameworks and regulations, including soc 2, iso 27001, gdpr, and hipaa (in each case, as applicable to our operations). for more informatio"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "ith a data protection authority. 12. california residents (ccpa) this notice does not apply to employment-related personal information collect"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "ts, prompts and completions, traces, and logs, that can contain personal information about third parties (“customer data”). with respect to customer data, openlayer acts merely as a “processor,” proce"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "our internal data management policy. in any event, we will retain your personal information only as long as necessary to accomplish the relevant purpose, or as required to comply with our legal obl"
+  },
+  {
+   "id": "breach_notification",
+   "label": "Breach notification",
+   "evidence": "https://www.openlayer.com/data-processing-agreement",
+   "quote": "tomer's obligations relating to the security of processing, personal data breach notification, data protection impact assessments, and prior consultation with supervi"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "privacy policy cookie policy data processing agreement responsible disclosure 2026 openlayer. all rights reserved."
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://www.openlayer.com/privacy-policy",
+   "quote": "s. 3. storage and processing our cloud (saas) platform is hosted on amazon web services (aws) in the united states (primarily the aws us-west-2 reg"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "openlayer.com",
+  "reachable": true,
+  "homeUrl": "https://www.openlayer.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://trust.openlayer.com/",
+    "quote": "Openlayer Trust Center",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "with leading industry frameworks and regulations, including soc 2, iso 27001, gdpr, and hipaa (in each case, as applicable to our operations). fo",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "ading industry frameworks and regulations, including soc 2, iso 27001, gdpr, and hipaa (in each case, as applicable to our operations). for more info",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "ode, manage projects, and build our software. an up-to-date list of our subprocessors is available on our trust center at trust.openlayer.com . the cookies and track",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "ed by our agreement with the relevant client, including our data processing agreement , and by that client’s own privacy policy. it is our policy to treat all custom",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "try frameworks and regulations, including soc 2, iso 27001, gdpr, and hipaa (in each case, as applicable to our operations). for more informatio",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "ith a data protection authority. 12. california residents (ccpa) this notice does not apply to employment-related personal information collect",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "ts, prompts and completions, traces, and logs, that can contain personal information about third parties (“customer data”). with respect to customer data, openlayer acts merely as a “processor,” proce",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "our internal data management policy. in any event, we will retain your personal information only as long as necessary to accomplish the relevant purpose, or as required to comply with our legal obl",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/data-processing-agreement",
+    "quote": "tomer's obligations relating to the security of processing, personal data breach notification, data protection impact assessments, and prior consultation with supervi",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "privacy policy cookie policy data processing agreement responsible disclosure 2026 openlayer. all rights reserved.",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://www.openlayer.com/privacy-policy",
+    "quote": "s. 3. storage and processing our cloud (saas) platform is hosted on amazon web services (aws) in the united states (primarily the aws us-west-2 reg",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://www.openlayer.com/privacy-policy",
+   "security": "https://www.openlayer.com/security",
+   "trustCenter": "https://trust.openlayer.com/",
+   "subprocessors": null,
+   "securityTxt": null
+  },
+  "pagesChecked": [
+   "https://www.openlayer.com/privacy-policy",
+   "https://trust.openlayer.com/",
+   "https://www.openlayer.com/security",
+   "https://www.openlayer.com/terms-of-service",
+   "https://www.openlayer.com/data-processing-agreement"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:53:23.133Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}

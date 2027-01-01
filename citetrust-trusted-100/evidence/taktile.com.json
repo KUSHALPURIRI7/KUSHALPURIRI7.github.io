@@ -1,0 +1,207 @@
+{
+ "company": "Taktile",
+ "domain": "taktile.com",
+ "tier": "Gold",
+ "scannerScore": 12,
+ "verifiedScore": 11,
+ "maxScore": 12,
+ "evidenceCorrections": [
+  {
+   "signal": "breach_notification",
+   "reason": "quote is navigation or menu text"
+  }
+ ],
+ "verifiedSignals": [
+  {
+   "id": "trust_center_or_security_page",
+   "label": "Trust center or security page",
+   "evidence": "https://taktile.com/security-governance",
+   "quote": "Security | Taktile"
+  },
+  {
+   "id": "soc2_claim",
+   "label": "SOC 2 claim",
+   "evidence": "https://taktile.com/privacy-policy",
+   "quote": "including: encryption in transit (tls/ssl) and at rest soc 2 type ii and iso 27001 certified infrastructure role-based access controls and"
+  },
+  {
+   "id": "iso27001_claim",
+   "label": "ISO/IEC 27001 claim",
+   "evidence": "https://taktile.com/privacy-policy",
+   "quote": "yption in transit (tls/ssl) and at rest soc 2 type ii and iso 27001 certified infrastructure role-based access controls and single sign-on (sso)"
+  },
+  {
+   "id": "subprocessor_list",
+   "label": "Subprocessor list",
+   "evidence": "https://taktile.com/subprocessors",
+   "quote": "Taktile Subprocessors"
+  },
+  {
+   "id": "dpa_available",
+   "label": "Data Processing Addendum",
+   "evidence": "https://taktile.com/privacy-policy",
+   "quote": "of covered personal information is governed by our customer data processing agreement ( “dpa” ) . if you are a taktile customer, you may access our global data proc"
+  },
+  {
+   "id": "gdpr_mention",
+   "label": "GDPR mention",
+   "evidence": "https://taktile.com/privacy-policy",
+   "quote": "e footer for all visitors. your legal rights rights under gdpr and uk gdpr (eea, uk, and romanian residents) you have the right to: access"
+  },
+  {
+   "id": "ccpa_cpra_mention",
+   "label": "CCPA/CPRA mention",
+   "evidence": "https://taktile.com/privacy-policy",
+   "quote": "t the categories of personal information (as defined in the california consumer privacy act, “ ccpa ”) listed in the table below. this notice is provided pursuant to calif"
+  },
+  {
+   "id": "ai_data_disclosure",
+   "label": "AI data-use disclosure",
+   "evidence": "https://taktile.com/security-governance",
+   "quote": "iso 27001 certified gdpr compliant soc 2 compliant eu ai act aligned regional data residency annual pen testing isolated workspaces"
+  },
+  {
+   "id": "data_retention_stated",
+   "label": "Data retention stated",
+   "evidence": "https://taktile.com/privacy-policy",
+   "quote": "siness and commercial purposes described in this notice. we retain each category of personal information for as long as necessary to fulfill those purposes, as detailed in section 7. we do not use or disclose"
+  },
+  {
+   "id": "security_contact_or_vdp",
+   "label": "Security contact or disclosure program",
+   "evidence": "https://taktile.com/.well-known/security.txt",
+   "quote": "Contact: mailto:security@taktile.com"
+  },
+  {
+   "id": "data_residency_stated",
+   "label": "Data residency stated",
+   "evidence": "https://taktile.com/security-governance",
+   "quote": "compliant soc 2 compliant eu ai act aligned regional data residency annual pen testing isolated workspaces incident response table of conte"
+  }
+ ],
+ "scannerResult": {
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "taktile.com",
+  "reachable": true,
+  "homeUrl": "https://taktile.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+   {
+    "id": "trust_center_or_security_page",
+    "label": "Trust center or security page",
+    "pass": true,
+    "evidence": "https://taktile.com/security-governance",
+    "quote": "Security | Taktile",
+    "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+   },
+   {
+    "id": "soc2_claim",
+    "label": "SOC 2 claim",
+    "pass": true,
+    "evidence": "https://taktile.com/privacy-policy",
+    "quote": "including: encryption in transit (tls/ssl) and at rest soc 2 type ii and iso 27001 certified infrastructure role-based access controls and",
+    "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+   },
+   {
+    "id": "iso27001_claim",
+    "label": "ISO/IEC 27001 claim",
+    "pass": true,
+    "evidence": "https://taktile.com/privacy-policy",
+    "quote": "yption in transit (tls/ssl) and at rest soc 2 type ii and iso 27001 certified infrastructure role-based access controls and single sign-on (sso)",
+    "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+   },
+   {
+    "id": "subprocessor_list",
+    "label": "Subprocessor list",
+    "pass": true,
+    "evidence": "https://taktile.com/subprocessors",
+    "quote": "Taktile Subprocessors",
+    "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+   },
+   {
+    "id": "dpa_available",
+    "label": "Data Processing Addendum (DPA)",
+    "pass": true,
+    "evidence": "https://taktile.com/privacy-policy",
+    "quote": "of covered personal information is governed by our customer data processing agreement ( “dpa” ) . if you are a taktile customer, you may access our global data proc",
+    "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+   },
+   {
+    "id": "gdpr_mention",
+    "label": "GDPR mention",
+    "pass": true,
+    "evidence": "https://taktile.com/privacy-policy",
+    "quote": "e footer for all visitors. your legal rights rights under gdpr and uk gdpr (eea, uk, and romanian residents) you have the right to: access",
+    "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+   },
+   {
+    "id": "ccpa_cpra_mention",
+    "label": "CCPA/CPRA mention",
+    "pass": true,
+    "evidence": "https://taktile.com/privacy-policy",
+    "quote": "t the categories of personal information (as defined in the california consumer privacy act, “ ccpa ”) listed in the table below. this notice is provided pursuant to calif",
+    "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+   },
+   {
+    "id": "ai_data_disclosure",
+    "label": "AI data-use disclosure",
+    "pass": true,
+    "evidence": "https://taktile.com/security-governance",
+    "quote": "iso 27001 certified gdpr compliant soc 2 compliant eu ai act aligned regional data residency annual pen testing isolated workspaces",
+    "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+   },
+   {
+    "id": "data_retention_stated",
+    "label": "Data retention stated",
+    "pass": true,
+    "evidence": "https://taktile.com/privacy-policy",
+    "quote": "siness and commercial purposes described in this notice. we retain each category of personal information for as long as necessary to fulfill those purposes, as detailed in section 7. we do not use or disclose",
+    "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+   },
+   {
+    "id": "breach_notification",
+    "label": "Breach-notification commitment",
+    "pass": true,
+    "evidence": "https://taktile.com/privacy-policy",
+    "quote": "hts data retention data privacy framework data security data breach notification cookies and tracking technologies third-party services children's pri",
+    "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+   },
+   {
+    "id": "security_contact_or_vdp",
+    "label": "Security contact or vulnerability disclosure",
+    "pass": true,
+    "evidence": "https://taktile.com/.well-known/security.txt",
+    "quote": "Contact: mailto:security@taktile.com",
+    "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+   },
+   {
+    "id": "data_residency_stated",
+    "label": "Data residency stated",
+    "pass": true,
+    "evidence": "https://taktile.com/security-governance",
+    "quote": "compliant soc 2 compliant eu ai act aligned regional data residency annual pen testing isolated workspaces incident response table of conte",
+    "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+   }
+  ],
+  "pages": {
+   "privacy": "https://taktile.com/privacy-policy",
+   "security": "https://taktile.com/security-governance",
+   "trustCenter": null,
+   "subprocessors": "https://taktile.com/subprocessors",
+   "securityTxt": "https://taktile.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+   "https://taktile.com/privacy-policy",
+   "https://taktile.com/security-governance",
+   "https://taktile.com/subprocessors",
+   "https://taktile.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 10,
+  "scannedAt": "2027-01-01T07:52:37.268Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+ }
+}
