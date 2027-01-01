@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "colabsoftware.com",
+  "reachable": true,
+  "homeUrl": "https://www.colabsoftware.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.colabsoftware.com/",
+      "quote": "CoLab Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/security",
+      "quote": "ccess global, saml sso ai external providers, listed below soc 2 type 2 · iso 27001 / 27017 / 27018 · iso/iec 42001 · tisax · controlled goods",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/security",
+      "quote": "aml sso ai external providers, listed below soc 2 type 2 · iso 27001 / 27017 / 27018 · iso/iec 42001 · tisax · controlled goods detailed below ↓",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/security",
+      "quote": "ion — the colab govcloud fedramp package, including its own subprocessor list, is released to vetted security and procurement teams on request. browse colab",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/terms-and-conditions",
+      "quote": "to the extent the changes apply to new functionality or the data processing addendum, or are required by applicable law, in which case they will be effective immedi",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/security",
+      "quote": "ole-based access controls. all these security features are paired with the most secure application model for day-to-day usage by your end users. colab customers have control over shari",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/privacy-policy",
+      "quote": "to any third party. ‍ retaining your information we will retain any information submitted to, or collected via, the website for a commercially reasonable period of time necessary for the purposes outlined in this privacy",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/terms-and-conditions",
+      "quote": "eration, or disclosure of, customer data. in the event of a security breach, colab shall notify customer within 48 hours following colab’s confirmation of security breach and shall use commercially re",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.colabsoftware.com/privacy-policy",
+      "quote": "/or the united states. as of the date above, the website is hosted in facilities located in canada. if you do not live in either of these two countri",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.colabsoftware.com/privacy-policy",
+    "security": "https://www.colabsoftware.com/security",
+    "trustCenter": "https://trust.colabsoftware.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.colabsoftware.com/privacy-policy",
+    "https://trust.colabsoftware.com/",
+    "https://www.colabsoftware.com/security",
+    "https://www.colabsoftware.com/terms-and-conditions",
+    "https://www.colabsoftware.com/terms-of-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:51:34.747Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

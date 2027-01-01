@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "tryterra.co",
+  "reachable": true,
+  "homeUrl": "https://tryterra.co/",
+  "score": 5,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://tryterra.co/privacy/subprocessors",
+      "quote": "Terra - Subprocessors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://tryterra.co/terms-of-service",
+      "quote": "e end users' use of customer's products and services. 1.4.1 data processing addendum. to the extent that terra processes personal data on customer's behalf in conne",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://tryterra.co/privacy",
+      "quote": "thub company about careers customers become an integration gdpr privacy policy your privacy choices terms of purchase © terra api. 2026 — all r",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://tryterra.co/privacy",
+      "quote": "eir products, content, websites or privacy practices. data retention the company will also retain usage data for internal analysis purposes. usage data is generally retained for a shorter period of time, except when this",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://tryterra.co/terms-of-service",
+      "quote": "sumes all responsibility for complying with all applicable laws and regulations in connection with all of customer's activities involving any services, output, or end user data. 1.3 ownersh",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://tryterra.co/privacy",
+    "security": null,
+    "trustCenter": null,
+    "subprocessors": "https://tryterra.co/privacy/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://tryterra.co/privacy",
+    "https://tryterra.co/privacy/subprocessors",
+    "https://tryterra.co/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 16,
+  "scannedAt": "2027-01-01T07:53:17.213Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

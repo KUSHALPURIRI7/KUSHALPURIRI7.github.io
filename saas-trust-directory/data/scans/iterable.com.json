@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "iterable.com",
+  "reachable": true,
+  "homeUrl": "https://iterable.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.iterable.com/",
+      "quote": "Iterable Trust Center | Powered by SecurityPal AI",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/privacy-policy/",
+      "quote": "ncluding nist and iso 27001. iterable is both iso 27001 and soc 2 type ii certified. internal information security policies and procedures, contr",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/privacy-policy/",
+      "quote": "ided by industry defined best practices, including nist and iso 27001. iterable is both iso 27001 and soc 2 type ii certified. internal information s",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/",
+      "quote": "Legal | Iterable",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/privacy-policy/",
+      "quote": "sonal data and on the free movement of such data (known as “gdpr”), as well as the “uk gdpr” (as defined in the uk data protection act 2018). wh",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/privacy-policy/",
+      "quote": "processed in accordance with us regulations (including the california consumer privacy act (“ccpa”), as amended by california privacy rights act (“cpra”) where appropriat",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/privacy-policy/",
+      "quote": "he mcp connector, we share the request with our third-party ai model providers to generate a response. we also share the personal data already store",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/privacy-policy/",
+      "quote": "section. 16. how long do we keep your personal data? we retain personal data only for as long as is necessary for the purposes described in this notice, after which it is deleted from our systems. data category retention",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/",
+      "quote": "om trust and assurance security & compliance overview responsible disclosure policy contact compliance@iterable.com iterable is the ai customer engage",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://iterable.com/legal/acceptable-use-policy/",
+      "quote": "ringement of laws or standards you must not infringe any laws, regulations, industry standards, governmental orders, telecommunications providers’ requirements,",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://iterable.com/legal/privacy-policy/",
+    "security": "https://trust.iterable.com/",
+    "trustCenter": "https://trust.iterable.com/",
+    "subprocessors": "https://iterable.com/legal/",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://iterable.com/legal/privacy-policy/",
+    "https://trust.iterable.com/",
+    "https://iterable.com/legal/",
+    "https://iterable.com/legal/master-services-agreement/",
+    "https://iterable.com/legal/acceptable-use-policy/",
+    "https://iterable.com/legal/product-specific-terms/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:47:24.027Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

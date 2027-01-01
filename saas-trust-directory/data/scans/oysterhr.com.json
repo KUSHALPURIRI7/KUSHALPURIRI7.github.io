@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "oysterhr.com",
+  "reachable": true,
+  "homeUrl": "https://www.oysterhr.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.oysterhr.com/",
+      "quote": "Oyster Oyster Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.oysterhr.com/",
+      "quote": "entation. certificates and audit reports soc 1 type 2 soc 2 type 2 if you think you may have discovered a vulnerability, please send us a",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/privacy/subprocessors",
+      "quote": "Listing of Oyster Subprocessors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/privacy/privacy-notice",
+      "quote": "hird parties that may have access to personal data to enter data processing agreements with us that only permit them to process such personal data for the specified",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/privacy/privacy-notice",
+      "quote": "nt personal data. but certain regulations, including the eu-gdpr, require that we specify the legal basis for our processing. for that purpose,",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/legal-home/terms-of-use",
+      "quote": "tools will not use the information, prompts, or services to train the generative ai tool (or its algorithm) or to improve the generative ai tool in any respect; an",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/privacy/privacy-notice",
+      "quote": "ck to top oyster's data retention policies we will only retain your personal data for as long as necessary to fulfill the purposes for which we collected it and to satisfy any legal, acc",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/privacy/privacy-notice",
+      "quote": "ave put procedures in place to deal with any suspected data security incidents and will notify you and any applicable regulator of a suspected breach where we are legally re",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/privacy/privacy-notice",
+      "quote": "data subjects, and those sending submissions as part of our responsible disclosure program are considered website visitors. this notice explains everything you",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://legal.oysterhr.com/legal-home/terms-of-use",
+      "quote": "zwj;which country's laws apply to disputes the website is hosted in various locations, including but not limited to the following: the www.oyster",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://legal.oysterhr.com/privacy/privacy-notice",
+    "security": "https://www.oysterhr.com/security",
+    "trustCenter": "https://trust.oysterhr.com/",
+    "subprocessors": "https://legal.oysterhr.com/privacy/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://legal.oysterhr.com/privacy/privacy-notice",
+    "https://legal.oysterhr.com/privacy/sctm-privacy",
+    "https://legal.oysterhr.com/privacy/contractor-privacy",
+    "https://trust.oysterhr.com/",
+    "https://www.oysterhr.com/security",
+    "https://legal.oysterhr.com/privacy/subprocessors",
+    "https://legal.oysterhr.com/legal-home/terms-of-use",
+    "https://trust.oysterhr.com/?gspk=ZWRpdG9yaWFsZGVwYXJ0bWVudDkzODE&itemName=legal&itemUid=4aa08d23-7e65-4560-adfc-a513b8ea35e9&ps_partner_key=ZWRpdG9yaWFsZGVwYXJ0bWVudDkzODE&source=click",
+    "https://trust.oysterhr.com/?gspk=ZWRpdG9yaWFsZGVwYXJ0bWVudDkzODE&itemName=access_control&itemUid=c4223a81-5840-4e11-ac9f-2b812794a67e&ps_partner_key=ZWRpdG9yaWFsZGVwYXJ0bWVudDkzODE&source=click"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 27,
+  "scannedAt": "2027-01-01T07:48:27.693Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

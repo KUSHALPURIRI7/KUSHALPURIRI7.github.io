@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "withsurface.com",
+  "reachable": true,
+  "homeUrl": "https://www.withsurface.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.withsurface.com/",
+      "quote": "Trust Center | Surface Labs",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.withsurface.com/",
+      "quote": "equest access surface labs, inc trust center in progress soc 2 overview compliance resources controls subprocessors faq questionnaire",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.withsurface.com/subprocessors",
+      "quote": "Subprocessors | Surface Labs",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.withsurface.com/",
+      "quote": "and confidentiality in progress gdpr gdpr gdpr-aligned data processing agreement resources request all soc 2 report in progress request penetration test",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.withsurface.com/privacy_policy",
+      "quote": "operates a marketing operations platform in compliance with gdpr and ccpa regulations. this policy defines “customers” (service users) and “form",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.withsurface.com/privacy_policy",
+      "quote": "a marketing operations platform in compliance with gdpr and ccpa regulations. this policy defines “customers” (service users) and “form responde",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.withsurface.com/privacy_policy",
+      "quote": "ses unrelated to these features; developing, improving, or training generalized or non-personalized ai or machine-learning models. surface labs does not use data obtained through go",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.withsurface.com/privacy_policy",
+      "quote": "disclose data when required by law. 5. data retention we retain personal data for as long as necessary to provide our services and comply with legal obligations. you may request dele",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.withsurface.com/",
+      "quote": "send us your security questionnaire and we'll complete it. security@withsurface.com compliance and security overview this trust center provides",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.withsurface.com/privacy_policy",
+    "security": "https://www.withsurface.com/security",
+    "trustCenter": "https://trust.withsurface.com/",
+    "subprocessors": "https://www.withsurface.com/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.withsurface.com/privacy_policy",
+    "https://trust.withsurface.com/",
+    "https://www.withsurface.com/security",
+    "https://www.withsurface.com/subprocessors",
+    "https://www.withsurface.com/terms_and_conditions"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:55:36.598Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

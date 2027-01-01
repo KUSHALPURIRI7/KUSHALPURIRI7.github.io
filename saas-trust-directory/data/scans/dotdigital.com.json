@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "dotdigital.com",
+  "reachable": true,
+  "homeUrl": "https://dotdigital.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://dotdigital.com/trust-center/",
+      "quote": "Dotdigital Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://dotdigital.com/trust-center/",
+      "quote": "mented robust measures to keep your data safe, including an iso 27001-certified information security management system (isms) that identifies and man",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://dotdigital.com/terms/privacy-policy/",
+      "quote": "d at https://autoriteitpersoonsgegevens.nl/en/contact-dutch-dpa/contact-us. changes to this privacy notice this privacy notice was publishe",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://dotdigital.com/terms/privacy-policy/",
+      "quote": "so, we are regulated under the data protection act 2018 and general data protection regulation, and we are responsible as ‘controller’ of that personal information for those",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://dotdigital.com/terms/privacy-policy/",
+      "quote": "ormation go? what are my rights? what are my rights under ccpa? how do you keep my information secure? how can i complain? changes to this",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://dotdigital.com/terms/privacy-policy/",
+      "quote": "also take steps to ensure that personal data is not used to train the third-party ai models. please note, we use ai functionality to support our own (human) decis",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://dotdigital.com/terms/privacy-policy/",
+      "quote": "of legitimate interest and consent. all recordings will be retained in line with our retention policy. information will not be retained for a longer period than necessary. in addition to calls, dotdigital uses zoom to ho",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://dotdigital.com/terms/privacy-policy/",
+      "quote": "so have procedures in place to deal with any suspected data security breach. we will notify you and any regulator of a suspected data security breach where we are legally",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://dotdigital.com/trust-center/",
+      "quote": "ence. for queries, contact our dedicated security team at security@dotdigital.com. you can also visit dotdigitalstatus.com for real-time system upd",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://dotdigital.com/terms/privacy-policy/",
+      "quote": "rivacy policy and complies with applicable data protection laws. prior to use, dotdigital will ensure appropriate safeguards are in place. when we use thi",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://dotdigital.com/terms/privacy-policy/",
+    "security": "https://dotdigital.com/trust-center/",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://dotdigital.com/terms/privacy-policy/",
+    "https://dotdigital.com/trust-center/",
+    "https://dotdigital.com/legal-hub/",
+    "https://dotdigital.com/terms/website-terms/",
+    "https://dotdigital.com/terms/modern-slavery-act-transparency-statement/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 27,
+  "scannedAt": "2027-01-01T07:48:29.779Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "sigmacomputing.com",
+  "reachable": true,
+  "homeUrl": "https://www.sigmacomputing.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.sigmacomputing.com/",
+      "quote": "Sigma Computing Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://security.sigmacomputing.com/",
+      "quote": "e latest security reports, including iso certifications and soc 2. rahul gupta: vp, cyber security & risk supriya muthal: security grc manager",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://security.sigmacomputing.com/",
+      "quote": "rc manager compliance ccpa eu-us dpf gdpr hipaa iso/iec 27001 iso/iec 27001 soa iso/iec 27017:2015 iso/iec 27018:2019 iso/iec 27701",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/subprocessors",
+      "quote": "Subprocessors | Sigma Computing",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/privacy-policy",
+      "quote": "about partners trust security center security policy data processing addendum subprocessors status © 2026 sigma computing. all rights reserved. privacy p",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://security.sigmacomputing.com/",
+      "quote": "hal: security grc manager compliance ccpa eu-us dpf gdpr hipaa iso/iec 27001 iso/iec 27001 soa iso/iec 27017:2015 iso/iec 2701",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/privacy-policy",
+      "quote": "ndirectly, with you. if you are a california resident, the california consumer privacy act (“ ccpa ”) requires us to provide you with additional information regarding you",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/event-privacy-notice",
+      "quote": "and event partners, and (v) to research, analyze, develop, train, test, provide, maintain, and improve sigma products, and services; and for marketing and sales purpos",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/privacy-policy",
+      "quote": "additional rights you may have. ‍ 8. data retention. we retain your personal data only so long as reasonably necessary to fulfill the legitimate business purposes for which it was collected (as desc",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/security-policy",
+      "quote": "ent response plan that it tests annually. in the event of a security incident (as defined in the dpa), sigma will notify customer pursuant to the response timeline provided in the dpa. if there is no",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/privacy-policy",
+      "quote": "emo contact us sigma public support sigma trust center bug bounty sigma status free trial get started building analytics and business applicati",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.sigmacomputing.com/legal/privacy-policy",
+      "quote": "30 to 45 calendar days (subject to the applicable privacy laws in your region, and after requisite verification), unless we need additional time, in which ca",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.sigmacomputing.com/legal/privacy-policy",
+    "security": "https://security.sigmacomputing.com/",
+    "trustCenter": null,
+    "subprocessors": "https://www.sigmacomputing.com/legal/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.sigmacomputing.com/legal/privacy-policy",
+    "https://www.sigmacomputing.com/legal/event-privacy-notice",
+    "https://www.sigmacomputing.com/legal/privacy-policy/ca-notice",
+    "https://security.sigmacomputing.com/",
+    "https://www.sigmacomputing.com/legal/subprocessors",
+    "https://www.sigmacomputing.com/legal/security-policy",
+    "https://www.sigmacomputing.com/legal/dpa",
+    "https://www.sigmacomputing.com/legal/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T08:19:36.200Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

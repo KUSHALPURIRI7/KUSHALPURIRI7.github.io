@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "agentmail.to",
+  "reachable": true,
+  "homeUrl": "https://www.agentmail.to/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/security",
+      "quote": "Security | AgentMail",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/legal/privacy",
+      "quote": "nc. all rights reserved. privacy policy terms of service soc 2 subprocessors copyright policy cookie settings",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/legal/subprocessors",
+      "quote": "Subprocessors | AgentMail",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/legal/privacy",
+      "quote": "nto with such customers, such as an enterprise agreement or data processing addendum (“ customer data ”). our customers’ respective privacy notices or policies gove",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/legal/privacy",
+      "quote": "ion of personal information supplemental notice for eu/uk gdpr children’s personal information contact us 1. updates to this privacy not",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/legal/privacy",
+      "quote": "ction, and other security threats or abuse. this includes training and operating models that detect these threats (“ security models ”) using inbound and outbound ema",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/legal/privacy",
+      "quote": "ved for individual messages. to determine the appropriate retention period for personal information, we may consider applicable legal requirements; the am",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.agentmail.to/legal/privacy",
+      "quote": "l information is subject to the applicable data protection laws of the european economic area or the united kingdom, you have the right to lodge a compla",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.agentmail.to/legal/privacy",
+    "security": "https://www.agentmail.to/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.agentmail.to/legal/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.agentmail.to/legal/privacy",
+    "https://www.agentmail.to/security",
+    "https://www.agentmail.to/legal/subprocessors",
+    "https://www.agentmail.to/legal/terms",
+    "https://www.agentmail.to/legal/soc2",
+    "https://www.agentmail.to/legal/copyright"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:57:08.620Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

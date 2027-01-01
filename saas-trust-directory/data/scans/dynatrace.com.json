@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "dynatrace.com",
+  "reachable": true,
+  "homeUrl": "https://www.dynatrace.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.dynatrace.com/",
+      "quote": "Dynatrace Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.dynatrace.com/",
+      "quote": "022 iso 27017 iso 42001 iso 45001 tisax pci:dss soc 2 type ii soc 1 type ii tx-ramp documents & knowledge base faqs new: conn",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.dynatrace.com/",
+      "quote": "ens eu-us dpf fedramp moderate gdpr hipaa irap iso 27001:2022 iso 27017 iso 42001 iso 45001 tisax pci:dss soc 2 type ii so",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.dynatrace.com/company/trust-center/customers/subprocessors-dynatrace-services/",
+      "quote": "Authorized Sub-processors for Dynatrace Services",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.dynatrace.com/company/trust-center/privacy/supplemental/",
+      "quote": "cluding the eu and uk general protection data regulation (“ gdpr ”), the switzerland ordinance on the federal act on data protection (“ fadp ”),",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.dynatrace.com/company/trust-center/privacy/california/",
+      "quote": "ca notice, or the notice have the meanings set forth in the california consumer privacy act of 2018 (the “ ccpa ”), as amended by the california privacy rights act (the “",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.dynatrace.com/company/trust-center/privacy/",
+      "quote": "t dynatrace using the contact details below and we will explain the appropriate path (and, where we process customer data on behalf of a customer, we will support the customer as required under our con",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.dynatrace.com/company/trust-center/privacy/",
+      "quote": "d comply with applicable laws. to determine the appropriate retention period for personal information, we may consider applicable legal requirements, the am",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.dynatrace.com/.well-known/security.txt",
+      "quote": "Contact: mailto:security@dynatrace.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.dynatrace.com/company/trust-center/privacy/supplemental/",
+      "quote": "e the meanings set forth in the applicable data protection laws including the eu and uk general protection data regulation (“ gdpr ”), the switzerland ordinance",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.dynatrace.com/company/trust-center/privacy/",
+    "security": "https://www.dynatrace.com/company/trust-center/security/",
+    "trustCenter": "https://trust.dynatrace.com/",
+    "subprocessors": "https://www.dynatrace.com/company/trust-center/customers/subprocessors-dynatrace-services/",
+    "securityTxt": "https://www.dynatrace.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.dynatrace.com/company/trust-center/privacy/",
+    "https://www.dynatrace.com/company/trust-center/privacy/california/",
+    "https://www.dynatrace.com/company/trust-center/privacy/supplemental/",
+    "https://trust.dynatrace.com/",
+    "https://www.dynatrace.com/company/trust-center/security/",
+    "https://www.dynatrace.com/company/trust-center/customers/subprocessors-dynatrace-services/",
+    "https://www.dynatrace.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T08:17:26.650Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

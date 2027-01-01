@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "synthesia.io",
+  "reachable": true,
+  "homeUrl": "https://www.synthesia.io/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.synthesia.io/",
+      "quote": "Synthesia Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/security-practices",
+      "quote": "ontrols, access to important security documents such as our soc2 report, and answers to frequently asked security questions, please visit https:",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/responsible-ai",
+      "quote": "isions. how does iso 42001 fit in? iso 42001, alongside iso 27001 and iso 27701, gave us a lifecycle structure for ai risk management, security,",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/subprocessors",
+      "quote": "Subprocessors I Synthesia",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/privacy-policy",
+      "quote": "y applicable terms in the master subscription agreement and data processing addendum. in certain circumstances we may share and/or disclose the personal data descr",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/privacy-policy",
+      "quote": "e 149, bygning 4, 1.tv, 1620 københavn v. denmark as our eu gdpr representative to act on our behalf and serve as a direct contact for superviso",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/privacy-policy",
+      "quote": "rvices professional services retail use cases technical training compliance training sales training employee development sop videos product videos the #1 rated ai video plat",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/privacy-policy",
+      "quote": "data, unless otherwise required by law or legal process to retain the data. we require our vendor(s) to similarly delete or destroy biometric data. you will be asked whether you consent to the use of",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/security-practices",
+      "quote": "nfidentiality. all incidents are documented in synthesia's security incident register, and all actions taken during an incident are documented and reviewed once the emergency is over. synthesia notifies impacted customer",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/security-practices",
+      "quote": "cations as early as possible. in addition, we run a private bug bounty program in collaboration with hackerone, enabling security researchers around t",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.synthesia.io/legal/security-practices",
+      "quote": "r its public cloud infrastructure. the services provided by aws include web hosting, user management, backend api, compute, database, monitoring, and automation. synth",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.synthesia.io/legal/privacy-policy",
+    "security": "https://security.synthesia.io/",
+    "trustCenter": null,
+    "subprocessors": "https://www.synthesia.io/legal/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.synthesia.io/legal/privacy-policy",
+    "https://security.synthesia.io/",
+    "https://www.synthesia.io/legal/subprocessors",
+    "https://www.synthesia.io/responsible-ai",
+    "https://www.synthesia.io/legal",
+    "https://www.synthesia.io/legal/security-practices"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 24,
+  "scannedAt": "2027-01-01T07:48:34.573Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

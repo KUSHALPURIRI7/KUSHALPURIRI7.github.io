@@ -1,0 +1,15 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "lacework.com",
+  "reachable": false,
+  "error": "Domain scan timed out (35s)",
+  "score": 0,
+  "maxScore": 12,
+  "signals": [],
+  "pagesChecked": [],
+  "notes": [
+    "Automated check timed out or could not reach the host."
+  ],
+  "scannedAt": "2027-01-01T08:18:56.078Z"
+}

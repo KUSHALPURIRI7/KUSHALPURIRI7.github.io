@@ -1,0 +1,131 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "harness.io",
+  "reachable": true,
+  "homeUrl": "https://www.harness.io/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.harness.io/",
+      "quote": "Harness Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.harness.io/",
+      "quote": "o/iec 27001 soa iso/iec 27017:2015 iso/iec 27018:2019 soc 2 ccpa gdpr csa star dora nis2 fedramp 20x hipaa pci dss soc 1",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.harness.io/",
+      "quote": "arness, please visit https://www.harness.io/ compliance iso/iec 27001 iso/iec 27001 soa iso/iec 27017:2015 iso/iec 27018:2019 soc 2 ccpa",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.harness.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+      "quote": "Harness Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.harness.io/legal/privacy",
+      "quote": "provide our services. the applicable customer agreement and data processing addendum govern that processing. role details data controller harness inc., 55 stoc",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.harness.io/legal/privacy",
+      "quote": "consent at any time without affecting earlier processing. gdpr / uk gdpr united states access, correction, deletion, portability. you can op",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.harness.io/legal/privacy",
+      "quote": "d appeal a denied request where state law provides for it. ccpa and other state laws brazil confirmation, access, correction, anonymization,",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.harness.io/legal/job-candidate-privacy-notice",
+      "quote": "thin the prohibited practices of regulation (eu) 2024/1689 (eu ai act) — in particular, we do not use ai to infer emotions of candidates or to catego",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.harness.io/legal/job-candidate-privacy-notice",
+      "quote": "ary for the purposes described in this notice: category retention period unsuccessful candidates — default 12 months after you last logged into our",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.harness.io/.well-known/security.txt",
+      "quote": "Contact: mailto:security@harness.io",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.harness.io/legal/subscription-terms",
+      "quote": "owever, harness is not responsible for compliance with any laws or regulations applicable to customer or customer’s industry that are not generally applicable to harness. 2. fees 2.1 pay",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.harness.io/legal/privacy",
+    "security": "https://www.harness.io/company/security",
+    "trustCenter": "https://trust.harness.io/",
+    "subprocessors": "https://trust.harness.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "securityTxt": "https://www.harness.io/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.harness.io/legal/privacy",
+    "https://www.harness.io/legal/job-candidate-privacy-notice",
+    "https://www.harness.io/legal/cctv-privacy-notice",
+    "https://trust.harness.io/",
+    "https://www.harness.io/company/security",
+    "https://trust.harness.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "https://www.harness.io/legal",
+    "https://www.harness.io/legal/subscription-terms",
+    "https://www.harness.io/legal/website-terms-of-use",
+    "https://www.harness.io/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T08:17:57.978Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

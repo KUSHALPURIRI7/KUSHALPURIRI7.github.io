@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "retool.com",
+  "reachable": true,
+  "homeUrl": "https://retool.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.retool.com/",
+      "quote": "Retool Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.retool.com/",
+      "quote": "settings. compliance ccpa gdpr iso/iec 27001:2022 soc 2 type 2 retool is reviewed and trusted by wiz stripe openai ramp amazon",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.retool.com/",
+      "quote": "h smb and enterprise settings. compliance ccpa gdpr iso/iec 27001:2022 soc 2 type 2 retool is reviewed and trusted by wiz stripe openai",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://docs.retool.com/legal/subprocessors",
+      "quote": "Subprocessors | Retool Docs",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://docs.retool.com/legal/privacy-policy",
+      "quote": "user agreements privacy, data protection, and security data processing addendum subprocessors security practices privacy policy data request policy exper",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://docs.retool.com/legal/privacy-policy",
+      "quote": "how we process your information and our legal bases (under gdpr) for doing so ​ customer data will be used by retool in accordance with custo",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://docs.retool.com/legal/privacy-policy",
+      "quote": "ifornia consumers and the rights afforded to them under the california consumer privacy act or \"ccpa,\" as amended by the california privacy rights act or \"cpra\". califor",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://docs.retool.com/legal/privacy-policy",
+      "quote": "ained through google workspace apis to develop, improve, or train generalized ai and/or ml models. contact information : in accordance with the consent proces",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://docs.retool.com/legal/privacy-policy",
+      "quote": "other information ​ other information relating to you is retained by retool for as long as reasonably necessary for the purposes described in this privacy policy (see the 'how we process your",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://retool.com/.well-known/security.txt",
+      "quote": "Contact: https://retool.com/vulnerability-reporting",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://docs.retool.com/legal/privacy-policy",
+    "security": "https://docs.retool.com/legal/security",
+    "trustCenter": "https://trust.retool.com/",
+    "subprocessors": "https://docs.retool.com/legal/subprocessors",
+    "securityTxt": "https://retool.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://docs.retool.com/legal/privacy-policy",
+    "https://trust.retool.com/",
+    "https://docs.retool.com/legal/security",
+    "https://docs.retool.com/legal/subprocessors",
+    "https://docs.retool.com/legal",
+    "https://docs.retool.com/legal/",
+    "https://docs.retool.com/legal/agreements",
+    "https://retool.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T07:46:56.440Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

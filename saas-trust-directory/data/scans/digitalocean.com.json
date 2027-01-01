@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "digitalocean.com",
+  "reachable": true,
+  "homeUrl": "https://www.digitalocean.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/security",
+      "quote": "Security | DigitalOcean",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/security",
+      "quote": "icting access to other resources. certification reports soc 2 and soc 3 digitalocean is aicpa soc 2 type ii and soc 3 type ii certified. by",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/trust/subprocessors",
+      "quote": "DigitalOcean Subprocessors | DigitalOcean",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/legal/privacy-policy",
+      "quote": "’s security controls, please see the following resources: data processing agreement (dpa) certification reports 6. data retention we retain your personal inf",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/legal/privacy-policy",
+      "quote": "r a third party. 8. your data protection rights under the general data protection regulation (gdpr) if you are a resident of the eea, switzerland, or the united kingdom (",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/legal/privacy-policy",
+      "quote": "looking for california-specific information, check out our ccpa privacy notice as well, which is incorporated into this privacy policy. we ma",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/legal/privacy-policy",
+      "quote": "n routing model library discover, compare, and evaluate ai models gpu droplets gpu-powered virtual machines to build and run ai apps brows",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/legal/privacy-policy",
+      "quote": "ment (dpa) certification reports 6. data retention we retain your personal information for as long as necessary to provide you our services, or for other legitimate business purposes such as",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/legal/data-processing-agreement",
+      "quote": "dpa, except as otherwise set forth in the agreement. 7.5 personal data breach. digitalocean will notify customer without undue delay of a personal data breach affecting personal data digitalocean processes on beh",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/.well-known/security.txt",
+      "quote": "Contact: https://app.intigriti.com/programs/digitalocean/digitalocean",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.digitalocean.com/legal/data-processing-agreement",
+      "quote": "and route around issues experienced by hosts or even whole data centers in real time and employ orchestration tooling that has the ability to regenerate h",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.digitalocean.com/legal/privacy-policy",
+    "security": "https://www.digitalocean.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.digitalocean.com/trust/subprocessors",
+    "securityTxt": "https://www.digitalocean.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.digitalocean.com/legal/privacy-policy",
+    "https://www.digitalocean.com/legal/ccpa-privacy-notice",
+    "https://www.digitalocean.com/security",
+    "https://www.digitalocean.com/trust/subprocessors",
+    "https://www.digitalocean.com/legal",
+    "https://www.digitalocean.com/legal/data-processing-agreement",
+    "https://www.digitalocean.com/legal/gdpr-faq",
+    "https://www.digitalocean.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T08:17:02.161Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

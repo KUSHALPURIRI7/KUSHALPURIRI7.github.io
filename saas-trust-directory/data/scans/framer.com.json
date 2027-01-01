@@ -1,0 +1,132 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "framer.com",
+  "reachable": true,
+  "homeUrl": "https://www.framer.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/security",
+      "quote": "Framer: Security",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/security",
+      "quote": "to enterprise customers upon request in our trust center . soc 2 soc 2 is a globally recognized auditing standard for service organizations tha",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/security",
+      "quote": "rther details, please visit our trust center . compliance iso 27001 iso 27001 is the globally accepted standard for assessing the life cycle of an",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/privacy-statement",
+      "quote": "filiates ai notice community terms cookie statement data processing addendum expert terms privacy statement terms of service trademark guidelines",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/privacy-statement",
+      "quote": "e movement of such data and repealing directive 95/46/ec (“ gdpr ”) specifically states these legal grounds. in the case of framer these are: pe",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/privacy-statement",
+      "quote": "rivacy laws ”), including residents of california under the california consumer privacy act, as amended by the california privacy rights act (the \" ccpa \"). it supplements",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/privacy-statement",
+      "quote": "ection safeguards. we do not use customer personal data to train third-party general-purpose ai models unless expressly disclosed otherwise or permitted in our agreements with",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/privacy-statement",
+      "quote": "( algemene wet inzake rijksbelastingen ), various statutory retention periods and the pension act ( pensioenwet ), or an injunction or request from authoriz",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.framer.com/.well-known/security.txt",
+      "quote": "Contact: mailto:vulnerability-disclosure@framer.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.framer.com/legal/privacy-statement",
+      "quote": "nce with the policies governing the website and applicable laws. we may also disclose such user information whenever we believe disclosure is necessary to protect the rights",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.framer.com/legal/privacy-statement",
+    "security": "https://www.framer.com/legal/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://www.framer.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.framer.com/legal/privacy-statement",
+    "https://www.framer.com/legal/security",
+    "https://www.framer.com/legal/community-terms",
+    "https://www.framer.com/legal/acceptable-use-policy",
+    "https://www.framer.com/legal/affiliates",
+    "https://www.framer.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [
+    "https://app.eu.vanta.com/framer.com/trust/ow67ujg7iav0t6qtd1o6r2",
+    "https://app.eu.vanta.com/framer.com/trust/ow67ujg7iav0t6qtd1o6r2"
+  ],
+  "notes": [
+    "Skipped 2 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 21,
+  "scannedAt": "2027-01-01T08:17:36.552Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

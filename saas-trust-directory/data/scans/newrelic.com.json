@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "newrelic.com",
+  "reachable": true,
+  "homeUrl": "https://newrelic.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.newrelic.com/",
+      "quote": "Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://newrelic.com/termsandconditions/services-notices",
+      "quote": "rom independent, third-party auditing organizations such as iso27001 and provides security in accordance with industry accepted standards described",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://newrelic.com/termsandconditions/terms",
+      "quote": "erms and conditions set forth immediately above. new relic data processing addendum customers who currently send, or intend to send, personal data to the new rel",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://newrelic.com/termsandconditions/services-notices",
+      "quote": "ution. for systems operations data that is subject to the gdpr or the uk gdpr (ie.either collected in the european economic area (eea) or the",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://newrelic.com/termsandconditions/privacy",
+      "quote": "eea and uk individuals only. d. privacy rights under the california consumer privacy act (ccpa) new relic provides services to businesses and complies with the applic",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://newrelic.com/termsandconditions/services-notices",
+      "quote": "data between applications) for processing, which is made available in customer’s account (“customer data”). customer data is subject to the restrictions set forth in the documentatio",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://newrelic.com/termsandconditions/privacy",
+      "quote": "rsonal data) . 7. how long we hold your personal data we retain personal data we collect from you where we have an ongoing legitimate business need to do so (for example, for as long as your account is active or as neede",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://newrelic.com/.well-known/security.txt",
+      "quote": "Contact: https://hackerone.com/newrelic",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://newrelic.com/termsandconditions/privacy",
+      "quote": "ic separate platforms and systems comply with applicable laws and regulations and to operate our business to manage code check-ins and pull requests for open source and community",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://newrelic.com/termsandconditions/privacy",
+    "security": null,
+    "trustCenter": "https://trust.newrelic.com/",
+    "subprocessors": null,
+    "securityTxt": "https://newrelic.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://newrelic.com/termsandconditions/privacy",
+    "https://newrelic.com/termsandconditions/services-notices",
+    "https://newrelic.com/termsandconditions/applicant-privacy-policy",
+    "https://trust.newrelic.com/",
+    "https://newrelic.com/about/our-approach-to-ethical-ai",
+    "https://newrelic.com/termsandconditions/terms",
+    "https://newrelic.com/termsandconditions/dmca",
+    "https://newrelic.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T08:19:23.317Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

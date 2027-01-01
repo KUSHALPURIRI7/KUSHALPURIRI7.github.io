@@ -1,0 +1,29 @@
+name: Update or remove a company page
+description: Request a correction, updated public document URL, or removal of a company page from the CiteTrust Global SaaS Trust Directory.
+title: "Update or remove: [Company Name]"
+labels: ["directory-request"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company name and domain
+      placeholder: "Example Corp (example.com)"
+    validations:
+      required: true
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request type
+      options:
+        - Update or add a public security/trust document URL
+        - Correct company name or category
+        - Remove this company page from the directory
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Share the public URL(s) to update or confirm you would like the page removed.
+    validations:
+      required: true

@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "modelml.com",
+  "reachable": true,
+  "homeUrl": "https://modelml.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.modelml.com/",
+      "quote": "Model ML Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://modelml.com/security",
+      "quote": "model ml and our other customers. encrypted end to end iso/iec 27001 certified, to meet the highest, global security compliance standards. deploye",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://modelml.com/legal/privacy-policy",
+      "quote": "n this privacy policy, our data processing addendum and our list of sub-processors. . u.s. state resident rights under some u.s. state laws, including the ccpa",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://modelml.com/legal/privacy-policy",
+      "quote": "mitment to customers and service providers is governed by a data processing addendum. our commitments to employees and customers are further governed by our interna",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://modelml.com/legal/privacy-policy",
+      "quote": "privacy-policy. data subject rights the european union's general data protection regulation (gdpr) and other countries' privacy laws provide certain rights for data subjec",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://modelml.com/legal/privacy-policy",
+      "quote": "tive personal information as that term is defined under the california consumer privacy act of 2018, as amended by the california consumer privacy rights act (\"ccpa\"). mod",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://modelml.com/legal/privacy-policy",
+      "quote": "r websites, software, services, features, and information available on our websites (collectively, the \"model ml service\"). we recognize that information privacy is an ongoing responsibilit",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://modelml.com/legal/privacy-policy",
+      "quote": "ation, in which case we will contact you. we also securely retain records of data requests for at least 24 months as required under the ccpa. if you are an authorized agent making a request to",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://modelml.com/legal/privacy-policy",
+      "quote": "contractual or other steps to protect it under applicable laws. where personal data of users in the eea, switzerland, or the uk is being transferred to a recipient locat",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://modelml.com/legal/privacy-policy",
+    "security": "https://modelml.com/security",
+    "trustCenter": "https://trust.modelml.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://modelml.com/legal/privacy-policy",
+    "https://trust.modelml.com/",
+    "https://modelml.com/security",
+    "https://modelml.com/legal/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 16,
+  "scannedAt": "2027-01-01T07:56:01.022Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

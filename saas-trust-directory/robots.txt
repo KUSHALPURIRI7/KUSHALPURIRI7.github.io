@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kushalpuriri7.github.io/saas-trust-directory/sitemap.xml

@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "agentcollect.com",
+  "reachable": true,
+  "homeUrl": "https://www.agentcollect.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.agentcollect.com/",
+      "quote": "Secure payment",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/security",
+      "quote": "held by respaid inc., the company operating agentcollect. soc 2 type ii report available on request. request the report data handling wher",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/privacy",
+      "quote": "delivery. each is bound by data-protection terms; a current list of subprocessors is available to customers on request, as described in our data processing adden",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/privacy",
+      "quote": "ct is your processor — that relationship is governed by our data processing addendum , not this policy. 1. introduction respaid, inc. (d/b/a agentcollect) (\"age",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/privacy",
+      "quote": "ns as a software provider legal bases (eea/uk). where the gdpr applies, we process controller data on these bases: performance of our contract",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/privacy",
+      "quote": "ntion requirements) opt out of marketing communications ccpa / cpra rights (california residents) right to know what personal information",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/privacy",
+      "quote": "— such as cloud hosting and storage, voice & sms delivery, ai model inference, and email delivery. each is bound by data-protection terms; a curren",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/privacy",
+      "quote": "ing commercially reasonable means. 6. data retention we retain your personal data only for as long as necessary to fulfill the purposes outlined in this policy, comply with legal obligations,",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/dpa",
+      "quote": "nt within seventy-two (72) hours, after becoming aware of a personal data breach affecting customer personal data, and will provide information reasonably available to help you meet your notification obligations. notific",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/privacy",
+      "quote": "ng. we maintain a report, available under nda on request to security@agentcollect.com . no method of transmission over the internet is 100% secure, b",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.agentcollect.com/security",
+      "quote": "efore you sign. in-region storage european engagements: aws eu-west-3 (paris), data kept in the eu. other international engagements: data-residency requirements scoped and applie",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.agentcollect.com/privacy",
+    "security": "https://www.agentcollect.com/security",
+    "trustCenter": "https://trust.agentcollect.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.agentcollect.com/privacy",
+    "https://trust.agentcollect.com/",
+    "https://www.agentcollect.com/security",
+    "https://www.agentcollect.com/legal",
+    "https://www.agentcollect.com/terms",
+    "https://www.agentcollect.com/dpa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:55:34.528Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "depot.dev",
+  "reachable": true,
+  "homeUrl": "https://depot.dev/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://depot.dev/security",
+      "quote": "Security | Depot",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://depot.dev/security",
+      "quote": "curity practices validated by independent review. depot is soc 2 type 2 compliant and maintains security controls designed to protect customer d",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://depot.dev/legal/subprocessors",
+      "quote": "Subprocessors | Depot",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://depot.dev/privacy-policy",
+      "quote": "l laws (including, but not limited to, the european union's general data protection regulation (gdpr)), depot is required to notify you about the legal basis on which we proc",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://depot.dev/privacy-policy",
+      "quote": "ion for monetary or other consideration. please note: the california consumer privacy act of 2018 (“ccpa”) requires businesses to state in their privacy policy whether o",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://depot.dev/security",
+      "quote": "y independent review. depot is soc 2 type 2 compliant and maintains security controls designed to protect customer data, infrastructure, and operational processes. organizations can request additiona",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://depot.dev/privacy-policy",
+      "quote": "l. data retention and deletion of data generally, depot retains user personal information for as long as your account is active or as needed to provide you services. if you would lik",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://depot.dev/privacy-policy",
+      "quote": "pot’s business operations; includes incident response and data breach notification processes; and complies with applicable information security-related l",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://depot.dev/.well-known/security.txt",
+      "quote": "Contact: mailto:security@depot.dev",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://depot.dev/privacy-policy",
+      "quote": "r personal information is subject to certain international laws (including, but not limited to, the european union's general data protection regulation (gdpr)), depot is required to",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://depot.dev/privacy-policy",
+    "security": "https://depot.dev/security",
+    "trustCenter": null,
+    "subprocessors": "https://depot.dev/legal/subprocessors",
+    "securityTxt": "https://depot.dev/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://depot.dev/privacy-policy",
+    "https://depot.dev/security",
+    "https://depot.dev/legal/subprocessors",
+    "https://depot.dev/terms-of-service",
+    "https://depot.dev/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 11,
+  "scannedAt": "2027-01-01T07:54:44.707Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

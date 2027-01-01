@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "vidyard.com",
+  "reachable": true,
+  "homeUrl": "https://www.vidyard.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.vidyard.com/",
+      "quote": "Vidyard Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.vidyard.com/",
+      "quote": "on. compliance and attestations gdpr microsoft sspa soc 2 type 2 vidyard is reviewed and trusted by google slack zoom gong micros",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/security/",
+      "quote": "s. we adhere to industry standard frameworks like nist and iso27001, and apply standard iam concepts like rbac and least privilege. vidyard’s infr",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/subprocessors/",
+      "quote": "Vidyard Subprocessor List - Vidyard",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/legal/",
+      "quote": "cs self-serve terms enterprise terms privacy policy data processing addendum biometric information policy get a demo video for every customer moment",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/privacy/",
+      "quote": "well as the legal basis for our processing pursuant to the gdpr and similar data protection laws. keep in mind that our processing of personal",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/privacy/",
+      "quote": "ing the right to opt out of “sales” and “sharing” under the california consumer privacy act (the “ccpa”). about vidyard and this policy vidyard’s platform and services",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/privacy/",
+      "quote": ". we may also use content and personal information to test, train and improve ai technologies and models. customization and personalization: to tailor content",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/privacy/",
+      "quote": "no data security measures can guarantee security. vidyard retains personal information only as long as necessary to serve the identified purposes for which it was collected, subject to legal r",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.vidyard.com/",
+      "quote": "multi-factor authentication view more app security responsible disclosure application penetration testing secure development training view more i",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.vidyard.com/privacy/",
+      "quote": "vidyard is headquartered in canada, and the services are hosted in the united states. some or all of the personal information we collect may be st",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.vidyard.com/privacy/",
+    "security": "https://www.vidyard.com/security/",
+    "trustCenter": "https://trust.vidyard.com/",
+    "subprocessors": "https://www.vidyard.com/subprocessors/",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.vidyard.com/privacy/",
+    "https://trust.vidyard.com/",
+    "https://www.vidyard.com/security/",
+    "https://www.vidyard.com/subprocessors/",
+    "https://www.vidyard.com/legal/",
+    "https://www.vidyard.com/self-serve-terms/",
+    "https://www.vidyard.com/biometric-information-notice-policy/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:52:26.748Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,136 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "fleetline.ai",
+  "reachable": true,
+  "homeUrl": "https://www.fleetline.ai/",
+  "score": 2,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.fleetline.ai/privacy",
+      "quote": "ferred as part of the transaction. 4. data retention we retain information for as long as necessary to provide the services, to support your organization's legitimate business nee",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.fleetline.ai/privacy",
+      "quote": "ly, we do so in accordance with applicable data protection laws and, where required, use appropriate safeguards. 9. children's privacy the services are not directe",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.fleetline.ai/privacy",
+    "security": null,
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.fleetline.ai/privacy"
+  ],
+  "robotsSkipped": [
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=xpViGu5Gw1pCY-ZK0HDera_Xvnb-cFVWBuZfWTGkHfc&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2Acbe078196c52c9bd556d45c84c70c54caef1abc3193e04190dfd3a52e7b89605%2AK03RWLAyQ3rEydsE-HwFgg%2AJ7xBjTAJJLmvIyLRKhlTUwRGx1Wwq_cUHWz8R9cSfXIEotsvd1BQueSVhHw0XZ5Z1sQNY_j4B20yxmameUXl3azjtNEKSidAFT_vmsInh5xPMebUau3zhL8nqWe4R86ttfv8J5ldixTPkSoUY47d1EgRIoPUxYi9WZ5W8XP80X9j1FOtrf-faqflTvWwEhlQ%2A1798792044750%2A655f49d8977863e0f38bef62a9b92b96fbdc33c32ab58de13fc10fb4a529f79e%2AjsZtsYSuo9FHuXuoFHlaZVMM1prWeeVxsrE6Q8ol7a8~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=oYSrPJyhS8xiQKNgrt2-wlM1xJGdCFd43HOXonJy-oA&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A51a93888db19f4b182ee322db5393fe53b34e152553686c9d67b1fbdf539efef%2APTVNzLCyW1pnwhN9F2NYJA%2ASTwot0-8bZWvmxdeWSbFvPxBeeKpb10qhAk_zXY7olq4_3BdkcTzAKAfLZuwmRN2xf47G6rOgXSzIKTdX_ZynXLhOY6W2kYU11Fw8EFSf8QkWbb9AFQm6sTB92BQo68Co2mayLbRgx25p8VA-QdgPkF2jUpGupfKi8y7AbzdSDZYBhcJD4laBFU7YDAmUpbD%2A1798792045543%2A3fc6345c3f0a5b29c8fbf8848c84ae5a97bdfaa4f2dacb9030d19c72218d330f%2ACSlhlKyyZK4o5_YLtZs2FM3x4ZXRCvV96KZrK-DXP94~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=yYGNnhxPJRMdl2XfyExQRKxRF5Fp9UfogyqzQ-NRFAY&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2Af239ddf283d35f2136fdef34b4d455bff7e87d05fc890be024f7b6c82c138e42%2AISVJaap2VPxS47xeJoZnHA%2AnQKIR1szFooo4x30pKAkBZXnqznigp_3bZDb8qaRsKt3sHHF4JMsAIpWpLWevNmvxwDERqbF_SG-aRwtQJFr789hM-esUDxdH8x-Lj6mxoDGhtGbb-Q6Vp9xF2TL-XTEzYeFIuMBqg1bkXdFL-SnJQDl3EPv04dP-WLNed0CKGqeHmmtDiftBu3LoP_KGpnQ%2A1798792046335%2A9001d20b9f55b1ab7315980944193e472f3fa4d13e25bcf84b5327ecf58f116a%2APMvYO1E2r8eXWAmaEdXlnbRhvw-SGvfMhTd5KXd4kvg~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=B-lPnVJ19RI06c16PKgaW97dkmTjgywlF2IEzDLaKeI&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A15a81f5cb4cfced975cfeaac522495fce55f259f0011167e3d1d704b24c9d47b%2AbVHDF-JgqC1OL5qU8MaEjw%2A6puWEsXuNiDk_RTsYOUx6bON8_-xyESiU8q45J_SRvkE1VDIc8mCF_AEd9mKGjo2s04zpNqAkDnTMLwdrUxiQwA06urtgyLfqRzK8xy_D_Ei02qwNcx3S_kL9ZY1D76hADWnNyVLDeT7LdGrKkki7ztWt1WUtK1eAGPi_rQGgoE19mNOIFFZfpeZWxNhjcMyfkg7ojV8SndABRszvolZDw%2A1798792047075%2A94d2bf4adc62b7b08c2a7d254573dff5e3861b5ee8e12355774be205f588c83a%2A0BtNUDEAVKD9LYeZILLVXeqjLWyb2tQ-Yt__-4oZJGk~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=jH9FXTkHTIeRh0U_f4kSnKY6cvC_4pJT9N_S5fAVChs&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A6e46a982001c46145e56cdbdf9caa7e5d4be42c39824f1a709a395b750dbe54a%2AiTzxM9DXm8D0NlLq1yjRCw%2AjgA1xXC9YCqhWtwJglc7p1SQnsfx4Pg7odUAK7S-obUsFIKUrRQYYLUawmZ1YFfjF3RaqRrcjLDE6PTXZcydttTLLn7zfcYDE_hhkIDSIy5amDO_WivcJ4hGyomwisq1jgL73fP58nzhxp00_OO7Bw8YP7v8g2m2sZFO57CCnUIHrS2bykLA5sAFVwVOGfJ9%2A1798792047894%2Aea20fdbfc916878fc63b8157f0b3133924c8ceed3b5d6f2cc48505a464fe55c9%2AYsUzDAXyQYoj9aM2GWSBq0e3Bdg93-6Aqm4fw7BXxEk~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=PXMO9V65A-VThV-9n9vMZKYol7jGXltxWvrEcNIgnWo&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A5218025cdfaeb71ffe2061af0f816eee6d83e19eb160cd389fb17193b78eb7c9%2AAU7w9ovmcHw5d0nmnHS9Bg%2ANf0nxn9XCUQgljUN5w_7ROaBk9esp_mgn5d_rqXCtHcdwTD7lCQqohSrSrabgdy_hGiLGG8R71D4bYUS9tZj1EuJdztV_sF-lcRaPe4tLkLWB_so1qshQNVDh0Y0QL0pjzr6ZV2fXQFXxfu8YtBQFT46esCi1wam5DM_areBt39KoE0RjFh_MaFtwbCdHTw6NLK1v774qob6KuofO9K2-w%2A1798792048628%2A81fe3920839441cd35c51766515416045a205c80644f22e61e4f9e0bc9e119f2%2A8GreNgrre1KEEb2JBNuN7V4VLTse8iFtdRQhVvYDES4~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=kn9-Eldx8b1n4zoSBIv1jhrg67Bxtrgjad8WbL1DUwY&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A17fcbb6d39875224dcfc5384e3971dd0d048ca01b95bc84bf08738d88b59b0d9%2AApfzoV1V0DbCejfmQ_v6wQ%2A1FJi-Okp0kamxB1MgBfdHl5OqaWaJZKDUPj4I2DoSzyRizLAEBBVQMvSkUTA9-izAQoIknL0HrkAyEJFR6tWjT-x-7S50rDoS1OWVwb2LFIzFH9dhqltoeTlxAzeVY2jF1QnKGoH3nMa9uLRXuidhvmGXawKIOVjLLHMqkmCXWY0OpTa7U5HvzFrT4rYNnyXBai0ZcTl3xFudJCjMZBkEg%2A1798792049368%2A60fd60f4f262a868512d648e0b8862cdf68f290293a53c7229d5debe03e166be%2Au1qYHCM6tK2wIe75-1y1L9TwOAuWQkL6imuEjyFxEm8~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=IUk8zN2-d8k7p5QwwOgUhYj-iLvKwVu24DNfVFSQces&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A486751bfca23b23ed52fa4d7b16eb288932b2d15e0a79b2d87091faaff10de08%2AhTtF4248Km3LOCVMLN0SXw%2A1D3012Dk4XvbbOnF7fxcSWOJ3_12FxwsHG7erqLED5N2ZO74cTAx7cvVmBs4nntjgCnNOR-ztfLLZvrizy7fSrzlfDX7gW2sr41lmsh9adX0lkrqoEZ11yYGR7ONFW4D9zNuZKPkJWB-PQjclvG4LYN2y54HiCjeYenw-ivNR15oz6RinvukVRybSIYIcVgvf3ylltKO3GyChbZTv0v3zA%2A1798792050097%2A89c9428afcd250c46bd69c223877a4449adeaffdeaa9794889bce4b681822604%2A9Ngs24M5OY5X8V3ciVCao_N6i2-qUf1aXt5PWi9Pv6g~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=YAjjHAI63ExpdQR23lsZ1jYxubGGlsuvSw0S6CAR1F4&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2Acc0fc7ab81256897f79e3fb84f6140b85c2656b1386c04c417d9344b7ca61bdd%2Aj-jAJ17eE8NDPG4PtJeHGw%2AVm1EsjFJj0HoVK58x7gFY17B0z5L1cH-ltm2ik6-7CfMU2-4bEi3iJUDwezjl4_hy3IOgl51I1KAL1Zuu1uQ92uS1B2fvsSVXJaHnLRNaqo32Gv0gUhkoHJaUyWvzNILFOCw0sygJsqUS50rnGSENtdHoXn5FU77UGbU8Bk7Yv8MofdpPc1nCKizzjwXXHxloC1hXm11GF9PofN9-GJmzg%2A1798792050870%2Ab06cf3b1a27bcadb91832c806e7743044281f31ce14ea40f70ee90d1ff9d7177%2AjhzOE5sNLm7RUDS5WgwSuJQqO7XMXX25JZrSyHzr5JE~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=NBzUvFmpmDCfOw3lo0E9ZdTvXQcrKS_p9B7q9hd3_yI&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A58b8fb60540d5bbd3f62597a31a06ec29e4fd042f6b7765df89dff0befceb90e%2Ap6fMyVtwq0dciGr40U8MSA%2AJjP8JZ5ITCw1pQrBY4RoCY3ZNXtFQvwCedujQwtz6MnXYF6HAAw52w8RSDlbF4WUUolK4pKdskstQcuzATiswAodNzPHg59q1riV3vwb9IrllvuwhFMVNoiysa9I-a0W9F9Wv0jnUxgvvISyjbLkl8Hb5Nq6B8PvX0pmHYfHrRn5M5zgqrMAJiFE25lATCFLKzKy_CAH3CmHKz4HhXAcPA%2A1798792051605%2Acaa12cdf623ad931c43a23bf597c8b07287930f33c0a004f0389b4c49eb73335%2ASN4bwHmHubp8b2-IrhGaD4qpxIh17gxUAnZg9KZNtQ8~2",
+    "https://api.workos.com/user_management/authorize?client_id=client_01KS35WJ3FSH799706YGDG6PEX&code_challenge=U8yWMUzN87adqO5kMVU0p4wWhjL1P-tkvR35y4Hu2FQ&code_challenge_method=S256&provider=authkit&redirect_uri=https%3A%2F%2Ffleetline.ai%2Fapi%2Fauth%2Fcallback&response_type=code&screen_hint=sign-in&state=Fe26.2%2A1%2A2868d4eac4f3e1ecd8adc130ace13507115c6cb92b71268d6e0e46b0f4d87a78%2AQMuRSDWX7SM4eru58NGaSA%2AQU_1Ja6MTuPd4Ix4dwj5w-V7WhR_3fxvwqm39Po2T2xZGkXaQ-DfqnkD-zKISvLUu2U4gqjmf3AXSrmWCDZGl0YI7lHFcVaQ1D9PQK_R8dg0TDS4BQGzDQ5NNCgLe2E2n9tiBsL0PdcA21i7r1SOkHaMckdcBnTgtezb-623QS_P4ZTZ8RGxuD4hQgkBlLAv%2A1798792052337%2A550d3a59b916e794834e3b5a6d1b7d6015c32901a766114e0c05b82b04854f66%2AYOxhPIebw1kcmigcxFQv9VA9cu1TLOEJsAqavsWtzWg~2"
+  ],
+  "notes": [
+    "Skipped 11 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 31,
+  "scannedAt": "2027-01-01T08:17:32.543Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

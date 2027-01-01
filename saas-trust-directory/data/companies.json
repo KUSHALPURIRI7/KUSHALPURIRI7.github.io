@@ -1,0 +1,8052 @@
+[
+  {
+    "slug": "1password",
+    "name": "1Password",
+    "domain": "1password.com",
+    "category": "Security",
+    "country": "Canada"
+  },
+  {
+    "slug": "1stcollab",
+    "name": "1stCollab",
+    "domain": "1stcollab.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "6sense",
+    "name": "6sense",
+    "domain": "6sense.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "abacum",
+    "name": "Abacum",
+    "domain": "abacum.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "abhi",
+    "name": "Abhi",
+    "domain": "abhi.com.pk",
+    "category": "Fintech",
+    "country": "Pakistan"
+  },
+  {
+    "slug": "ably",
+    "name": "Ably",
+    "domain": "ably.com",
+    "category": "Dev Tools",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "abnormal-security",
+    "name": "Abnormal Security",
+    "domain": "abnormalsecurity.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "abstra",
+    "name": "Abstra",
+    "domain": "abstra.io",
+    "category": "Data & AI",
+    "country": "Brazil"
+  },
+  {
+    "slug": "absurd",
+    "name": "Absurd",
+    "domain": "absurd.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "accend",
+    "name": "Accend",
+    "domain": "withaccend.com",
+    "category": "Fintech",
+    "country": "Unknown"
+  },
+  {
+    "slug": "accessowl",
+    "name": "AccessOwl",
+    "domain": "accessowl.io",
+    "category": "B2B SaaS",
+    "country": "Germany"
+  },
+  {
+    "slug": "accord",
+    "name": "Accord",
+    "domain": "inaccord.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "acko",
+    "name": "Acko",
+    "domain": "acko.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "activecampaign",
+    "name": "ActiveCampaign",
+    "domain": "activecampaign.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "activeloop",
+    "name": "Activeloop",
+    "domain": "activeloop.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "activepieces",
+    "name": "Activepieces",
+    "domain": "activepieces.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "ada",
+    "name": "Ada",
+    "domain": "ada.cx",
+    "category": "Support & CX",
+    "country": "Canada"
+  },
+  {
+    "slug": "adobe",
+    "name": "Adobe",
+    "domain": "adobe.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "adp",
+    "name": "ADP",
+    "domain": "adp.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "advantage-club",
+    "name": "Advantage Club",
+    "domain": "advantageclub.co",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "adyen",
+    "name": "Adyen",
+    "domain": "adyen.com",
+    "category": "Fintech",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "aella",
+    "name": "Aella",
+    "domain": "aellaapp.com",
+    "category": "Fintech",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "afriex",
+    "name": "Afriex",
+    "domain": "afriexapp.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "afterquery",
+    "name": "AfterQuery",
+    "domain": "afterquery.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "agave",
+    "name": "Agave",
+    "domain": "useagave.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "agency",
+    "name": "Agency",
+    "domain": "getagency.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "agendapro",
+    "name": "AgendaPro",
+    "domain": "agendapro.com",
+    "category": "B2B SaaS",
+    "country": "Chile"
+  },
+  {
+    "slug": "agentcollect",
+    "name": "AgentCollect",
+    "domain": "agentcollect.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "agentmail",
+    "name": "AgentMail",
+    "domain": "agentmail.to",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "agilemd",
+    "name": "AgileMD",
+    "domain": "agilemd.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "ahazou",
+    "name": "Ahazou",
+    "domain": "ahazou.com",
+    "category": "B2B SaaS",
+    "country": "Brazil"
+  },
+  {
+    "slug": "ahrefs",
+    "name": "Ahrefs",
+    "domain": "ahrefs.com",
+    "category": "Marketing",
+    "country": "Singapore"
+  },
+  {
+    "slug": "ai-insurance",
+    "name": "AI Insurance",
+    "domain": "aiinsurance.io",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "ai21-labs",
+    "name": "AI21 Labs",
+    "domain": "ai21.com",
+    "category": "Data & AI",
+    "country": "Israel"
+  },
+  {
+    "slug": "aikido-security",
+    "name": "Aikido Security",
+    "domain": "aikido.dev",
+    "category": "Security",
+    "country": "Belgium"
+  },
+  {
+    "slug": "aiprise",
+    "name": "AiPrise",
+    "domain": "aiprise.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "airbyte",
+    "name": "Airbyte",
+    "domain": "airbyte.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "airgoods",
+    "name": "Airgoods",
+    "domain": "airgoods.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "airtable",
+    "name": "Airtable",
+    "domain": "airtable.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "airwallex",
+    "name": "Airwallex",
+    "domain": "airwallex.com",
+    "category": "Fintech",
+    "country": "Australia"
+  },
+  {
+    "slug": "aisdr",
+    "name": "AiSDR",
+    "domain": "aisdr.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "aivideo-com",
+    "name": "AIVideo.com",
+    "domain": "aivideo.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "akamai",
+    "name": "Akamai",
+    "domain": "akamai.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "akiflow",
+    "name": "Akiflow",
+    "domain": "akiflow.com",
+    "category": "B2B SaaS",
+    "country": "Spain"
+  },
+  {
+    "slug": "alaan",
+    "name": "Alaan",
+    "domain": "alaan.com",
+    "category": "Fintech",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "alation",
+    "name": "Alation",
+    "domain": "alation.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "aleph",
+    "name": "Aleph",
+    "domain": "getaleph.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "aleph-solutions-alephee",
+    "name": "Aleph Solutions (Alephee)",
+    "domain": "alephee.com",
+    "category": "B2B SaaS",
+    "country": "Argentina"
+  },
+  {
+    "slug": "alex",
+    "name": "Alex",
+    "domain": "alex.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "algolia",
+    "name": "Algolia",
+    "domain": "algolia.com",
+    "category": "Dev Tools",
+    "country": "France"
+  },
+  {
+    "slug": "algotest",
+    "name": "AlgoTest",
+    "domain": "algotest.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "alguna",
+    "name": "Alguna",
+    "domain": "alguna.com",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "alinea",
+    "name": "Alinea",
+    "domain": "alinea-invest.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "allen-digital",
+    "name": "Allen Digital",
+    "domain": "allen.in",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "alokai",
+    "name": "Alokai",
+    "domain": "alokai.com",
+    "category": "B2B SaaS",
+    "country": "Poland"
+  },
+  {
+    "slug": "alpha-vantage",
+    "name": "Alpha Vantage",
+    "domain": "alphavantage.co",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "ambient-ai",
+    "name": "Ambient.ai",
+    "domain": "ambient.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "ambition",
+    "name": "Ambition",
+    "domain": "ambition.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "amboras",
+    "name": "Amboras",
+    "domain": "amboras.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "amenli",
+    "name": "Amenli",
+    "domain": "amenli.com",
+    "category": "Fintech",
+    "country": "Egypt"
+  },
+  {
+    "slug": "amera",
+    "name": "Amera",
+    "domain": "amerahealthsolutions.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "amplitude",
+    "name": "Amplitude",
+    "domain": "amplitude.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "anakin",
+    "name": "Anakin",
+    "domain": "anakin.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "anaplan",
+    "name": "Anaplan",
+    "domain": "anaplan.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "andon-labs",
+    "name": "Andon Labs",
+    "domain": "andonlabs.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "anfin",
+    "name": "Anfin",
+    "domain": "anfin.vn",
+    "category": "Fintech",
+    "country": "Vietnam"
+  },
+  {
+    "slug": "angle-health",
+    "name": "Angle Health",
+    "domain": "anglehealth.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "anima-app",
+    "name": "Anima App",
+    "domain": "animaapp.com",
+    "category": "Data & AI",
+    "country": "Israel"
+  },
+  {
+    "slug": "anjuna",
+    "name": "Anjuna",
+    "domain": "anjuna.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "anthropic",
+    "name": "Anthropic",
+    "domain": "anthropic.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "apero-health",
+    "name": "Apero Health",
+    "domain": "aperohealth.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "apollo",
+    "name": "Apollo",
+    "domain": "apollographql.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "apollo-2",
+    "name": "Apollo",
+    "domain": "apollofirst.xyz",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "apollo-24-7",
+    "name": "Apollo 24|7",
+    "domain": "apollo247.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "apollo-io",
+    "name": "Apollo.io",
+    "domain": "apollo.io",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "appian",
+    "name": "Appian",
+    "domain": "appian.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "appsflyer",
+    "name": "AppsFlyer",
+    "domain": "appsflyer.com",
+    "category": "Marketing",
+    "country": "Israel"
+  },
+  {
+    "slug": "appsmith",
+    "name": "Appsmith",
+    "domain": "appsmith.com",
+    "category": "Dev Tools",
+    "country": "India"
+  },
+  {
+    "slug": "appx",
+    "name": "AppX",
+    "domain": "appx.co.in",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "apurata",
+    "name": "Apurata",
+    "domain": "apurata.com",
+    "category": "Fintech",
+    "country": "Peru"
+  },
+  {
+    "slug": "aqua",
+    "name": "Aqua",
+    "domain": "investwithaqua.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "archbee",
+    "name": "Archbee",
+    "domain": "archbee.com",
+    "category": "B2B SaaS",
+    "country": "Romania"
+  },
+  {
+    "slug": "archil",
+    "name": "Archil",
+    "domain": "archil.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "arini",
+    "name": "Arini",
+    "domain": "arini.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "arintra",
+    "name": "Arintra",
+    "domain": "arintra.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "arist",
+    "name": "Arist",
+    "domain": "arist.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "arketa",
+    "name": "Arketa",
+    "domain": "arketa.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "armilla-ai",
+    "name": "Armilla AI",
+    "domain": "armilla.ai",
+    "category": "Fintech",
+    "country": "Canada"
+  },
+  {
+    "slug": "arnata",
+    "name": "arnata",
+    "domain": "arnata.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "arq",
+    "name": "ARQ",
+    "domain": "arqfinance.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "artie",
+    "name": "Artie",
+    "domain": "artie.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "artificial-societies",
+    "name": "Artificial Societies",
+    "domain": "societies.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "artisan",
+    "name": "Artisan",
+    "domain": "artisan.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "arva-ai",
+    "name": "Arva AI",
+    "domain": "arva.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "arzana",
+    "name": "Arzana",
+    "domain": "arzana.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "asana",
+    "name": "Asana",
+    "domain": "asana.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "asendia-ai",
+    "name": "Asendia AI",
+    "domain": "asendia.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "ashby",
+    "name": "Ashby",
+    "domain": "ashbyhq.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "aspire",
+    "name": "Aspire",
+    "domain": "aspireapp.com",
+    "category": "Fintech",
+    "country": "Singapore"
+  },
+  {
+    "slug": "aspora",
+    "name": "Aspora",
+    "domain": "aspora.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "assembly",
+    "name": "Assembly",
+    "domain": "assembly.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "assemblyai",
+    "name": "AssemblyAI",
+    "domain": "assemblyai.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "atlan",
+    "name": "Atlan",
+    "domain": "atlan.com",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "atlas",
+    "name": "Atlas",
+    "domain": "atlascard.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "atlas-2",
+    "name": "Atlas",
+    "domain": "atlas.kitchen",
+    "category": "B2B SaaS",
+    "country": "Singapore"
+  },
+  {
+    "slug": "atlassian",
+    "name": "Atlassian",
+    "domain": "atlassian.com",
+    "category": "Collaboration",
+    "country": "Australia"
+  },
+  {
+    "slug": "atob",
+    "name": "AtoB",
+    "domain": "atob.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "atomic",
+    "name": "Atomic",
+    "domain": "atomicvest.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "atrato",
+    "name": "Atrato",
+    "domain": "atratopago.com",
+    "category": "Fintech",
+    "country": "Mexico"
+  },
+  {
+    "slug": "attio",
+    "name": "Attio",
+    "domain": "attio.com",
+    "category": "Marketing",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "auctor",
+    "name": "Auctor",
+    "domain": "getauctor.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "aura-vision",
+    "name": "Aura Vision",
+    "domain": "auravision.ai",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "aurelian",
+    "name": "Aurelian",
+    "domain": "aurelian.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "autarc",
+    "name": "autarc",
+    "domain": "autarc.energy",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "auth0",
+    "name": "Auth0",
+    "domain": "auth0.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "authologic",
+    "name": "Authologic",
+    "domain": "authologic.com",
+    "category": "B2B SaaS",
+    "country": "Poland"
+  },
+  {
+    "slug": "authzed",
+    "name": "authzed",
+    "domain": "authzed.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "autodesk",
+    "name": "Autodesk",
+    "domain": "autodesk.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "aviaryai",
+    "name": "AviaryAI",
+    "domain": "helloaviary.ai",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "avo",
+    "name": "Avo",
+    "domain": "avo.app",
+    "category": "B2B SaaS",
+    "country": "Iceland"
+  },
+  {
+    "slug": "avoca",
+    "name": "Avoca",
+    "domain": "avoca.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "awesomic",
+    "name": "Awesomic",
+    "domain": "awesomic.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "awtomic",
+    "name": "Awtomic",
+    "domain": "awtomic.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "axis",
+    "name": "Axis",
+    "domain": "axis.xyz",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "axle",
+    "name": "Axle",
+    "domain": "axle.insure",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "axle-health",
+    "name": "Axle Health",
+    "domain": "axlehealth.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "axross-pte-ltd",
+    "name": "Axross Pte Ltd",
+    "domain": "axross.co",
+    "category": "Data & AI",
+    "country": "Malaysia"
+  },
+  {
+    "slug": "bajaj-finserv-health",
+    "name": "Bajaj Finserv Health",
+    "domain": "bajajfinservhealth.in",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "balance",
+    "name": "Balance",
+    "domain": "getbalance.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "balance-2",
+    "name": "Balance",
+    "domain": "getbalance.ai",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "ballerine",
+    "name": "Ballerine",
+    "domain": "ballerine.com",
+    "category": "Fintech",
+    "country": "Israel"
+  },
+  {
+    "slug": "bamboo",
+    "name": "Bamboo",
+    "domain": "investbamboo.com",
+    "category": "Fintech",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "bamboohr",
+    "name": "BambooHR",
+    "domain": "bamboohr.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "bankjoy",
+    "name": "Bankjoy",
+    "domain": "bankjoy.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "baraka",
+    "name": "Baraka",
+    "domain": "getbaraka.com",
+    "category": "Fintech",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "basecamp",
+    "name": "Basecamp",
+    "domain": "basecamp.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "baubap",
+    "name": "Baubap",
+    "domain": "baubap.com",
+    "category": "Fintech",
+    "country": "Mexico"
+  },
+  {
+    "slug": "beato",
+    "name": "BeatO",
+    "domain": "beatoapp.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "beglaubigt-de",
+    "name": "Beglaubigt.de",
+    "domain": "beglaubigt.de",
+    "category": "B2B SaaS",
+    "country": "Germany"
+  },
+  {
+    "slug": "bego",
+    "name": "BeGo",
+    "domain": "bego.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "belozfi",
+    "name": "BelozFi",
+    "domain": "belozfi.com.mx",
+    "category": "Fintech",
+    "country": "Mexico"
+  },
+  {
+    "slug": "belvo",
+    "name": "Belvo",
+    "domain": "belvo.com",
+    "category": "Fintech",
+    "country": "Brazil"
+  },
+  {
+    "slug": "bemlo",
+    "name": "Bemlo",
+    "domain": "bemlo.com",
+    "category": "Data & AI",
+    "country": "Sweden"
+  },
+  {
+    "slug": "benepass",
+    "name": "Benepass",
+    "domain": "benepass.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "bharatpe",
+    "name": "BharatPe",
+    "domain": "bharatpe.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "bik",
+    "name": "BIK",
+    "domain": "bik.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "bill-com",
+    "name": "Bill.com",
+    "domain": "bill.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "bimaplan",
+    "name": "Bimaplan",
+    "domain": "bimaplan.co",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "bird",
+    "name": "Bird",
+    "domain": "bird.com",
+    "category": "B2B SaaS",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "bite-ninja",
+    "name": "Bite Ninja",
+    "domain": "biteninja.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "bitrise",
+    "name": "Bitrise",
+    "domain": "bitrise.io",
+    "category": "B2B SaaS",
+    "country": "Hungary"
+  },
+  {
+    "slug": "bits",
+    "name": "Bits",
+    "domain": "getbits.app",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "bitstack",
+    "name": "Bitstack",
+    "domain": "bitstack-app.com",
+    "category": "Fintech",
+    "country": "France"
+  },
+  {
+    "slug": "bitwarden",
+    "name": "Bitwarden",
+    "domain": "bitwarden.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "blackline",
+    "name": "BlackLine",
+    "domain": "blackline.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "bland-ai",
+    "name": "Bland AI",
+    "domain": "bland.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "blee",
+    "name": "Blee",
+    "domain": "blee.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "blue-onion",
+    "name": "Blue Onion",
+    "domain": "blueonion.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "blueberry-pediatrics",
+    "name": "Blueberry Pediatrics",
+    "domain": "blueberrypediatrics.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "bluecargo",
+    "name": "BlueCargo",
+    "domain": "bluecargo.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "bluedot",
+    "name": "Bluedot",
+    "domain": "thebluedot.co",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "bluejay",
+    "name": "Bluejay",
+    "domain": "getbluejay.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "bolna-ai",
+    "name": "Bolna AI",
+    "domain": "bolna.ai",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "bolto",
+    "name": "Bolto",
+    "domain": "bolto.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "boostly",
+    "name": "Boostly",
+    "domain": "boostly.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "borong",
+    "name": "borong",
+    "domain": "borong.com",
+    "category": "B2B SaaS",
+    "country": "Malaysia"
+  },
+  {
+    "slug": "boundary",
+    "name": "Boundary",
+    "domain": "boundaryml.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "box",
+    "name": "Box",
+    "domain": "box.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "brainhi",
+    "name": "BrainHi",
+    "domain": "brainhi.com",
+    "category": "Data & AI",
+    "country": "Puerto Rico"
+  },
+  {
+    "slug": "branch8",
+    "name": "Branch8",
+    "domain": "branch8.com",
+    "category": "B2B SaaS",
+    "country": "Hong Kong"
+  },
+  {
+    "slug": "braze",
+    "name": "Braze",
+    "domain": "braze.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "bretton-ai",
+    "name": "Bretton AI",
+    "domain": "bretton.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "brevo",
+    "name": "Brevo",
+    "domain": "brevo.com",
+    "category": "Marketing",
+    "country": "France"
+  },
+  {
+    "slug": "brex",
+    "name": "Brex",
+    "domain": "brex.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "brickanta",
+    "name": "Brickanta",
+    "domain": "brickanta.com",
+    "category": "Data & AI",
+    "country": "Sweden"
+  },
+  {
+    "slug": "brightchamps",
+    "name": "BrightChamps",
+    "domain": "brightchamps.com",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "briohr",
+    "name": "BrioHR",
+    "domain": "briohr.com",
+    "category": "B2B SaaS",
+    "country": "Malaysia"
+  },
+  {
+    "slug": "brite",
+    "name": "Brite",
+    "domain": "britebenefits.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "broccoli-ai",
+    "name": "Broccoli AI",
+    "domain": "broccoli.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "browserstack",
+    "name": "BrowserStack",
+    "domain": "browserstack.com",
+    "category": "Dev Tools",
+    "country": "India"
+  },
+  {
+    "slug": "bugcrowd",
+    "name": "Bugcrowd",
+    "domain": "bugcrowd.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "buildbuddy",
+    "name": "BuildBuddy",
+    "domain": "buildbuddy.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "buildkite",
+    "name": "Buildkite",
+    "domain": "buildkite.com",
+    "category": "Dev Tools",
+    "country": "Australia"
+  },
+  {
+    "slug": "bujeti",
+    "name": "Bujeti",
+    "domain": "bujeti.com",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "bulk-mro-industrial-supply",
+    "name": "Bulk MRO Industrial Supply",
+    "domain": "bulkmro.com",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "bunkerhill-health",
+    "name": "Bunkerhill Health",
+    "domain": "bunkerhillhealth.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "bur-de-ingresos",
+    "name": "Buró de Ingresos",
+    "domain": "burodeingresos.com",
+    "category": "B2B SaaS",
+    "country": "Mexico"
+  },
+  {
+    "slug": "businessonbot",
+    "name": "BusinessOnBot",
+    "domain": "businessonbot.com",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "cactus",
+    "name": "Cactus",
+    "domain": "oncactus.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "caf",
+    "name": "Café",
+    "domain": "at.cafe",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "calendly",
+    "name": "Calendly",
+    "domain": "calendly.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "calltree",
+    "name": "Calltree",
+    "domain": "calltree.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "camber",
+    "name": "Camber",
+    "domain": "camber.health",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "campaign-monitor",
+    "name": "Campaign Monitor",
+    "domain": "campaignmonitor.com",
+    "category": "Marketing",
+    "country": "Australia"
+  },
+  {
+    "slug": "campfire",
+    "name": "Campfire",
+    "domain": "campfire.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "candid-health",
+    "name": "Candid Health",
+    "domain": "candidhealth.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "canix",
+    "name": "Canix",
+    "domain": "canix.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "canva",
+    "name": "Canva",
+    "domain": "canva.com",
+    "category": "Collaboration",
+    "country": "Australia"
+  },
+  {
+    "slug": "capi-money",
+    "name": "Capi Money",
+    "domain": "capimoney.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "capitol-ai",
+    "name": "Capitol AI",
+    "domain": "capitol.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "captivateiq",
+    "name": "CaptivateIQ",
+    "domain": "captivateiq.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cardamon",
+    "name": "Cardamon",
+    "domain": "cardamon.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "caribou",
+    "name": "Caribou",
+    "domain": "usecaribou.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "carta",
+    "name": "Carta",
+    "domain": "carta.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "cartage",
+    "name": "Cartage",
+    "domain": "cartage.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cartpanda",
+    "name": "Cartpanda",
+    "domain": "cartpanda.com",
+    "category": "B2B SaaS",
+    "country": "Brazil"
+  },
+  {
+    "slug": "casca",
+    "name": "Casca",
+    "domain": "cascading.ai",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "casco",
+    "name": "Casco",
+    "domain": "casco.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cashfree-payments",
+    "name": "Cashfree Payments",
+    "domain": "cashfree.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "castle",
+    "name": "Castle",
+    "domain": "castle.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cato-networks",
+    "name": "Cato Networks",
+    "domain": "catonetworks.com",
+    "category": "Security",
+    "country": "Israel"
+  },
+  {
+    "slug": "cekura",
+    "name": "Cekura",
+    "domain": "cekura.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "celonis",
+    "name": "Celonis",
+    "domain": "celonis.com",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "centaur",
+    "name": "Centaur",
+    "domain": "centaur.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cercli",
+    "name": "Cercli",
+    "domain": "cercli.com",
+    "category": "B2B SaaS",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "cero",
+    "name": "Cero",
+    "domain": "cero.ai",
+    "category": "Data & AI",
+    "country": "Chile"
+  },
+  {
+    "slug": "characterquilt",
+    "name": "CharacterQuilt",
+    "domain": "characterquilt.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "chargebee",
+    "name": "Chargebee",
+    "domain": "chargebee.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "chariot",
+    "name": "Chariot",
+    "domain": "givechariot.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "charliehr",
+    "name": "CharlieHR",
+    "domain": "charliehr.com",
+    "category": "HR & Payroll",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "chatfuel",
+    "name": "Chatfuel",
+    "domain": "chatfuel.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "chatwoot",
+    "name": "Chatwoot",
+    "domain": "chatwoot.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "checkmarx",
+    "name": "Checkmarx",
+    "domain": "checkmarx.com",
+    "category": "Security",
+    "country": "Israel"
+  },
+  {
+    "slug": "checkout-com",
+    "name": "Checkout.com",
+    "domain": "checkout.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "checkr",
+    "name": "Checkr",
+    "domain": "checkr.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "chipax",
+    "name": "Chipax",
+    "domain": "chipax.com",
+    "category": "B2B SaaS",
+    "country": "Chile"
+  },
+  {
+    "slug": "chronosphere",
+    "name": "Chronosphere",
+    "domain": "chronosphere.io",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "cifrato",
+    "name": "Cifrato",
+    "domain": "cifrato.co",
+    "category": "Data & AI",
+    "country": "Colombia"
+  },
+  {
+    "slug": "cinder",
+    "name": "Cinder",
+    "domain": "cinder.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "circa",
+    "name": "Circa",
+    "domain": "circa.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "circleci",
+    "name": "CircleCI",
+    "domain": "circleci.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "citetrust",
+    "name": "CiteTrust",
+    "domain": "citetrust-app.cloud.run",
+    "category": "Security",
+    "country": "Global"
+  },
+  {
+    "slug": "claimsorted",
+    "name": "ClaimSorted",
+    "domain": "claimsorted.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "clari",
+    "name": "Clari",
+    "domain": "clari.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "clarion",
+    "name": "Clarion",
+    "domain": "clarionhealth.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "classplus",
+    "name": "Classplus",
+    "domain": "classplusapp.com",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "clearly-ai",
+    "name": "Clearly AI",
+    "domain": "clearly-ai.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cleva",
+    "name": "Cleva",
+    "domain": "getcleva.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "clevertap",
+    "name": "CleverTap",
+    "domain": "clevertap.com",
+    "category": "Marketing",
+    "country": "India"
+  },
+  {
+    "slug": "clickhouse",
+    "name": "ClickHouse",
+    "domain": "clickhouse.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "clicks-health",
+    "name": "Clicks Health",
+    "domain": "clickshealth.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "clickup",
+    "name": "ClickUp",
+    "domain": "clickup.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "clicoh",
+    "name": "clicOH",
+    "domain": "clicoh.com",
+    "category": "B2B SaaS",
+    "country": "Argentina"
+  },
+  {
+    "slug": "clio",
+    "name": "Clio",
+    "domain": "clio.com",
+    "category": "Collaboration",
+    "country": "Canada"
+  },
+  {
+    "slug": "close",
+    "name": "Close",
+    "domain": "close.com",
+    "category": "B2B SaaS",
+    "country": "Remote"
+  },
+  {
+    "slug": "cloud-humans",
+    "name": "cloud humans",
+    "domain": "cloudhumans.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cloudchipr",
+    "name": "Cloudchipr",
+    "domain": "cloudchipr.com",
+    "category": "B2B SaaS",
+    "country": "Germany"
+  },
+  {
+    "slug": "cloudflare",
+    "name": "Cloudflare",
+    "domain": "cloudflare.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "cloudinary",
+    "name": "Cloudinary",
+    "domain": "cloudinary.com",
+    "category": "Dev Tools",
+    "country": "Israel"
+  },
+  {
+    "slug": "clueso",
+    "name": "Clueso",
+    "domain": "clueso.io",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "clupp",
+    "name": "Clupp",
+    "domain": "clupp.com.mx",
+    "category": "Fintech",
+    "country": "Mexico"
+  },
+  {
+    "slug": "coast",
+    "name": "Coast",
+    "domain": "trycoast.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cockroach-labs",
+    "name": "Cockroach Labs",
+    "domain": "cockroachlabs.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "coco-wallet",
+    "name": "Coco Wallet",
+    "domain": "cocowallet.app",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "cococart",
+    "name": "Cococart",
+    "domain": "cococart.co",
+    "category": "B2B SaaS",
+    "country": "Spain"
+  },
+  {
+    "slug": "coda",
+    "name": "Coda",
+    "domain": "coda.io",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "codeant-ai",
+    "name": "CodeAnt AI",
+    "domain": "codeant.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "codes-health",
+    "name": "Codes Health",
+    "domain": "codeshealth.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "codexa",
+    "name": "CODEXA",
+    "domain": "codexa.com.br",
+    "category": "Fintech",
+    "country": "Brazil"
+  },
+  {
+    "slug": "coding-ninjas",
+    "name": "Coding Ninjas",
+    "domain": "codingninjas.com",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "cofactr",
+    "name": "Cofactr",
+    "domain": "cofactr.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cognism",
+    "name": "Cognism",
+    "domain": "cognism.com",
+    "category": "Marketing",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "cognition-ip",
+    "name": "Cognition IP",
+    "domain": "cognitionip.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cogram",
+    "name": "Cogram",
+    "domain": "cogram.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cohere",
+    "name": "Cohere",
+    "domain": "cohere.com",
+    "category": "Data & AI",
+    "country": "Canada"
+  },
+  {
+    "slug": "colab",
+    "name": "CoLab",
+    "domain": "colabsoftware.com",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "collectly",
+    "name": "Collectly",
+    "domain": "collectly.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "collectwise",
+    "name": "CollectWise",
+    "domain": "collectwise.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "collibra",
+    "name": "Collibra",
+    "domain": "collibra.com",
+    "category": "Data & AI",
+    "country": "Belgium"
+  },
+  {
+    "slug": "coloop",
+    "name": "CoLoop",
+    "domain": "coloop.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "combinehealth",
+    "name": "CombineHealth",
+    "domain": "combinehealth.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "complir",
+    "name": "Complir",
+    "domain": "complir.io",
+    "category": "B2B SaaS",
+    "country": "Denmark"
+  },
+  {
+    "slug": "complydo",
+    "name": "ComplyDo",
+    "domain": "complydo.io",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "compra-r-pida",
+    "name": "Compra Rápida",
+    "domain": "comprarapida.co",
+    "category": "B2B SaaS",
+    "country": "Brazil"
+  },
+  {
+    "slug": "compup",
+    "name": "CompUp",
+    "domain": "compup.io",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "concourse",
+    "name": "Concourse",
+    "domain": "concourse.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "conduit",
+    "name": "Conduit",
+    "domain": "conduit.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "conduit-2",
+    "name": "Conduit",
+    "domain": "getconduit.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "confident-lims",
+    "name": "Confident LIMS",
+    "domain": "confidentlims.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "confido",
+    "name": "Confido",
+    "domain": "confidotech.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "confluent",
+    "name": "Confluent",
+    "domain": "confluent.io",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "conta-simples",
+    "name": "Conta Simples",
+    "domain": "contasimples.com",
+    "category": "Fintech",
+    "country": "Brazil"
+  },
+  {
+    "slug": "contalink",
+    "name": "Contalink",
+    "domain": "contalink.com",
+    "category": "B2B SaaS",
+    "country": "Mexico"
+  },
+  {
+    "slug": "contentful",
+    "name": "Contentful",
+    "domain": "contentful.com",
+    "category": "Marketing",
+    "country": "Germany"
+  },
+  {
+    "slug": "contractbook",
+    "name": "Contractbook",
+    "domain": "contractbook.com",
+    "category": "Legal & Compliance",
+    "country": "Denmark"
+  },
+  {
+    "slug": "contraforce",
+    "name": "ContraForce",
+    "domain": "contraforce.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "contrario",
+    "name": "Contrario",
+    "domain": "contrario.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "conveo",
+    "name": "Conveo",
+    "domain": "conveo.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "converge",
+    "name": "Converge",
+    "domain": "runconverge.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "conveyor",
+    "name": "Conveyor",
+    "domain": "conveyor.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "copia",
+    "name": "Copia",
+    "domain": "gocopia.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "coralogix",
+    "name": "Coralogix",
+    "domain": "coralogix.com",
+    "category": "Dev Tools",
+    "country": "Israel"
+  },
+  {
+    "slug": "corecare",
+    "name": "CoreCare",
+    "domain": "corecare.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "coris",
+    "name": "Coris",
+    "domain": "coris.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cortex",
+    "name": "Cortex",
+    "domain": "cortex.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cosine",
+    "name": "Cosine",
+    "domain": "cosine.sh",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "coulomb-ai",
+    "name": "Coulomb AI",
+    "domain": "coulomb.ai",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "coupa",
+    "name": "Coupa",
+    "domain": "coupa.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "coursera",
+    "name": "Coursera",
+    "domain": "coursera.org",
+    "category": "Edtech",
+    "country": "United States"
+  },
+  {
+    "slug": "coval",
+    "name": "Coval",
+    "domain": "coval.dev",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "coveo",
+    "name": "Coveo",
+    "domain": "coveo.com",
+    "category": "Data & AI",
+    "country": "Canada"
+  },
+  {
+    "slug": "cowrywise",
+    "name": "Cowrywise",
+    "domain": "cowrywise.com",
+    "category": "Fintech",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "cratejoy",
+    "name": "Cratejoy",
+    "domain": "cratejoy.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cred",
+    "name": "CRED",
+    "domain": "cred.club",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "credal-ai",
+    "name": "Credal.ai",
+    "domain": "credal.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "crowdstrike",
+    "name": "CrowdStrike",
+    "domain": "crowdstrike.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "crustdata",
+    "name": "Crustdata",
+    "domain": "crustdata.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "ctgt",
+    "name": "CTGT",
+    "domain": "ctgt.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cuemath",
+    "name": "Cuemath",
+    "domain": "cuemath.com",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "cult-fit",
+    "name": "Cult.fit",
+    "domain": "cult.fit",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "culture-amp",
+    "name": "Culture Amp",
+    "domain": "cultureamp.com",
+    "category": "HR & Payroll",
+    "country": "Australia"
+  },
+  {
+    "slug": "curacel",
+    "name": "Curacel",
+    "domain": "curacel.co",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "customer-io",
+    "name": "Customer.io",
+    "domain": "customer.io",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "customily",
+    "name": "Customily",
+    "domain": "customily.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "cutr",
+    "name": "CUTR",
+    "domain": "cutr.ai",
+    "category": "B2B SaaS",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "cyberark",
+    "name": "CyberArk",
+    "domain": "cyberark.com",
+    "category": "Security",
+    "country": "Israel"
+  },
+  {
+    "slug": "cyble",
+    "name": "Cyble",
+    "domain": "cyble.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "cyera",
+    "name": "Cyera",
+    "domain": "cyera.io",
+    "category": "Security",
+    "country": "Israel"
+  },
+  {
+    "slug": "d-model",
+    "name": "d_model",
+    "domain": "dmodel.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "d-id",
+    "name": "D-ID",
+    "domain": "d-id.com",
+    "category": "Data & AI",
+    "country": "Israel"
+  },
+  {
+    "slug": "dagger",
+    "name": "Dagger",
+    "domain": "dagger.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "daily",
+    "name": "Daily",
+    "domain": "daily.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "darktrace",
+    "name": "Darktrace",
+    "domain": "darktrace.com",
+    "category": "Security",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "darrow",
+    "name": "Darrow",
+    "domain": "darrow.ai",
+    "category": "B2B SaaS",
+    "country": "Israel"
+  },
+  {
+    "slug": "dart",
+    "name": "Dart",
+    "domain": "dartai.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "darwinbox",
+    "name": "Darwinbox",
+    "domain": "darwinbox.com",
+    "category": "HR & Payroll",
+    "country": "India"
+  },
+  {
+    "slug": "dashlabs-ai",
+    "name": "Dashlabs.ai",
+    "domain": "dashlabs.ai",
+    "category": "B2B SaaS",
+    "country": "Philippines"
+  },
+  {
+    "slug": "databricks",
+    "name": "Databricks",
+    "domain": "databricks.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "datacurve",
+    "name": "Datacurve",
+    "domain": "datacurve.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "datadog",
+    "name": "Datadog",
+    "domain": "datadoghq.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "datafold",
+    "name": "Datafold",
+    "domain": "datafold.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "datasaur",
+    "name": "Datasaur",
+    "domain": "datasaur.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "datlo",
+    "name": "Datlo",
+    "domain": "datlo.com",
+    "category": "B2B SaaS",
+    "country": "Brazil"
+  },
+  {
+    "slug": "david-ai",
+    "name": "David AI",
+    "domain": "withdavid.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "dayforce",
+    "name": "Dayforce",
+    "domain": "dayforce.com",
+    "category": "HR & Payroll",
+    "country": "Canada"
+  },
+  {
+    "slug": "dayra",
+    "name": "Dayra",
+    "domain": "dayra.co",
+    "category": "Fintech",
+    "country": "Egypt"
+  },
+  {
+    "slug": "dbt-labs",
+    "name": "dbt Labs",
+    "domain": "getdbt.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "dealls-jobs-and-mentoring",
+    "name": "Dealls – Jobs & Mentoring",
+    "domain": "dealls.com",
+    "category": "B2B SaaS",
+    "country": "Indonesia"
+  },
+  {
+    "slug": "decentro",
+    "name": "Decentro",
+    "domain": "decentro.tech",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "decoda-health",
+    "name": "Decoda Health",
+    "domain": "decodahealth.com",
+    "category": "Data & AI",
+    "country": "Canada"
+  },
+  {
+    "slug": "deel",
+    "name": "Deel",
+    "domain": "deel.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "deepgram",
+    "name": "Deepgram",
+    "domain": "deepgram.com",
+    "category": "Data & AI",
+    "country": "United States of America"
+  },
+  {
+    "slug": "deepl",
+    "name": "DeepL",
+    "domain": "deepl.com",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "delineate",
+    "name": "Delineate",
+    "domain": "delineate.pro",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "demand-curve",
+    "name": "Demand Curve",
+    "domain": "demandcurve.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "demandbase",
+    "name": "Demandbase",
+    "domain": "demandbase.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "demandsphere",
+    "name": "DemandSphere",
+    "domain": "demandsphere.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "demodesk",
+    "name": "Demodesk",
+    "domain": "demodesk.com",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "depict",
+    "name": "Depict",
+    "domain": "depict.ai",
+    "category": "B2B SaaS",
+    "country": "Sweden"
+  },
+  {
+    "slug": "depot",
+    "name": "Depot",
+    "domain": "depot.dev",
+    "category": "B2B SaaS",
+    "country": "Remote"
+  },
+  {
+    "slug": "deputy",
+    "name": "Deputy",
+    "domain": "deputy.com",
+    "category": "HR & Payroll",
+    "country": "Australia"
+  },
+  {
+    "slug": "deskimo",
+    "name": "Deskimo",
+    "domain": "deskimo.com",
+    "category": "B2B SaaS",
+    "country": "Singapore"
+  },
+  {
+    "slug": "devyce",
+    "name": "Devyce",
+    "domain": "devyce.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "didit",
+    "name": "Didit",
+    "domain": "didit.me",
+    "category": "Data & AI",
+    "country": "Spain"
+  },
+  {
+    "slug": "digi",
+    "name": "digi",
+    "domain": "digitech.la",
+    "category": "Fintech",
+    "country": "Unknown"
+  },
+  {
+    "slug": "digit-insurance",
+    "name": "Digit Insurance",
+    "domain": "godigit.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "digitalocean",
+    "name": "DigitalOcean",
+    "domain": "digitalocean.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "dili",
+    "name": "dili",
+    "domain": "dili.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "diligent",
+    "name": "Diligent",
+    "domain": "godiligent.ai",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "dimorder",
+    "name": "DimOrder",
+    "domain": "dimorder.com",
+    "category": "B2B SaaS",
+    "country": "Hong Kong"
+  },
+  {
+    "slug": "diode-computers-inc",
+    "name": "Diode Computers, Inc.",
+    "domain": "diode.computer",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "disclo",
+    "name": "Disclo",
+    "domain": "disclo.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "distro",
+    "name": "Distro",
+    "domain": "distro.app",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "ditto",
+    "name": "Ditto",
+    "domain": "dittowords.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "diversion",
+    "name": "Diversion",
+    "domain": "diversion.dev",
+    "category": "B2B SaaS",
+    "country": "Israel"
+  },
+  {
+    "slug": "docker",
+    "name": "Docker",
+    "domain": "docker.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "docusign",
+    "name": "DocuSign",
+    "domain": "docusign.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "dodo",
+    "name": "Dodo",
+    "domain": "dodo.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "dojah-inc",
+    "name": "Dojah Inc",
+    "domain": "dojah.io",
+    "category": "B2B SaaS",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "domu-technology-inc",
+    "name": "Domu Technology Inc.",
+    "domain": "domu.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "doola",
+    "name": "doola",
+    "domain": "doola.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "dotdigital",
+    "name": "Dotdigital",
+    "domain": "dotdigital.com",
+    "category": "Marketing",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "dots",
+    "name": "Dots 💸",
+    "domain": "usedots.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "double",
+    "name": "Double",
+    "domain": "doublehq.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "dover",
+    "name": "Dover",
+    "domain": "dover.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "draftaid",
+    "name": "Draftaid",
+    "domain": "draftaid.io",
+    "category": "Data & AI",
+    "country": "Canada"
+  },
+  {
+    "slug": "draftbit",
+    "name": "Draftbit",
+    "domain": "draftbit.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "draftwise",
+    "name": "Draftwise",
+    "domain": "draftwise.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "drata",
+    "name": "Drata",
+    "domain": "drata.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "drift",
+    "name": "Drift",
+    "domain": "drift.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "drip-capital",
+    "name": "Drip Capital",
+    "domain": "dripcapital.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "dripos",
+    "name": "Dripos",
+    "domain": "dripos.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "driver",
+    "name": "Driver",
+    "domain": "driver.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "dropbox",
+    "name": "Dropbox",
+    "domain": "dropbox.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "druva",
+    "name": "Druva",
+    "domain": "druva.com",
+    "category": "Security",
+    "country": "India"
+  },
+  {
+    "slug": "dukesell",
+    "name": "Dukesell",
+    "domain": "dukesell.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "duo-security",
+    "name": "Duo Security",
+    "domain": "duo.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "duplo",
+    "name": "Duplo",
+    "domain": "tryduplo.com",
+    "category": "Fintech",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "dynamo-ai",
+    "name": "Dynamo AI",
+    "domain": "dynamo.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "dynatrace",
+    "name": "Dynatrace",
+    "domain": "dynatrace.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "dyspatch",
+    "name": "Dyspatch",
+    "domain": "dyspatch.io",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "easol",
+    "name": "Easol",
+    "domain": "easol.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "easypost",
+    "name": "EasyPost",
+    "domain": "easypost.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "eazipay-inc",
+    "name": "Eazipay Inc.",
+    "domain": "myeazipay.com",
+    "category": "Fintech",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "ebrandvalue",
+    "name": "eBrandvalue",
+    "domain": "ebrandvalue.com",
+    "category": "B2B SaaS",
+    "country": "Turkey"
+  },
+  {
+    "slug": "eden-care",
+    "name": "Eden Care",
+    "domain": "edencaremedical.com",
+    "category": "Fintech",
+    "country": "Kenya"
+  },
+  {
+    "slug": "ekho",
+    "name": "Ekho",
+    "domain": "ekho.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "elastic",
+    "name": "Elastic",
+    "domain": "elastic.co",
+    "category": "Cloud & Infra",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "electroneek",
+    "name": "ElectroNeek",
+    "domain": "electroneek.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "elemeno-health",
+    "name": "Elemeno Health",
+    "domain": "elemenohealth.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "elevate",
+    "name": "Elevate",
+    "domain": "useelevate.dev",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "eloquent-ai",
+    "name": "Eloquent AI",
+    "domain": "eloquentai.co",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "elphinstone-inc",
+    "name": "Elphinstone, Inc.",
+    "domain": "elphinstone.us",
+    "category": "Fintech",
+    "country": "Pakistan"
+  },
+  {
+    "slug": "elyos-ai",
+    "name": "Elyos AI",
+    "domain": "elyos.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "embeddables",
+    "name": "Embeddables",
+    "domain": "embeddables.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "emeritus",
+    "name": "Emeritus",
+    "domain": "emeritus.org",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "emi-labs",
+    "name": "Emi Labs",
+    "domain": "emilabs.ai",
+    "category": "B2B SaaS",
+    "country": "Argentina"
+  },
+  {
+    "slug": "employment-hero",
+    "name": "Employment Hero",
+    "domain": "employmenthero.com",
+    "category": "HR & Payroll",
+    "country": "Australia"
+  },
+  {
+    "slug": "encord",
+    "name": "Encord",
+    "domain": "encord.com",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "energent-ai",
+    "name": "Energent AI",
+    "domain": "energent.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "enso",
+    "name": "Enso",
+    "domain": "ensoanalytics.com",
+    "category": "B2B SaaS",
+    "country": "Poland"
+  },
+  {
+    "slug": "entangl",
+    "name": "Entangl",
+    "domain": "entangl.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "env0",
+    "name": "env0",
+    "domain": "env0.com",
+    "category": "Dev Tools",
+    "country": "Israel"
+  },
+  {
+    "slug": "epsilon3",
+    "name": "Epsilon3",
+    "domain": "epsilon3.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "ergodex-ai",
+    "name": "Ergodex AI",
+    "domain": "ergodex.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "erudifi",
+    "name": "ErudiFi",
+    "domain": "erudifi.com",
+    "category": "Fintech",
+    "country": "Singapore"
+  },
+  {
+    "slug": "escape",
+    "name": "Escape",
+    "domain": "escape.tech",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "estimote-inc",
+    "name": "Estimote, Inc.",
+    "domain": "estimote.com",
+    "category": "B2B SaaS",
+    "country": "Poland"
+  },
+  {
+    "slug": "estoca",
+    "name": "Estoca",
+    "domain": "estoca.com.br",
+    "category": "B2B SaaS",
+    "country": "Brazil"
+  },
+  {
+    "slug": "etleap",
+    "name": "Etleap",
+    "domain": "etleap.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "even-healthcare",
+    "name": "Even Healthcare",
+    "domain": "even.in",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "event-horizon-labs",
+    "name": "Event Horizon Labs",
+    "domain": "ehl.markets",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "eventual",
+    "name": "Eventual",
+    "domain": "daft.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "every",
+    "name": "Every",
+    "domain": "every.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "exa",
+    "name": "Exa",
+    "domain": "exa.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "expent-inc",
+    "name": "Expent Inc",
+    "domain": "expent.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "explo",
+    "name": "Explo",
+    "domain": "explo.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "expo",
+    "name": "Expo",
+    "domain": "expo.dev",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "extend",
+    "name": "Extend",
+    "domain": "extend.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "eze",
+    "name": "Eze",
+    "domain": "ezeit.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "f2",
+    "name": "F2",
+    "domain": "f2.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "facio",
+    "name": "Facio",
+    "domain": "facio.com.br",
+    "category": "Fintech",
+    "country": "Brazil"
+  },
+  {
+    "slug": "factorial",
+    "name": "Factorial",
+    "domain": "factorialhr.com",
+    "category": "HR & Payroll",
+    "country": "Spain"
+  },
+  {
+    "slug": "fampay",
+    "name": "FamPay",
+    "domain": "fampay.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "farmako-healthcare",
+    "name": "Farmako Healthcare",
+    "domain": "farmako.ai",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "farmtheory",
+    "name": "farmtheory",
+    "domain": "farmtheory.in",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "fastly",
+    "name": "Fastly",
+    "domain": "fastly.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "fazz",
+    "name": "FAZZ",
+    "domain": "fazzfinancial.com",
+    "category": "Fintech",
+    "country": "Indonesia"
+  },
+  {
+    "slug": "feldy",
+    "name": "Feldy",
+    "domain": "feldy.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "fellow",
+    "name": "Fellow",
+    "domain": "fellow.app",
+    "category": "Collaboration",
+    "country": "Canada"
+  },
+  {
+    "slug": "female-invest",
+    "name": "Female Invest",
+    "domain": "femaleinvest.com",
+    "category": "Fintech",
+    "country": "Denmark"
+  },
+  {
+    "slug": "feroot-security",
+    "name": "Feroot Security",
+    "domain": "feroot.com",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "fi-money",
+    "name": "Fi Money",
+    "domain": "fi.money",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "fieldguide",
+    "name": "Fieldguide",
+    "domain": "fieldguide.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "fieldproxy",
+    "name": "Fieldproxy",
+    "domain": "fieldproxy.ai",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "figma",
+    "name": "Figma",
+    "domain": "figma.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "finch",
+    "name": "Finch",
+    "domain": "tryfinch.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "fini",
+    "name": "Fini",
+    "domain": "usefini.com",
+    "category": "Data & AI",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "finku",
+    "name": "Finku",
+    "domain": "finku.id",
+    "category": "Fintech",
+    "country": "Indonesia"
+  },
+  {
+    "slug": "finny-ai",
+    "name": "FINNY AI",
+    "domain": "finny.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "fintelite",
+    "name": "Fintelite",
+    "domain": "fintelite.ai",
+    "category": "Fintech",
+    "country": "Singapore"
+  },
+  {
+    "slug": "finto",
+    "name": "Finto",
+    "domain": "gofinto.com",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "fintoc",
+    "name": "Fintoc",
+    "domain": "fintoc.com",
+    "category": "Fintech",
+    "country": "Chile"
+  },
+  {
+    "slug": "fintual",
+    "name": "Fintual",
+    "domain": "fintual.com",
+    "category": "Fintech",
+    "country": "Chile"
+  },
+  {
+    "slug": "firecrawl",
+    "name": "Firecrawl",
+    "domain": "firecrawl.dev",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "first",
+    "name": "FIRST",
+    "domain": "firstdelivery.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "firstbase-io",
+    "name": "Firstbase.io",
+    "domain": "firstbase.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "fitterfly",
+    "name": "Fitterfly",
+    "domain": "fitterfly.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "fivetran",
+    "name": "Fivetran",
+    "domain": "fivetran.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "flagright",
+    "name": "Flagright",
+    "domain": "flagright.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "fleek",
+    "name": "Fleek",
+    "domain": "joinfleek.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "fleetline",
+    "name": "Fleetline",
+    "domain": "fleetline.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "fleetworks",
+    "name": "FleetWorks",
+    "domain": "fleetworks.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "flextock",
+    "name": "Flextock",
+    "domain": "flextock.com",
+    "category": "B2B SaaS",
+    "country": "Egypt"
+  },
+  {
+    "slug": "flo",
+    "name": "Flo",
+    "domain": "joinflo.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "float",
+    "name": "Float",
+    "domain": "floatfinancial.com",
+    "category": "Fintech",
+    "country": "Canada"
+  },
+  {
+    "slug": "floatpays-inc",
+    "name": "Floatpays Inc",
+    "domain": "floatpays.com",
+    "category": "Fintech",
+    "country": "South Africa"
+  },
+  {
+    "slug": "flockjay",
+    "name": "Flockjay",
+    "domain": "flockjay.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "flower",
+    "name": "Flower",
+    "domain": "flower.ai",
+    "category": "B2B SaaS",
+    "country": "Remote"
+  },
+  {
+    "slug": "flowmingo",
+    "name": "Flowmingo",
+    "domain": "flowmingo.ai",
+    "category": "Data & AI",
+    "country": "Singapore"
+  },
+  {
+    "slug": "floworks",
+    "name": "Floworks",
+    "domain": "floworks.ai",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "flowspace",
+    "name": "Flowspace",
+    "domain": "flow.space",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "flutterflow",
+    "name": "FlutterFlow",
+    "domain": "flutterflow.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "flutterwave",
+    "name": "Flutterwave",
+    "domain": "flutterwave.com",
+    "category": "Fintech",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "fluxcap",
+    "name": "FluxCap",
+    "domain": "fluxcap.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "fly-io",
+    "name": "Fly.io",
+    "domain": "fly.io",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "flycode",
+    "name": "FlyCode",
+    "domain": "flycode.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "focal-systems",
+    "name": "Focal Systems",
+    "domain": "focal.systems",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "fondo",
+    "name": "Fondo",
+    "domain": "fondo.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "font-awesome",
+    "name": "Font Awesome",
+    "domain": "fontawesome.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "forage",
+    "name": "Forage",
+    "domain": "joinforage.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "forge",
+    "name": "Forge",
+    "domain": "forgehq.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "formal",
+    "name": "Formal",
+    "domain": "formal.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "formance",
+    "name": "Formance",
+    "domain": "formance.com",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "fortuna-health",
+    "name": "Fortuna Health",
+    "domain": "fortunahealth.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "fountain",
+    "name": "Fountain",
+    "domain": "fountain.com",
+    "category": "B2B SaaS",
+    "country": "South Korea"
+  },
+  {
+    "slug": "fours",
+    "name": "Fours",
+    "domain": "fours.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "fractional",
+    "name": "Fractional",
+    "domain": "fractional.app",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "framer",
+    "name": "Framer",
+    "domain": "framer.com",
+    "category": "Collaboration",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "freebuff",
+    "name": "Freebuff",
+    "domain": "freebuff.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "fresh-factory",
+    "name": "Fresh Factory",
+    "domain": "freshfactory.id",
+    "category": "B2B SaaS",
+    "country": "Indonesia"
+  },
+  {
+    "slug": "freshbooks",
+    "name": "FreshBooks",
+    "domain": "freshbooks.com",
+    "category": "Fintech",
+    "country": "Canada"
+  },
+  {
+    "slug": "freshpaint",
+    "name": "Freshpaint",
+    "domain": "freshpaint.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "freshworks",
+    "name": "Freshworks",
+    "domain": "freshworks.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "freterium",
+    "name": "Freterium",
+    "domain": "freterium.com",
+    "category": "B2B SaaS",
+    "country": "Morocco"
+  },
+  {
+    "slug": "freya",
+    "name": "Freya",
+    "domain": "freyavoice.ai",
+    "category": "Fintech",
+    "country": "Turkey"
+  },
+  {
+    "slug": "front",
+    "name": "Front",
+    "domain": "front.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "fullstory",
+    "name": "FullStory",
+    "domain": "fullstory.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "furtherai",
+    "name": "FurtherAI",
+    "domain": "furtherai.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "fuse-ai",
+    "name": "Fuse AI",
+    "domain": "fuseai.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "gaiia",
+    "name": "gaiia",
+    "domain": "gaiia.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "gainsight",
+    "name": "Gainsight",
+    "domain": "gainsight.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "garage",
+    "name": "Garage",
+    "domain": "shopgarage.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "gauss",
+    "name": "Gauss",
+    "domain": "gauss.money",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "geeksforgeeks",
+    "name": "GeeksforGeeks",
+    "domain": "geeksforgeeks.org",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "general-legal",
+    "name": "General Legal",
+    "domain": "general.legal",
+    "category": "B2B SaaS",
+    "country": "Unknown"
+  },
+  {
+    "slug": "genuity",
+    "name": "Genuity",
+    "domain": "gogenuity.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "gerald-technologies-inc",
+    "name": "Gerald Technologies, Inc",
+    "domain": "joingerald.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "getaccept",
+    "name": "GetAccept",
+    "domain": "getaccept.com",
+    "category": "B2B SaaS",
+    "country": "Sweden"
+  },
+  {
+    "slug": "getasap",
+    "name": "GETASAP",
+    "domain": "getasap.us",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "giga",
+    "name": "Giga",
+    "domain": "giga.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "gigs",
+    "name": "Gigs",
+    "domain": "gigs.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "gigwell",
+    "name": "Gigwell",
+    "domain": "gigwell.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "gimbooks",
+    "name": "GimBooks",
+    "domain": "gimbooks.com",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "github",
+    "name": "GitHub",
+    "domain": "github.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "gitlab",
+    "name": "GitLab",
+    "domain": "gitlab.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "gitstart",
+    "name": "GitStart",
+    "domain": "gitstart.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "givecampus",
+    "name": "GiveCampus",
+    "domain": "go.givecampus.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "glep",
+    "name": "Glep",
+    "domain": "glep.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "glide",
+    "name": "Glide",
+    "domain": "glideapps.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "glimpse",
+    "name": "Glimpse",
+    "domain": "tryglimpse.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "globe",
+    "name": "Globe",
+    "domain": "globe.exchange",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "glowing-io",
+    "name": "Glowing.io",
+    "domain": "glowing.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "gocardless",
+    "name": "GoCardless",
+    "domain": "gocardless.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "godela",
+    "name": "Godela",
+    "domain": "godela.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "golinks",
+    "name": "GoLinks",
+    "domain": "golinks.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "gong",
+    "name": "Gong",
+    "domain": "gong.io",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "goqii",
+    "name": "GOQii",
+    "domain": "goqii.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "gorgias",
+    "name": "Gorgias",
+    "domain": "gorgias.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "gosats",
+    "name": "GoSats",
+    "domain": "gosats.io",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "gotrade",
+    "name": "Gotrade",
+    "domain": "heygotrade.com",
+    "category": "Fintech",
+    "country": "Singapore"
+  },
+  {
+    "slug": "grafana-labs",
+    "name": "Grafana Labs",
+    "domain": "grafana.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "great-learning",
+    "name": "Great Learning",
+    "domain": "mygreatlearning.com",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "great-question",
+    "name": "Great Question",
+    "domain": "greatquestion.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "greenboard",
+    "name": "Greenboard",
+    "domain": "greenboard.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "greenhouse",
+    "name": "Greenhouse",
+    "domain": "greenhouse.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "greptile",
+    "name": "Greptile",
+    "domain": "greptile.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "grey",
+    "name": "Grey",
+    "domain": "grey.co",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "greythr",
+    "name": "greytHR",
+    "domain": "greythr.com",
+    "category": "HR & Payroll",
+    "country": "India"
+  },
+  {
+    "slug": "gromo",
+    "name": "GroMo",
+    "domain": "gromo.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "growthbook",
+    "name": "GrowthBook",
+    "domain": "growthbook.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "groww",
+    "name": "Groww",
+    "domain": "groww.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "gullak-money",
+    "name": "Gullak Money",
+    "domain": "gullak.money",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "gumloop",
+    "name": "Gumloop",
+    "domain": "gumloop.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "gupshup",
+    "name": "Gupshup",
+    "domain": "gupshup.io",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "gusto",
+    "name": "Gusto",
+    "domain": "gusto.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "h1",
+    "name": "H1",
+    "domain": "h1.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hackerone",
+    "name": "HackerOne",
+    "domain": "hackerone.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "hackerrank",
+    "name": "HackerRank",
+    "domain": "hackerrank.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "haddock",
+    "name": "haddock",
+    "domain": "haddock.app",
+    "category": "Data & AI",
+    "country": "Spain"
+  },
+  {
+    "slug": "hadrius",
+    "name": "Hadrius",
+    "domain": "hadrius.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "hamming-ai",
+    "name": "Hamming AI",
+    "domain": "hamming.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hammr",
+    "name": "Hammr",
+    "domain": "hammr.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "handl",
+    "name": "Handl",
+    "domain": "handl.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hapi",
+    "name": "Hapi",
+    "domain": "hapi.trade",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "happl",
+    "name": "Happl",
+    "domain": "happl.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "harness",
+    "name": "Harness",
+    "domain": "harness.io",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "harper",
+    "name": "Harper",
+    "domain": "harperinsure.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "hashicorp",
+    "name": "HashiCorp",
+    "domain": "hashicorp.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "hasura",
+    "name": "Hasura",
+    "domain": "hasura.io",
+    "category": "Dev Tools",
+    "country": "India"
+  },
+  {
+    "slug": "haven",
+    "name": "Haven",
+    "domain": "havenservicing.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "healia",
+    "name": "Healia",
+    "domain": "healiahealth.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "healthians",
+    "name": "Healthians",
+    "domain": "healthians.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "healthifyme",
+    "name": "HealthifyMe",
+    "domain": "healthifyme.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "healthkey",
+    "name": "HealthKey",
+    "domain": "gethealthkey.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "healthtech-1",
+    "name": "Healthtech 1",
+    "domain": "healthtech1.uk",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "heap",
+    "name": "Heap",
+    "domain": "heap.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "helium-health",
+    "name": "Helium Health",
+    "domain": "heliumhealth.com",
+    "category": "B2B SaaS",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "help-scout",
+    "name": "Help Scout",
+    "domain": "helpscout.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "henry",
+    "name": "HENRY",
+    "domain": "soyhenry.com",
+    "category": "Data & AI",
+    "country": "Argentina"
+  },
+  {
+    "slug": "heron",
+    "name": "Heron",
+    "domain": "herondata.io",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "heru",
+    "name": "Heru",
+    "domain": "heru.app",
+    "category": "Fintech",
+    "country": "Mexico"
+  },
+  {
+    "slug": "hevo-data",
+    "name": "Hevo Data",
+    "domain": "hevodata.com",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "hex",
+    "name": "Hex",
+    "domain": "hex.tech",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "hexahealth",
+    "name": "HexaHealth",
+    "domain": "hexahealth.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "hibob",
+    "name": "HiBob",
+    "domain": "hibob.com",
+    "category": "HR & Payroll",
+    "country": "Israel"
+  },
+  {
+    "slug": "highspot",
+    "name": "Highspot",
+    "domain": "highspot.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "hioperator",
+    "name": "HiOperator",
+    "domain": "hioperator.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hireart",
+    "name": "HireArt",
+    "domain": "hireart.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hiresweet",
+    "name": "HireSweet",
+    "domain": "hiresweet.com",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "hitpay",
+    "name": "HitPay",
+    "domain": "hitpayapp.com",
+    "category": "Fintech",
+    "country": "Singapore"
+  },
+  {
+    "slug": "hive",
+    "name": "Hive",
+    "domain": "hive.co",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "hockeystack",
+    "name": "HockeyStack",
+    "domain": "hockeystack.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hokali",
+    "name": "HOKALI",
+    "domain": "hokali.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hona",
+    "name": "Hona",
+    "domain": "hona.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "honeycomb",
+    "name": "Honeycomb",
+    "domain": "honeycomb.io",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "hootsuite",
+    "name": "Hootsuite",
+    "domain": "hootsuite.com",
+    "category": "Marketing",
+    "country": "Canada"
+  },
+  {
+    "slug": "hotglue",
+    "name": "hotglue",
+    "domain": "hotglue.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "hubla",
+    "name": "Hubla",
+    "domain": "hub.la",
+    "category": "B2B SaaS",
+    "country": "Brazil"
+  },
+  {
+    "slug": "hubspot",
+    "name": "HubSpot",
+    "domain": "hubspot.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "hud",
+    "name": "HUD",
+    "domain": "hud.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "hugging-face",
+    "name": "Hugging Face",
+    "domain": "huggingface.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "humaans",
+    "name": "Humaans",
+    "domain": "humaans.io",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "human-dx",
+    "name": "Human Dx",
+    "domain": "humandx.org",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "humand",
+    "name": "Humand",
+    "domain": "humand.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "humanly",
+    "name": "Humanly",
+    "domain": "humanly.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "humi",
+    "name": "Humi",
+    "domain": "humi.ca",
+    "category": "HR & Payroll",
+    "country": "Canada"
+  },
+  {
+    "slug": "hyperbound",
+    "name": "Hyperbound",
+    "domain": "hyperbound.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "hypotenuse-ai",
+    "name": "Hypotenuse AI",
+    "domain": "hypotenuse.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "icertis",
+    "name": "Icertis",
+    "domain": "icertis.com",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "icims",
+    "name": "iCIMS",
+    "domain": "icims.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "idemeum",
+    "name": "idemeum",
+    "domain": "idemeum.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "idler",
+    "name": "idler",
+    "domain": "idler.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "ilabservice",
+    "name": "iLabService",
+    "domain": "ilabservice.ai",
+    "category": "Data & AI",
+    "country": "China"
+  },
+  {
+    "slug": "imgix",
+    "name": "Imgix",
+    "domain": "imgix.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "inbuild",
+    "name": "inBuild",
+    "domain": "inbuild.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "incident-io",
+    "name": "incident.io",
+    "domain": "incident.io",
+    "category": "Dev Tools",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "increase",
+    "name": "Increase",
+    "domain": "increase.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "indinero",
+    "name": "inDinero",
+    "domain": "indinero.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "inevent",
+    "name": "InEvent",
+    "domain": "inevent.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "infeedo-ai",
+    "name": "inFeedo AI",
+    "domain": "infeedo.ai",
+    "category": "Data & AI",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "inferedge",
+    "name": "InferEdge",
+    "domain": "inferedge.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "infina",
+    "name": "Infina",
+    "domain": "infina.vn",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "infinia",
+    "name": "Infinia",
+    "domain": "infinia.xyz",
+    "category": "Fintech",
+    "country": "Uruguay"
+  },
+  {
+    "slug": "infinity",
+    "name": "Infinity",
+    "domain": "infinityapp.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "infisical",
+    "name": "Infisical",
+    "domain": "infisical.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "infracost",
+    "name": "Infracost",
+    "domain": "infracost.io",
+    "category": "B2B SaaS",
+    "country": "Remote"
+  },
+  {
+    "slug": "inkeep",
+    "name": "Inkeep",
+    "domain": "inkeep.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "innovaccer",
+    "name": "Innovaccer",
+    "domain": "innovaccer.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "inscribe",
+    "name": "Inscribe",
+    "domain": "inscribe.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "instaagent",
+    "name": "InstaAgent",
+    "domain": "instaagent.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "instakin",
+    "name": "InstaKin",
+    "domain": "instakin.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "instawork",
+    "name": "Instawork",
+    "domain": "instawork.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "intercom",
+    "name": "Intercom",
+    "domain": "intercom.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "internshala",
+    "name": "Internshala",
+    "domain": "internshala.com",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "intryc",
+    "name": "Intryc",
+    "domain": "intryc.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "intuit",
+    "name": "Intuit",
+    "domain": "intuit.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "intuned",
+    "name": "Intuned",
+    "domain": "intunedhq.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "inventive-ai",
+    "name": "Inventive AI",
+    "domain": "inventive.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "invofox",
+    "name": "Invofox",
+    "domain": "invofox.com",
+    "category": "Data & AI",
+    "country": "Spain"
+  },
+  {
+    "slug": "iomete",
+    "name": "IOMETE",
+    "domain": "iomete.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "iotflows-inc",
+    "name": "IoTFlows Inc",
+    "domain": "iotflows.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "ironclad",
+    "name": "Ironclad",
+    "domain": "ironcladapp.com",
+    "category": "Legal & Compliance",
+    "country": "United States"
+  },
+  {
+    "slug": "iterable",
+    "name": "Iterable",
+    "domain": "iterable.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "jabu",
+    "name": "JABU",
+    "domain": "gojabu.com",
+    "category": "Fintech",
+    "country": "South Africa"
+  },
+  {
+    "slug": "jamf",
+    "name": "Jamf",
+    "domain": "jamf.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "jasper-ai",
+    "name": "Jasper.ai",
+    "domain": "jasper.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "jeeves",
+    "name": "Jeeves",
+    "domain": "tryjeeves.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "jenfi",
+    "name": "Jenfi",
+    "domain": "jenfi.com",
+    "category": "Fintech",
+    "country": "Singapore"
+  },
+  {
+    "slug": "jerry",
+    "name": "Jerry",
+    "domain": "jerry.ai",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "jetbrains",
+    "name": "JetBrains",
+    "domain": "jetbrains.com",
+    "category": "Dev Tools",
+    "country": "Czech Republic"
+  },
+  {
+    "slug": "jfrog",
+    "name": "JFrog",
+    "domain": "jfrog.com",
+    "category": "Dev Tools",
+    "country": "Israel"
+  },
+  {
+    "slug": "jinba",
+    "name": "Jinba",
+    "domain": "jinba.io",
+    "category": "B2B SaaS",
+    "country": "Unknown"
+  },
+  {
+    "slug": "juicebox",
+    "name": "Juicebox",
+    "domain": "juicebox.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "jumpcloud",
+    "name": "JumpCloud",
+    "domain": "jumpcloud.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "jupiter",
+    "name": "Jupiter",
+    "domain": "jupiter.money",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "juspay",
+    "name": "Juspay",
+    "domain": "juspay.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "justai",
+    "name": "JustAI",
+    "domain": "getjust.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "justo",
+    "name": "Justo",
+    "domain": "getjusto.com",
+    "category": "B2B SaaS",
+    "country": "Chile"
+  },
+  {
+    "slug": "jutsoo",
+    "name": "Jutsoo",
+    "domain": "jutsoo.com",
+    "category": "B2B SaaS",
+    "country": "Indonesia"
+  },
+  {
+    "slug": "juzibot",
+    "name": "JuziBot",
+    "domain": "juzibot.com",
+    "category": "B2B SaaS",
+    "country": "China"
+  },
+  {
+    "slug": "kamion",
+    "name": "Kamion",
+    "domain": "kamion.co",
+    "category": "B2B SaaS",
+    "country": "Turkey"
+  },
+  {
+    "slug": "kandji",
+    "name": "Kandji",
+    "domain": "kandji.io",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "kapa-ai",
+    "name": "kapa.ai",
+    "domain": "kapa.ai",
+    "category": "Data & AI",
+    "country": "Remote"
+  },
+  {
+    "slug": "karat-financial",
+    "name": "Karat Financial",
+    "domain": "trykarat.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "karbon-card",
+    "name": "Karbon Card",
+    "domain": "karboncard.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "karumi",
+    "name": "Karumi",
+    "domain": "karumi.ai",
+    "category": "B2B SaaS",
+    "country": "Unknown"
+  },
+  {
+    "slug": "kashin",
+    "name": "Kashin",
+    "domain": "kashin.app",
+    "category": "Fintech",
+    "country": "Peru"
+  },
+  {
+    "slug": "kaso",
+    "name": "Kaso",
+    "domain": "kaso.ai",
+    "category": "Data & AI",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "kastle",
+    "name": "Kastle",
+    "domain": "kastle.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "kaya",
+    "name": "Kaya",
+    "domain": "usekaya.com",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "keeper",
+    "name": "Keeper",
+    "domain": "keepertax.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "keka",
+    "name": "Keka",
+    "domain": "keka.com",
+    "category": "HR & Payroll",
+    "country": "India"
+  },
+  {
+    "slug": "kernel",
+    "name": "KERNEL",
+    "domain": "kernel.sh",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "keynua",
+    "name": "Keynua",
+    "domain": "keynua.com",
+    "category": "B2B SaaS",
+    "country": "Peru"
+  },
+  {
+    "slug": "khatabook",
+    "name": "Khatabook",
+    "domain": "khatabook.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "kissflow",
+    "name": "Kissflow",
+    "domain": "kissflow.com",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "klaviyo",
+    "name": "Klaviyo",
+    "domain": "klaviyo.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "knowtex",
+    "name": "Knowtex",
+    "domain": "knowtex.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "kobalt-labs",
+    "name": "Kobalt Labs",
+    "domain": "kobaltlabs.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "kodex",
+    "name": "Kodex",
+    "domain": "kodexglobal.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "kodo",
+    "name": "Kodo",
+    "domain": "kodo.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "kombo",
+    "name": "Kombo",
+    "domain": "kombo.dev",
+    "category": "B2B SaaS",
+    "country": "Germany"
+  },
+  {
+    "slug": "konta-com",
+    "name": "Konta.com",
+    "domain": "konta.com",
+    "category": "Data & AI",
+    "country": "Mexico"
+  },
+  {
+    "slug": "kontigo",
+    "name": "Kontigo",
+    "domain": "kontigo.lat",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "kosh",
+    "name": "Kosh",
+    "domain": "getkosh.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "koshex",
+    "name": "Koshex",
+    "domain": "koshex.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "kustomer",
+    "name": "Kustomer",
+    "domain": "kustomer.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "lab0",
+    "name": "Lab0",
+    "domain": "lab0.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lacework",
+    "name": "Lacework",
+    "domain": "lacework.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "lago",
+    "name": "Lago",
+    "domain": "getlago.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "lamar-health",
+    "name": "Lamar Health",
+    "domain": "lamarhealth.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lambdatest",
+    "name": "LambdaTest",
+    "domain": "lambdatest.com",
+    "category": "Dev Tools",
+    "country": "India"
+  },
+  {
+    "slug": "lamin",
+    "name": "Lamin",
+    "domain": "lamin.ai",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "laminar",
+    "name": "Laminar",
+    "domain": "laminar.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lancedb",
+    "name": "LanceDB",
+    "domain": "lancedb.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "landed",
+    "name": "Landed",
+    "domain": "gotlanded.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "landeed",
+    "name": "Landeed",
+    "domain": "landeed.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "lanesurf",
+    "name": "Lanesurf",
+    "domain": "lanesurf.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "langdock",
+    "name": "Langdock",
+    "domain": "langdock.com",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "lapel",
+    "name": "Lapel",
+    "domain": "lapel.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lapzo",
+    "name": "lapzo",
+    "domain": "lapzo.com",
+    "category": "B2B SaaS",
+    "country": "Mexico"
+  },
+  {
+    "slug": "latent",
+    "name": "Latent",
+    "domain": "latenthealth.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lattice",
+    "name": "Lattice",
+    "domain": "lattice.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "launchdarkly",
+    "name": "LaunchDarkly",
+    "domain": "launchdarkly.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "laurence",
+    "name": "Laurence",
+    "domain": "laurence.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "layerup",
+    "name": "Layerup",
+    "domain": "uselayerup.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "laylo",
+    "name": "Laylo",
+    "domain": "laylo.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "leadgenius",
+    "name": "LeadGenius",
+    "domain": "leadgenius.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "leadsquared",
+    "name": "LeadSquared",
+    "domain": "leadsquared.com",
+    "category": "Marketing",
+    "country": "India"
+  },
+  {
+    "slug": "leaping-ai",
+    "name": "Leaping AI",
+    "domain": "leapingai.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "ledger-investing",
+    "name": "Ledger Investing",
+    "domain": "ledgerinvesting.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "legalist",
+    "name": "Legalist",
+    "domain": "legalist.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "lemfi",
+    "name": "LemFi",
+    "domain": "lemfi.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "lendflow",
+    "name": "Lendflow",
+    "domain": "lendflow.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "lenk",
+    "name": "Lenk",
+    "domain": "getlenk.com",
+    "category": "Fintech",
+    "country": "Argentina"
+  },
+  {
+    "slug": "letter-ai",
+    "name": "Letter AI",
+    "domain": "letter.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "letterdrop",
+    "name": "Letterdrop",
+    "domain": "letterdrop.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lever",
+    "name": "Lever",
+    "domain": "lever.co",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "leverage-edu",
+    "name": "Leverage Edu",
+    "domain": "leverageedu.com",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "levro",
+    "name": "Levro",
+    "domain": "levro.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "lexi",
+    "name": "Lexi",
+    "domain": "getlexi.io",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "lexter-ai",
+    "name": "Lexter.ai",
+    "domain": "lexter.ai",
+    "category": "Data & AI",
+    "country": "Brazil"
+  },
+  {
+    "slug": "lightdash",
+    "name": "Lightdash",
+    "domain": "lightdash.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "linear",
+    "name": "Linear",
+    "domain": "linear.app",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "linkana",
+    "name": "Linkana",
+    "domain": "linkana.com",
+    "category": "B2B SaaS",
+    "country": "Brazil"
+  },
+  {
+    "slug": "linksquares",
+    "name": "LinkSquares",
+    "domain": "linksquares.com",
+    "category": "Legal & Compliance",
+    "country": "United States"
+  },
+  {
+    "slug": "lio-formerly-asklio",
+    "name": "Lio (formerly askLio)",
+    "domain": "lio.ai",
+    "category": "B2B SaaS",
+    "country": "Germany"
+  },
+  {
+    "slug": "litellm",
+    "name": "LiteLLM",
+    "domain": "litellm.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lithic",
+    "name": "Lithic",
+    "domain": "lithic.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "littio",
+    "name": "Littio",
+    "domain": "littio.co",
+    "category": "Fintech",
+    "country": "Colombia"
+  },
+  {
+    "slug": "liveflow",
+    "name": "LiveFlow",
+    "domain": "liveflow.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "lively-inc",
+    "name": "Lively, Inc.",
+    "domain": "livelyme.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "lob",
+    "name": "Lob",
+    "domain": "lob.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "long-term-stock-exchange",
+    "name": "Long Term Stock Exchange",
+    "domain": "ltse.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "looker",
+    "name": "Looker",
+    "domain": "looker.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "loom",
+    "name": "Loom",
+    "domain": "loom.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "loop-health",
+    "name": "Loop Health",
+    "domain": "loophealth.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "loopfour",
+    "name": "loopfour",
+    "domain": "loopfour.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "loops",
+    "name": "Loops",
+    "domain": "loops.so",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "lucid",
+    "name": "Lucid",
+    "domain": "lucid.co",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "luciq-formerly-instabug",
+    "name": "Luciq (formerly Instabug)",
+    "domain": "luciq.ai",
+    "category": "B2B SaaS",
+    "country": "Egypt"
+  },
+  {
+    "slug": "luel",
+    "name": "Luel",
+    "domain": "luel.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "luminai",
+    "name": "Luminai",
+    "domain": "luminai.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "lybrate",
+    "name": "Lybrate",
+    "domain": "lybrate.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "mach9",
+    "name": "Mach9",
+    "domain": "mach9.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "magic-patterns",
+    "name": "Magic Patterns",
+    "domain": "magicpatterns.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "magnetic",
+    "name": "Magnetic",
+    "domain": "magnetictax.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "mahaana-wealth",
+    "name": "Mahaana Wealth",
+    "domain": "mahaana.com",
+    "category": "Fintech",
+    "country": "Pakistan"
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "domain": "mailchimp.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "mailtime",
+    "name": "MailTime",
+    "domain": "mailtime.com",
+    "category": "B2B SaaS",
+    "country": "Hong Kong"
+  },
+  {
+    "slug": "mailwarm",
+    "name": "Mailwarm",
+    "domain": "mailwarm.com",
+    "category": "B2B SaaS",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "maintouch",
+    "name": "Maintouch",
+    "domain": "maintouch.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "make",
+    "name": "Make",
+    "domain": "make.com",
+    "category": "Dev Tools",
+    "country": "Czech Republic"
+  },
+  {
+    "slug": "makrwatch",
+    "name": "Makrwatch",
+    "domain": "makrwatch.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "malga",
+    "name": "Malga",
+    "domain": "malga.io",
+    "category": "Fintech",
+    "country": "Brazil"
+  },
+  {
+    "slug": "malloc-inc",
+    "name": "Malloc Inc",
+    "domain": "mallocprivacy.com",
+    "category": "Data & AI",
+    "country": "Cyprus"
+  },
+  {
+    "slug": "manara",
+    "name": "Manara",
+    "domain": "manara.tech",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "mantys",
+    "name": "Mantys",
+    "domain": "mantys.io",
+    "category": "B2B SaaS",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "marketfeed",
+    "name": "marketfeed",
+    "domain": "marketfeed.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "marketo",
+    "name": "Marketo",
+    "domain": "marketo.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "marqeta",
+    "name": "Marqeta",
+    "domain": "marqeta.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "marqvision",
+    "name": "MarqVision",
+    "domain": "marqvision.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mashgin",
+    "name": "Mashgin",
+    "domain": "mashgin.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mason",
+    "name": "Mason",
+    "domain": "bymason.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "mastra",
+    "name": "Mastra",
+    "domain": "mastra.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "materee",
+    "name": "Materee",
+    "domain": "materee.id",
+    "category": "B2B SaaS",
+    "country": "Indonesia"
+  },
+  {
+    "slug": "mattermost",
+    "name": "Mattermost",
+    "domain": "mattermost.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "maven-bio",
+    "name": "Maven Bio",
+    "domain": "mavenbio.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mayan",
+    "name": "Mayan",
+    "domain": "mayan.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "meadow",
+    "name": "Meadow",
+    "domain": "getmeadow.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "medallia",
+    "name": "Medallia",
+    "domain": "medallia.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "medcrypt",
+    "name": "MedCrypt",
+    "domain": "medcrypt.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "medibuddy",
+    "name": "MediBuddy",
+    "domain": "medibuddy.in",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "medigram",
+    "name": "Medigram",
+    "domain": "medigram.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "medme-health",
+    "name": "MedMe Health",
+    "domain": "medmehealth.com",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "mednet",
+    "name": "Mednet",
+    "domain": "themednet.org",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "medpiper-technologies-inc",
+    "name": "MedPiper Technologies, Inc",
+    "domain": "medpiper.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "medplum",
+    "name": "Medplum",
+    "domain": "medplum.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "melio",
+    "name": "Melio",
+    "domain": "meliopayments.com",
+    "category": "Fintech",
+    "country": "Israel"
+  },
+  {
+    "slug": "mem0",
+    "name": "Mem0",
+    "domain": "mem0.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mercura",
+    "name": "Mercura",
+    "domain": "mercura.ai",
+    "category": "B2B SaaS",
+    "country": "Germany"
+  },
+  {
+    "slug": "mercury",
+    "name": "Mercury",
+    "domain": "mercury.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "merlin-ai",
+    "name": "Merlin AI",
+    "domain": "merlinai.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "meru-com",
+    "name": "Meru.com",
+    "domain": "meru.com",
+    "category": "B2B SaaS",
+    "country": "Mexico"
+  },
+  {
+    "slug": "mesh",
+    "name": "Mesh",
+    "domain": "mesh.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "metal",
+    "name": "Metal",
+    "domain": "metal.so",
+    "category": "B2B SaaS",
+    "country": "Pakistan"
+  },
+  {
+    "slug": "metal-2",
+    "name": "Metal",
+    "domain": "metal.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "method-financial",
+    "name": "Method Financial",
+    "domain": "methodfi.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "meticulous",
+    "name": "Meticulous",
+    "domain": "meticulous.ai",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "metreecs",
+    "name": "Metreecs",
+    "domain": "metreecs.com",
+    "category": "Data & AI",
+    "country": "France"
+  },
+  {
+    "slug": "metriport",
+    "name": "Metriport",
+    "domain": "metriport.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mezmo",
+    "name": "Mezmo",
+    "domain": "mezmo.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "mfine",
+    "name": "MFine",
+    "domain": "mfine.co",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "middesk",
+    "name": "Middesk",
+    "domain": "middesk.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "middleware",
+    "name": "Middleware",
+    "domain": "middleware.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "miden",
+    "name": "Miden",
+    "domain": "miden.co",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "milio",
+    "name": "Milio",
+    "domain": "miliopay.com",
+    "category": "Fintech",
+    "country": "Colombia"
+  },
+  {
+    "slug": "mimecast",
+    "name": "Mimecast",
+    "domain": "mimecast.com",
+    "category": "Security",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "mindee",
+    "name": "Mindee",
+    "domain": "mindee.com",
+    "category": "Data & AI",
+    "country": "France"
+  },
+  {
+    "slug": "mindfi",
+    "name": "MindFi",
+    "domain": "mindfi.co",
+    "category": "Data & AI",
+    "country": "Singapore"
+  },
+  {
+    "slug": "mindsdb",
+    "name": "MindsDB",
+    "domain": "mindsdb.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mintlify",
+    "name": "Mintlify",
+    "domain": "mintlify.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "mio",
+    "name": "Mio",
+    "domain": "m.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "miro",
+    "name": "Miro",
+    "domain": "miro.com",
+    "category": "Collaboration",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "mistral-ai",
+    "name": "Mistral AI",
+    "domain": "mistral.ai",
+    "category": "Data & AI",
+    "country": "France"
+  },
+  {
+    "slug": "mixpanel",
+    "name": "Mixpanel",
+    "domain": "mixpanel.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mixrank",
+    "name": "MixRank",
+    "domain": "mixrank.com",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "mobikwik",
+    "name": "MobiKwik",
+    "domain": "mobikwik.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "mobileboost",
+    "name": "MobileBoost",
+    "domain": "mobileboost.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mobot",
+    "name": "Mobot",
+    "domain": "mobot.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "model-ml",
+    "name": "Model ML",
+    "domain": "modelml.com",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "modern-treasury",
+    "name": "Modern Treasury",
+    "domain": "moderntreasury.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "modernloop",
+    "name": "ModernLoop",
+    "domain": "modernloop.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "moengage",
+    "name": "MoEngage",
+    "domain": "moengage.com",
+    "category": "Marketing",
+    "country": "India"
+  },
+  {
+    "slug": "mollie",
+    "name": "Mollie",
+    "domain": "mollie.com",
+    "category": "Fintech",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "momentic",
+    "name": "Momentic",
+    "domain": "momentic.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "momento",
+    "name": "Momento",
+    "domain": "tumomento.com",
+    "category": "Fintech",
+    "country": "Mexico"
+  },
+  {
+    "slug": "monday-com",
+    "name": "monday.com",
+    "domain": "monday.com",
+    "category": "Collaboration",
+    "country": "Israel"
+  },
+  {
+    "slug": "moneco",
+    "name": "Moneco",
+    "domain": "moneco.app",
+    "category": "Fintech",
+    "country": "France"
+  },
+  {
+    "slug": "monet",
+    "name": "Monet",
+    "domain": "monet.com.co",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "mongodb",
+    "name": "MongoDB",
+    "domain": "mongodb.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "mono",
+    "name": "Mono",
+    "domain": "mono.la",
+    "category": "Fintech",
+    "country": "Colombia"
+  },
+  {
+    "slug": "monte-carlo",
+    "name": "Monte Carlo",
+    "domain": "montecarlodata.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "monto",
+    "name": "Monto",
+    "domain": "monto.mx",
+    "category": "Fintech",
+    "country": "Mexico"
+  },
+  {
+    "slug": "monumint",
+    "name": "Monumint",
+    "domain": "monumint.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "moritz",
+    "name": "Moritz",
+    "domain": "moritzlegal.com",
+    "category": "B2B SaaS",
+    "country": "Norway"
+  },
+  {
+    "slug": "movedot",
+    "name": "MOVEdot",
+    "domain": "movedot.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mozart-data",
+    "name": "Mozart Data",
+    "domain": "mozartdata.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "mth-sense",
+    "name": "Mth Sense",
+    "domain": "mthsense.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "mudrex",
+    "name": "Mudrex",
+    "domain": "mudrex.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "multiverse",
+    "name": "Multiverse",
+    "domain": "multiverse.io",
+    "category": "HR & Payroll",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "mundo-ai",
+    "name": "Mundo AI",
+    "domain": "mundoai.world",
+    "category": "Data & AI",
+    "country": "Canada"
+  },
+  {
+    "slug": "munily",
+    "name": "Munily",
+    "domain": "munily.com",
+    "category": "B2B SaaS",
+    "country": "Panama"
+  },
+  {
+    "slug": "mural",
+    "name": "Mural",
+    "domain": "mural.co",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "mutiny",
+    "name": "Mutiny",
+    "domain": "mutinyhq.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "mux",
+    "name": "Mux",
+    "domain": "mux.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "n8n",
+    "name": "n8n",
+    "domain": "n8n.io",
+    "category": "Dev Tools",
+    "country": "Germany"
+  },
+  {
+    "slug": "na-ve",
+    "name": "Naïve",
+    "domain": "usenaive.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "nala",
+    "name": "NALA",
+    "domain": "nala.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "names-and-faces",
+    "name": "Names & Faces",
+    "domain": "namesandfaces.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "nano-technologies",
+    "name": "Nano Technologies",
+    "domain": "vuiapp.vn",
+    "category": "Fintech",
+    "country": "Vietnam"
+  },
+  {
+    "slug": "nanonets",
+    "name": "NanoNets",
+    "domain": "nanonets.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "nash",
+    "name": "Nash",
+    "domain": "usenash.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "navan",
+    "name": "Navan",
+    "domain": "navan.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "navattic",
+    "name": "Navattic",
+    "domain": "navattic.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "neon",
+    "name": "Neon",
+    "domain": "neon.tech",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "nest-genomics",
+    "name": "Nest Genomics",
+    "domain": "nestgenomics.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "nestor",
+    "name": "Nestor",
+    "domain": "nestorup.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "netbeez",
+    "name": "NetBeez",
+    "domain": "netbeez.net",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "netlify",
+    "name": "Netlify",
+    "domain": "netlify.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "netmeds",
+    "name": "Netmeds",
+    "domain": "netmeds.com",
+    "category": "Healthtech",
+    "country": "India"
+  },
+  {
+    "slug": "netskope",
+    "name": "Netskope",
+    "domain": "netskope.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "new-relic",
+    "name": "New Relic",
+    "domain": "newrelic.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "newscatcher",
+    "name": "NewsCatcher",
+    "domain": "newscatcherapi.com",
+    "category": "Data & AI",
+    "country": "Ukraine"
+  },
+  {
+    "slug": "newton-school",
+    "name": "Newton School",
+    "domain": "newtonschool.co",
+    "category": "Edtech",
+    "country": "India"
+  },
+  {
+    "slug": "nextpay",
+    "name": "NextPay",
+    "domain": "nextpay.world",
+    "category": "Fintech",
+    "country": "Philippines"
+  },
+  {
+    "slug": "nimble",
+    "name": "Nimble",
+    "domain": "hirenimble.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "noloco",
+    "name": "Noloco",
+    "domain": "noloco.io",
+    "category": "B2B SaaS",
+    "country": "Ireland"
+  },
+  {
+    "slug": "nomba",
+    "name": "Nomba",
+    "domain": "nomba.com",
+    "category": "Fintech",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "nomod",
+    "name": "Nomod",
+    "domain": "nomod.com",
+    "category": "Fintech",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "notabene",
+    "name": "Notabene",
+    "domain": "notabene.id",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "notion",
+    "name": "Notion",
+    "domain": "notion.so",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "nova-credit",
+    "name": "Nova Credit",
+    "domain": "novacredit.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "nowadays",
+    "name": "Nowadays",
+    "domain": "nowadays.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "nsave",
+    "name": "nsave",
+    "domain": "nsave.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "numeral",
+    "name": "Numeral",
+    "domain": "numeral.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "numero",
+    "name": "Numero",
+    "domain": "numero.ai",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "numida",
+    "name": "Numida",
+    "domain": "numida.com",
+    "category": "Fintech",
+    "country": "Uganda"
+  },
+  {
+    "slug": "numind",
+    "name": "NuMind",
+    "domain": "numind.ai",
+    "category": "Data & AI",
+    "country": "France"
+  },
+  {
+    "slug": "nuvocargo",
+    "name": "Nuvocargo",
+    "domain": "nuvocargo.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "observe-ai",
+    "name": "Observe.AI",
+    "domain": "observe.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "octopus-deploy",
+    "name": "Octopus Deploy",
+    "domain": "octopus.com",
+    "category": "Dev Tools",
+    "country": "Australia"
+  },
+  {
+    "slug": "odeko",
+    "name": "Odeko",
+    "domain": "odeko.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "odigos-technologies-inc",
+    "name": "Odigos Technologies Inc.",
+    "domain": "odigos.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "offdeal",
+    "name": "OffDeal",
+    "domain": "offdeal.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "offstream",
+    "name": "Offstream",
+    "domain": "useoffstream.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "okcredit",
+    "name": "OkCredit",
+    "domain": "okcredit.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "okta",
+    "name": "Okta",
+    "domain": "okta.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "olark",
+    "name": "Olark",
+    "domain": "olark.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "omnistrate",
+    "name": "Omnistrate",
+    "domain": "omnistrate.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "onebrief",
+    "name": "Onebrief",
+    "domain": "onebrief.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "onechronos",
+    "name": "OneChronos",
+    "domain": "onechronos.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "onefin",
+    "name": "OneFin",
+    "domain": "onefin.in",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "oneleet",
+    "name": "Oneleet",
+    "domain": "oneleet.com",
+    "category": "Data & AI",
+    "country": "Netherlands"
+  },
+  {
+    "slug": "onelocal",
+    "name": "OneLocal",
+    "domain": "onelocal.com",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "oneschema",
+    "name": "OneSchema",
+    "domain": "oneschema.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "onesignal",
+    "name": "OneSignal",
+    "domain": "onesignal.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "onetrust",
+    "name": "OneTrust",
+    "domain": "onetrust.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "onshore",
+    "name": "Onshore",
+    "domain": "onshore.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "ontop",
+    "name": "Ontop",
+    "domain": "getontop.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "open",
+    "name": "Open",
+    "domain": "open.cx",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "openai",
+    "name": "OpenAI",
+    "domain": "openai.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "opencode",
+    "name": "OpenCode",
+    "domain": "opencode.ai",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "openlayer",
+    "name": "Openlayer",
+    "domain": "openlayer.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "optimizely",
+    "name": "Optimizely",
+    "domain": "optimizely.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "orca-security",
+    "name": "Orca Security",
+    "domain": "orca.security",
+    "category": "Security",
+    "country": "Israel"
+  },
+  {
+    "slug": "outreach",
+    "name": "Outreach",
+    "domain": "outreach.io",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "outset",
+    "name": "Outset",
+    "domain": "outset.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "oyster",
+    "name": "Oyster",
+    "domain": "oysterhr.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "paddle",
+    "name": "Paddle",
+    "domain": "paddle.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "pagerduty",
+    "name": "PagerDuty",
+    "domain": "pagerduty.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "palo-alto-networks",
+    "name": "Palo Alto Networks",
+    "domain": "paloaltonetworks.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "panaseer",
+    "name": "Panaseer",
+    "domain": "panaseer.com",
+    "category": "Security",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "pandadoc",
+    "name": "PandaDoc",
+    "domain": "pandadoc.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "papaya-global",
+    "name": "Papaya Global",
+    "domain": "papayaglobal.com",
+    "category": "HR & Payroll",
+    "country": "Israel"
+  },
+  {
+    "slug": "paradedb",
+    "name": "ParadeDB",
+    "domain": "paradedb.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "paradigm",
+    "name": "Paradigm",
+    "domain": "paradigmai.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "paragon",
+    "name": "Paragon",
+    "domain": "useparagon.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "parahelp",
+    "name": "Parahelp",
+    "domain": "parahelp.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "parallel",
+    "name": "Parallel",
+    "domain": "beparallel.com",
+    "category": "Data & AI",
+    "country": "France"
+  },
+  {
+    "slug": "parameter",
+    "name": "Parameter",
+    "domain": "parameter.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "pave",
+    "name": "Pave",
+    "domain": "pave.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "pax",
+    "name": "Pax",
+    "domain": "paxai.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "payfit",
+    "name": "PayFit",
+    "domain": "payfit.com",
+    "category": "HR & Payroll",
+    "country": "France"
+  },
+  {
+    "slug": "paytm",
+    "name": "Paytm",
+    "domain": "paytm.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "pegasystems",
+    "name": "Pegasystems",
+    "domain": "pega.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "pendo",
+    "name": "Pendo",
+    "domain": "pendo.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "people-ai",
+    "name": "People.ai",
+    "domain": "people.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "peoplebox-ai",
+    "name": "Peoplebox.ai",
+    "domain": "peoplebox.ai",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "perit-ai",
+    "name": "Perit.AI",
+    "domain": "perit.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "perplexity",
+    "name": "Perplexity",
+    "domain": "perplexity.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "personio",
+    "name": "Personio",
+    "domain": "personio.com",
+    "category": "HR & Payroll",
+    "country": "Germany"
+  },
+  {
+    "slug": "phonely",
+    "name": "Phonely",
+    "domain": "phonely.ai",
+    "category": "B2B SaaS",
+    "country": "Unknown"
+  },
+  {
+    "slug": "phonepe",
+    "name": "PhonePe",
+    "domain": "phonepe.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "pibit-ai",
+    "name": "Pibit.ai",
+    "domain": "pibit.ai",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "pine-labs",
+    "name": "Pine Labs",
+    "domain": "pinelabs.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "pinecone",
+    "name": "Pinecone",
+    "domain": "pinecone.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "pipedrive",
+    "name": "Pipedrive",
+    "domain": "pipedrive.com",
+    "category": "CRM & Sales",
+    "country": "Estonia"
+  },
+  {
+    "slug": "pipeshift",
+    "name": "Pipeshift",
+    "domain": "pipeshift.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "pirros",
+    "name": "Pirros",
+    "domain": "pirros.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "plaid",
+    "name": "Plaid",
+    "domain": "plaid.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "planetscale",
+    "name": "PlanetScale",
+    "domain": "planetscale.com",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "plausible-analytics",
+    "name": "Plausible Analytics",
+    "domain": "plausible.io",
+    "category": "Marketing",
+    "country": "Estonia"
+  },
+  {
+    "slug": "plivo",
+    "name": "Plivo",
+    "domain": "plivo.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "ploy",
+    "name": "Ploy",
+    "domain": "ploy.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "pointone",
+    "name": "PointOne",
+    "domain": "pointone.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "policybazaar",
+    "name": "Policybazaar",
+    "domain": "policybazaar.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "poll-everywhere",
+    "name": "Poll Everywhere",
+    "domain": "polleverywhere.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "popl",
+    "name": "Popl",
+    "domain": "popl.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "porter",
+    "name": "Porter",
+    "domain": "porter.run",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "posthog",
+    "name": "PostHog",
+    "domain": "posthog.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "postman",
+    "name": "Postman",
+    "domain": "postman.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "postscript",
+    "name": "Postscript",
+    "domain": "postscript.io",
+    "category": "B2B SaaS",
+    "country": "Remote"
+  },
+  {
+    "slug": "procore",
+    "name": "Procore",
+    "domain": "procore.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "proofpoint",
+    "name": "Proofpoint",
+    "domain": "proofpoint.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "prosights",
+    "name": "ProSights",
+    "domain": "prosights.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "prosper",
+    "name": "Prosper",
+    "domain": "getprosper.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "provision",
+    "name": "Provision",
+    "domain": "provision.com",
+    "category": "Data & AI",
+    "country": "Canada"
+  },
+  {
+    "slug": "pulse",
+    "name": "Pulse",
+    "domain": "runpulse.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "pump-co",
+    "name": "Pump.co",
+    "domain": "pump.co",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "pylon",
+    "name": "Pylon",
+    "domain": "usepylon.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "qualtrics",
+    "name": "Qualtrics",
+    "domain": "qualtrics.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "qualys",
+    "name": "Qualys",
+    "domain": "qualys.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "quartzy",
+    "name": "Quartzy",
+    "domain": "quartzy.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "querypie-ai",
+    "name": "QueryPie AI",
+    "domain": "querypie.com",
+    "category": "Data & AI",
+    "country": "South Korea"
+  },
+  {
+    "slug": "railway",
+    "name": "Railway",
+    "domain": "railway.app",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "rally",
+    "name": "Rally",
+    "domain": "rallyuxr.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "ramp",
+    "name": "Ramp",
+    "domain": "ramp.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "rapid7",
+    "name": "Rapid7",
+    "domain": "rapid7.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "rapyd",
+    "name": "Rapyd",
+    "domain": "rapyd.net",
+    "category": "Fintech",
+    "country": "Israel"
+  },
+  {
+    "slug": "raycast",
+    "name": "Raycast",
+    "domain": "raycast.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "razorpay",
+    "name": "Razorpay",
+    "domain": "razorpay.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "readme",
+    "name": "ReadMe",
+    "domain": "readme.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "reality-defender",
+    "name": "Reality Defender",
+    "domain": "realitydefender.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "recall-ai",
+    "name": "Recall.ai",
+    "domain": "recall.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "reclaim-protocol",
+    "name": "Reclaim Protocol",
+    "domain": "reclaimprotocol.org",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "recurly",
+    "name": "Recurly",
+    "domain": "recurly.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "redis",
+    "name": "Redis",
+    "domain": "redis.io",
+    "category": "Cloud & Infra",
+    "country": "United States"
+  },
+  {
+    "slug": "reducto",
+    "name": "Reducto",
+    "domain": "reducto.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "reform",
+    "name": "Reform",
+    "domain": "reformhq.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "remote",
+    "name": "Remote",
+    "domain": "remote.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "replit",
+    "name": "Replit",
+    "domain": "replit.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "rescuetime",
+    "name": "RescueTime",
+    "domain": "rescuetime.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "resend",
+    "name": "Resend",
+    "domain": "resend.com",
+    "category": "B2B SaaS",
+    "country": "Remote"
+  },
+  {
+    "slug": "respan",
+    "name": "Respan",
+    "domain": "respan.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "retell-ai",
+    "name": "Retell AI",
+    "domain": "retellai.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "retool",
+    "name": "Retool",
+    "domain": "retool.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "revyl",
+    "name": "Revyl",
+    "domain": "revyl.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "riot",
+    "name": "Riot",
+    "domain": "tryriot.com",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "rippling",
+    "name": "Rippling",
+    "domain": "rippling.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "roboflow",
+    "name": "Roboflow",
+    "domain": "roboflow.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "rokt",
+    "name": "Rokt",
+    "domain": "rokt.com",
+    "category": "Marketing",
+    "country": "Australia"
+  },
+  {
+    "slug": "rollstack",
+    "name": "Rollstack",
+    "domain": "rollstack.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "rootly",
+    "name": "Rootly",
+    "domain": "rootly.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "safebase",
+    "name": "SafeBase",
+    "domain": "safebase.io",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "salesforce",
+    "name": "Salesforce",
+    "domain": "salesforce.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "salesloft",
+    "name": "Salesloft",
+    "domain": "salesloft.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "samsara",
+    "name": "Samsara",
+    "domain": "samsara.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "sanity",
+    "name": "Sanity",
+    "domain": "sanity.io",
+    "category": "Marketing",
+    "country": "Norway"
+  },
+  {
+    "slug": "saturn",
+    "name": "Saturn",
+    "domain": "saturnos.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "sauce-labs",
+    "name": "Sauce Labs",
+    "domain": "saucelabs.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "sazabi",
+    "name": "Sazabi",
+    "domain": "sazabi.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "scale-ai",
+    "name": "Scale AI",
+    "domain": "scale.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "scispot",
+    "name": "Scispot",
+    "domain": "scispot.com",
+    "category": "Data & AI",
+    "country": "Canada"
+  },
+  {
+    "slug": "scrut-automation",
+    "name": "Scrut Automation",
+    "domain": "scrut.io",
+    "category": "Security",
+    "country": "India"
+  },
+  {
+    "slug": "seal",
+    "name": "Seal",
+    "domain": "seal.run",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "seam",
+    "name": "Seam",
+    "domain": "seam.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "secureframe",
+    "name": "Secureframe",
+    "domain": "secureframe.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "seismic",
+    "name": "Seismic",
+    "domain": "seismic.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "semrush",
+    "name": "Semrush",
+    "domain": "semrush.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "sendbird",
+    "name": "Sendbird",
+    "domain": "sendbird.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "sendblue",
+    "name": "Sendblue",
+    "domain": "sendblue.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "sendgrid",
+    "name": "SendGrid",
+    "domain": "sendgrid.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "sentinelone",
+    "name": "SentinelOne",
+    "domain": "sentinelone.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "sentry",
+    "name": "Sentry",
+    "domain": "sentry.io",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "servicenow",
+    "name": "ServiceNow",
+    "domain": "servicenow.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "shopify",
+    "name": "Shopify",
+    "domain": "shopify.com",
+    "category": "B2B SaaS",
+    "country": "Canada"
+  },
+  {
+    "slug": "sigma-computing",
+    "name": "Sigma Computing",
+    "domain": "sigmacomputing.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "signadot",
+    "name": "Signadot",
+    "domain": "signadot.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "signoz",
+    "name": "SigNoz",
+    "domain": "signoz.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "sim",
+    "name": "Sim",
+    "domain": "sim.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "simetrik",
+    "name": "Simetrik",
+    "domain": "simetrik.com",
+    "category": "B2B SaaS",
+    "country": "Colombia"
+  },
+  {
+    "slug": "similarweb",
+    "name": "Similarweb",
+    "domain": "similarweb.com",
+    "category": "Marketing",
+    "country": "Israel"
+  },
+  {
+    "slug": "simple-ai",
+    "name": "Simple AI",
+    "domain": "usesimple.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "singlestore",
+    "name": "SingleStore",
+    "domain": "singlestore.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "skypher",
+    "name": "Skypher",
+    "domain": "skypher.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "skyvern",
+    "name": "Skyvern",
+    "domain": "skyvern.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "slack",
+    "name": "Slack",
+    "domain": "slack.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "slash",
+    "name": "Slash",
+    "domain": "slash.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "slice",
+    "name": "Slice",
+    "domain": "sliceit.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "slite",
+    "name": "Slite",
+    "domain": "slite.com",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "smallcase",
+    "name": "Smallcase",
+    "domain": "smallcase.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "smartpath",
+    "name": "SmartPath",
+    "domain": "joinsmartpath.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "smartrecruiters",
+    "name": "SmartRecruiters",
+    "domain": "smartrecruiters.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "smartsheet",
+    "name": "Smartsheet",
+    "domain": "smartsheet.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "snowflake",
+    "name": "Snowflake",
+    "domain": "snowflake.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "snyk",
+    "name": "Snyk",
+    "domain": "snyk.io",
+    "category": "Security",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "solve-intelligence",
+    "name": "Solve Intelligence",
+    "domain": "solveintelligence.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "soraban",
+    "name": "Soraban",
+    "domain": "soraban.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "sourcegraph",
+    "name": "Sourcegraph",
+    "domain": "sourcegraph.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "spade",
+    "name": "Spade",
+    "domain": "spade.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "sphinx",
+    "name": "Sphinx",
+    "domain": "sphinxhq.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "spline",
+    "name": "Spline",
+    "domain": "spline.design",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "splunk",
+    "name": "Splunk",
+    "domain": "splunk.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "spott",
+    "name": "Spott",
+    "domain": "spott.io",
+    "category": "Data & AI",
+    "country": "Belgium"
+  },
+  {
+    "slug": "sprinto",
+    "name": "Sprinto",
+    "domain": "sprinto.com",
+    "category": "Security",
+    "country": "India"
+  },
+  {
+    "slug": "sprout-social",
+    "name": "Sprout Social",
+    "domain": "sproutsocial.com",
+    "category": "Marketing",
+    "country": "United States"
+  },
+  {
+    "slug": "stability-ai",
+    "name": "Stability AI",
+    "domain": "stability.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "stacksync",
+    "name": "Stacksync",
+    "domain": "stacksync.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "starburst",
+    "name": "Starburst",
+    "domain": "starburst.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "stardex",
+    "name": "Stardex",
+    "domain": "stardex.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "storyblok",
+    "name": "Storyblok",
+    "domain": "storyblok.com",
+    "category": "Dev Tools",
+    "country": "Austria"
+  },
+  {
+    "slug": "storylane",
+    "name": "Storylane",
+    "domain": "storylane.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "stream",
+    "name": "Stream",
+    "domain": "stream.claims",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "stripe",
+    "name": "Stripe",
+    "domain": "stripe.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "subsets",
+    "name": "Subsets",
+    "domain": "subsets.com",
+    "category": "Data & AI",
+    "country": "Denmark"
+  },
+  {
+    "slug": "substrate",
+    "name": "Substrate",
+    "domain": "substrate.cc",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "sully",
+    "name": "Sully",
+    "domain": "sully.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "supabase",
+    "name": "Supabase",
+    "domain": "supabase.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "supernova",
+    "name": "Supernova",
+    "domain": "supernova.io",
+    "category": "B2B SaaS",
+    "country": "Czechia"
+  },
+  {
+    "slug": "superwall",
+    "name": "Superwall",
+    "domain": "superwall.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "surface-labs",
+    "name": "Surface Labs",
+    "domain": "withsurface.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "surveymonkey",
+    "name": "SurveyMonkey",
+    "domain": "surveymonkey.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "svix",
+    "name": "Svix",
+    "domain": "svix.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "swan",
+    "name": "Swan",
+    "domain": "swan.io",
+    "category": "Fintech",
+    "country": "France"
+  },
+  {
+    "slug": "swif-ai-uem",
+    "name": "Swif.ai UEM",
+    "domain": "swif.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "synthesia",
+    "name": "Synthesia",
+    "domain": "synthesia.io",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "sytex",
+    "name": "Sytex",
+    "domain": "sytex.io",
+    "category": "B2B SaaS",
+    "country": "Argentina"
+  },
+  {
+    "slug": "tailscale",
+    "name": "Tailscale",
+    "domain": "tailscale.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "taktile",
+    "name": "Taktile",
+    "domain": "taktile.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "tanium",
+    "name": "Tanium",
+    "domain": "tanium.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "tank-payments",
+    "name": "Tank Payments",
+    "domain": "tankpayments.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "tasklet",
+    "name": "Tasklet",
+    "domain": "tasklet.ai",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "tavus",
+    "name": "Tavus",
+    "domain": "tavus.io",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "taxgpt",
+    "name": "TaxGPT",
+    "domain": "taxgpt.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "teleport",
+    "name": "Teleport",
+    "domain": "goteleport.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "telli",
+    "name": "telli",
+    "domain": "telli.com",
+    "category": "B2B SaaS",
+    "country": "Germany"
+  },
+  {
+    "slug": "tenable",
+    "name": "Tenable",
+    "domain": "tenable.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "tenderd",
+    "name": "TENDERD",
+    "domain": "tenderd.com",
+    "category": "Data & AI",
+    "country": "United Arab Emirates"
+  },
+  {
+    "slug": "termii",
+    "name": "Termii",
+    "domain": "termii.com",
+    "category": "B2B SaaS",
+    "country": "Nigeria"
+  },
+  {
+    "slug": "termius",
+    "name": "Termius",
+    "domain": "termius.com",
+    "category": "B2B SaaS",
+    "country": "New Zealand"
+  },
+  {
+    "slug": "terra-api",
+    "name": "Terra API",
+    "domain": "tryterra.co",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "tesorio",
+    "name": "Tesorio",
+    "domain": "tesorio.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "testrigor",
+    "name": "testRigor",
+    "domain": "testrigor.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "thematic",
+    "name": "Thematic",
+    "domain": "getthematic.com",
+    "category": "Data & AI",
+    "country": "New Zealand"
+  },
+  {
+    "slug": "theneo",
+    "name": "Theneo",
+    "domain": "theneo.io",
+    "category": "Data & AI",
+    "country": "Georgia"
+  },
+  {
+    "slug": "third-chair",
+    "name": "Third Chair",
+    "domain": "usethirdchair.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "thunder-compute",
+    "name": "Thunder Compute",
+    "domain": "thundercompute.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "tines",
+    "name": "Tines",
+    "domain": "tines.com",
+    "category": "Security",
+    "country": "Ireland"
+  },
+  {
+    "slug": "tink",
+    "name": "Tink",
+    "domain": "tink.com",
+    "category": "Fintech",
+    "country": "Sweden"
+  },
+  {
+    "slug": "tipalti",
+    "name": "Tipalti",
+    "domain": "tipalti.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "tiptap",
+    "name": "Tiptap",
+    "domain": "tiptap.dev",
+    "category": "Data & AI",
+    "country": "Germany"
+  },
+  {
+    "slug": "tiriel-ai",
+    "name": "Tiriel AI",
+    "domain": "tiriel.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "toast",
+    "name": "Toast",
+    "domain": "pos.toasttab.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "toma",
+    "name": "Toma",
+    "domain": "toma.so",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "topkey",
+    "name": "Topkey",
+    "domain": "topkey.io",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "trainloop",
+    "name": "TrainLoop",
+    "domain": "trainloop.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "trelium",
+    "name": "Trelium",
+    "domain": "trelium.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "trigger-dev",
+    "name": "Trigger.dev",
+    "domain": "trigger.dev",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "truelayer",
+    "name": "TrueLayer",
+    "domain": "truelayer.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "truewind",
+    "name": "Truewind",
+    "domain": "truewind.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "turing-labs-inc",
+    "name": "Turing Labs Inc.",
+    "domain": "turingsaas.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "twenty",
+    "name": "Twenty",
+    "domain": "twenty.com",
+    "category": "B2B SaaS",
+    "country": "France"
+  },
+  {
+    "slug": "twilio",
+    "name": "Twilio",
+    "domain": "twilio.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "twilio-segment",
+    "name": "Twilio Segment",
+    "domain": "segment.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "typeform",
+    "name": "Typeform",
+    "domain": "typeform.com",
+    "category": "Collaboration",
+    "country": "Spain"
+  },
+  {
+    "slug": "typewise",
+    "name": "Typewise",
+    "domain": "typewise.app",
+    "category": "Data & AI",
+    "country": "Switzerland"
+  },
+  {
+    "slug": "ubicloud",
+    "name": "Ubicloud",
+    "domain": "ubicloud.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "uipath",
+    "name": "UiPath",
+    "domain": "uipath.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "unbounce",
+    "name": "Unbounce",
+    "domain": "unbounce.com",
+    "category": "Marketing",
+    "country": "Canada"
+  },
+  {
+    "slug": "unity",
+    "name": "Unity",
+    "domain": "unity.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "unlayer",
+    "name": "Unlayer",
+    "domain": "unlayer.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "upguard",
+    "name": "UpGuard",
+    "domain": "upguard.com",
+    "category": "Security",
+    "country": "Australia"
+  },
+  {
+    "slug": "uplane",
+    "name": "Uplane",
+    "domain": "uplane.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "upstox",
+    "name": "Upstox",
+    "domain": "upstox.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "vanta",
+    "name": "Vanta",
+    "domain": "vanta.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "vantedgeai",
+    "name": "VantedgeAI",
+    "domain": "vantedgeai.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "vapi",
+    "name": "Vapi",
+    "domain": "vapi.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "variance",
+    "name": "Variance",
+    "domain": "variance.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "vector",
+    "name": "Vector",
+    "domain": "vector.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "veeva-systems",
+    "name": "Veeva Systems",
+    "domain": "veeva.com",
+    "category": "Healthtech",
+    "country": "United States"
+  },
+  {
+    "slug": "velt",
+    "name": "Velt",
+    "domain": "velt.dev",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "veracode",
+    "name": "Veracode",
+    "domain": "veracode.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "vercel",
+    "name": "Vercel",
+    "domain": "vercel.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "veritus",
+    "name": "Veritus",
+    "domain": "veritus.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "version-story-compare",
+    "name": "Version Story Compare",
+    "domain": "versionstory.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "vesence",
+    "name": "Vesence",
+    "domain": "vesence.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "vidyard",
+    "name": "Vidyard",
+    "domain": "vidyard.com",
+    "category": "Marketing",
+    "country": "Canada"
+  },
+  {
+    "slug": "voiceops",
+    "name": "Voiceops",
+    "domain": "voiceops.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "volantio",
+    "name": "Volantio",
+    "domain": "volantio.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "volopay",
+    "name": "Volopay",
+    "domain": "volopay.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "wafer",
+    "name": "Wafer",
+    "domain": "wafer.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "warp",
+    "name": "Warp",
+    "domain": "warp.co",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "weave",
+    "name": "Weave",
+    "domain": "weaveos.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "webengage",
+    "name": "WebEngage",
+    "domain": "webengage.com",
+    "category": "Marketing",
+    "country": "India"
+  },
+  {
+    "slug": "webflow",
+    "name": "Webflow",
+    "domain": "webflow.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "weights-and-biases",
+    "name": "Weights & Biases",
+    "domain": "wandb.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "whatfix",
+    "name": "Whatfix",
+    "domain": "whatfix.com",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "whereby",
+    "name": "Whereby",
+    "domain": "whereby.com",
+    "category": "Collaboration",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "whistic",
+    "name": "Whistic",
+    "domain": "whistic.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "wise",
+    "name": "Wise",
+    "domain": "wise.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "within",
+    "name": "Within",
+    "domain": "within.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "wiz",
+    "name": "Wiz",
+    "domain": "wiz.io",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "wondercraft",
+    "name": "Wondercraft",
+    "domain": "wondercraft.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "workato",
+    "name": "Workato",
+    "domain": "workato.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "workday",
+    "name": "Workday",
+    "domain": "workday.com",
+    "category": "HR & Payroll",
+    "country": "United States"
+  },
+  {
+    "slug": "workos",
+    "name": "WorkOS",
+    "domain": "workos.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "wrike",
+    "name": "Wrike",
+    "domain": "wrike.com",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "writesonic",
+    "name": "Writesonic",
+    "domain": "writesonic.com",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "xero",
+    "name": "Xero",
+    "domain": "xero.com",
+    "category": "Fintech",
+    "country": "New Zealand"
+  },
+  {
+    "slug": "yapily",
+    "name": "Yapily",
+    "domain": "yapily.com",
+    "category": "Fintech",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "yellow-ai",
+    "name": "Yellow.ai",
+    "domain": "yellow.ai",
+    "category": "B2B SaaS",
+    "country": "India"
+  },
+  {
+    "slug": "yuma-ai",
+    "name": "Yuma AI",
+    "domain": "yuma.ai",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "zalos",
+    "name": "Zalos",
+    "domain": "zalos.ai",
+    "category": "Data & AI",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "zapier",
+    "name": "Zapier",
+    "domain": "zapier.com",
+    "category": "Dev Tools",
+    "country": "United States"
+  },
+  {
+    "slug": "zeal",
+    "name": "Zeal",
+    "domain": "zeal.com",
+    "category": "Fintech",
+    "country": "United States"
+  },
+  {
+    "slug": "zeller",
+    "name": "Zeller",
+    "domain": "myzeller.com",
+    "category": "Fintech",
+    "country": "Australia"
+  },
+  {
+    "slug": "zendesk",
+    "name": "Zendesk",
+    "domain": "zendesk.com",
+    "category": "Support & CX",
+    "country": "United States"
+  },
+  {
+    "slug": "zerodha",
+    "name": "Zerodha",
+    "domain": "zerodha.com",
+    "category": "Fintech",
+    "country": "India"
+  },
+  {
+    "slug": "zeroheight",
+    "name": "zeroheight",
+    "domain": "zeroheight.com",
+    "category": "B2B SaaS",
+    "country": "United Kingdom"
+  },
+  {
+    "slug": "zeropath",
+    "name": "ZeroPath",
+    "domain": "zeropath.com",
+    "category": "Data & AI",
+    "country": "United States"
+  },
+  {
+    "slug": "zip",
+    "name": "Zip",
+    "domain": "ziphq.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "zoho",
+    "name": "Zoho",
+    "domain": "zoho.com",
+    "category": "CRM & Sales",
+    "country": "India"
+  },
+  {
+    "slug": "zoko",
+    "name": "ZOKO",
+    "domain": "zoko.io",
+    "category": "Data & AI",
+    "country": "India"
+  },
+  {
+    "slug": "zoom",
+    "name": "Zoom",
+    "domain": "zoom.us",
+    "category": "Collaboration",
+    "country": "United States"
+  },
+  {
+    "slug": "zoominfo",
+    "name": "ZoomInfo",
+    "domain": "zoominfo.com",
+    "category": "CRM & Sales",
+    "country": "United States"
+  },
+  {
+    "slug": "zscaler",
+    "name": "Zscaler",
+    "domain": "zscaler.com",
+    "category": "Security",
+    "country": "United States"
+  },
+  {
+    "slug": "zuddl",
+    "name": "Zuddl",
+    "domain": "zuddl.com",
+    "category": "B2B SaaS",
+    "country": "United States"
+  },
+  {
+    "slug": "zuora",
+    "name": "Zuora",
+    "domain": "zuora.com",
+    "category": "Fintech",
+    "country": "United States"
+  }
+]

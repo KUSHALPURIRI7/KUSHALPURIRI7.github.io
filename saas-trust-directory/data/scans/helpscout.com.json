@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "helpscout.com",
+  "reachable": true,
+  "homeUrl": "https://www.helpscout.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.helpscout.com/",
+      "quote": "helpscout.com Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/security/",
+      "quote": "ery on behalf of its customers. compliance help scout is soc2 type 2 certified for security and availability. to get a copy of our latest rep",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/sub-processors/",
+      "quote": "List of Sub-processors - Help Scout",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/privacy/",
+      "quote": "f our customers as processors falls within the scope of our data processing addendum. for more information about the privacy practices of one of our customers, plea",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/privacy/",
+      "quote": "ma 02111 eea and uk representative contact information: general data protection regulation (gdpr) - european representative pursuant to article 27 of the general data p",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/privacy/",
+      "quote": "ection, “personal information” has the meaning given in the california consumer privacy act of 2018, as amended (the “ccpa”), but does not include information exempted fro",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/privacy/",
+      "quote": "systems to provide relevant outputs or to help improve the ai models we use. in addition, our third-party service providers may also use ai technol",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/privacy/",
+      "quote": "onal information where required under applicable laws, we retain personal information only for as long as is necessary to fulfill the purposes for which it was collected and processed, per our reten",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/dpa/",
+      "quote": "ident. where the incident is reasonably likely to require a data breach notification under applicable laws, the party responsible for the incident shall notify the other without undue delay of having become aware of such",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.helpscout.com/company/legal/privacy/",
+      "quote": "mation, and we will comply with applicable data protection laws, in particular by relying on an eu commission or uk government adequacy decision or on contractual protections for",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.helpscout.com/company/legal/privacy/",
+    "security": "https://www.helpscout.com/company/legal/security/",
+    "trustCenter": "https://trust.helpscout.com/",
+    "subprocessors": "https://www.helpscout.com/company/legal/sub-processors/",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.helpscout.com/company/legal/privacy/",
+    "https://trust.helpscout.com/",
+    "https://www.helpscout.com/company/legal/security/",
+    "https://www.helpscout.com/company/legal/sub-processors/",
+    "https://www.helpscout.com/company/legal/terms-of-service/",
+    "https://www.helpscout.com/company/legal/accessibility-statement/",
+    "https://www.helpscout.com/company/legal/dpa/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 29,
+  "scannedAt": "2027-01-01T08:18:00.341Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

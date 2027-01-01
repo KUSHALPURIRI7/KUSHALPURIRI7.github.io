@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "opencode.ai",
+  "reachable": true,
+  "homeUrl": "https://opencode.ai/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.opencode.ai/",
+      "quote": "Anomaly Innovations, Inc - Security Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.opencode.ai/",
+      "quote": "controls subprocessors documents compliance all active soc 2 type 2 compliant soc 2 type 1 compliant 2 frameworks 25 policies 4",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.opencode.ai/",
+      "quote": "e summary.pdf nda anomaly soc 2 type 2.pdf nda opencode data processing agreement.docx nda opencode data processing agreement.pdf nda powered by comp ai",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://opencode.ai/legal/privacy-policy",
+      "quote": "ty personal data of children california resident rights (\"ccpa\") colorado resident rights (\"cpa\") connecticut resident rights (\"ctdpa\") del",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://opencode.ai/legal/privacy-policy",
+      "quote": "to see your basic google account information (your name, email address and google account id) and to use gemini models under your google ai plan. from that sign-in, opencode keeps only your email",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://opencode.ai/legal/privacy-policy",
+      "quote": "device's files may be able to use your connected accounts. retention and deletion. your tokens and account details stay on your device until you remove the account in the app, which deletes them from your device and, whe",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://opencode.ai/.well-known/security.txt",
+      "quote": "Contact: https://github.com/anomalyco/opencode/security/advisories/new",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://opencode.ai/legal/terms-of-service",
+      "quote": "y third party, and only in a manner that complies with all laws that apply to you. if your use of the services is prohibited by applicable laws, then you aren't authorized t",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://opencode.ai/legal/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.opencode.ai/",
+    "subprocessors": null,
+    "securityTxt": "https://opencode.ai/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://opencode.ai/legal/privacy-policy",
+    "https://opencode.ai/zh/legal/privacy-policy",
+    "https://opencode.ai/zht/legal/privacy-policy",
+    "https://trust.opencode.ai/",
+    "https://opencode.ai/legal",
+    "https://opencode.ai/legal/feed.xml",
+    "https://opencode.ai/legal/terms-of-service",
+    "https://opencode.ai/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:53:11.563Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "ironcladapp.com",
+  "reachable": true,
+  "homeUrl": "https://ironcladapp.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://ironcladapp.com/security",
+      "quote": "Enterprise-Grade Contract Security & Compliance | Ironclad",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://ironcladapp.com/security",
+      "quote": "cy can be found at https://legal.ironcladapp.com. soc 1 & soc 2 type ii routine audits to receive a certified 3rd party soc 1 & soc 2 type ii",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://ironcladapp.com/security",
+      "quote": "ude security, availability, confidentiality, and privacy. iso 27001/17/18 ironclad leverages public cloud providers for all data center operation",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://ironcladapp.com/subprocessors",
+      "quote": "Subprocessors | Ironclad",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://ironcladapp.com/security",
+      "quote": "cludes standard contractual clauses in conjunction with its data processing addendum. we also comply with us hipaa to keep pii and phi data safe. links to our pri",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://legal.ironcladapp.com/privacy-policy",
+      "quote": "ata, the customer is the \"data controller\" (for purposes of gdpr) or the \"business\" (for purposes of the ccpa) and is responsible for most aspec",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://legal.ironcladapp.com/privacy-policy",
+      "quote": "or purposes of gdpr) or the \"business\" (for purposes of the ccpa) and is responsible for most aspects of the processing of the personal informat",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://legal.ironcladapp.com/privacy-policy",
+      "quote": "s, ironclad may monitor and record phone conversations or email communications between you and ironclad employees for training and quality assurance purposes. we obtain consent when we are required by law t",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://legal.ironcladapp.com/privacy-policy",
+      "quote": "pport@ironcladhq.com . data retention at minimum, we will retain your information for as long as needed to provide you services, and as necessary to comply with our legal obligations, resolve disputes, and enforce our ag",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://legal.ironcladapp.com/privacy-policy",
+      "quote": "code or that it is free of errors or omissions, or loss or security breach of transmitted information, or that no viruses will be transmitted through access to or use of the se",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://legal.ironcladapp.com/privacy-policy",
+      "quote": "states or the european union. please note that the privacy laws of the united states and the european union may be different from those in the place where you are a resident.",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://legal.ironcladapp.com/privacy-policy",
+    "security": "https://ironcladapp.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://ironcladapp.com/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://legal.ironcladapp.com/privacy-policy",
+    "https://ironcladapp.com/security",
+    "https://ironcladapp.com/subprocessors",
+    "https://ironcladapp.com/solutions/team/legal-ops",
+    "https://ironcladapp.com/resources/legal-ai-library",
+    "https://legal.ironcladapp.com/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T08:18:12.433Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

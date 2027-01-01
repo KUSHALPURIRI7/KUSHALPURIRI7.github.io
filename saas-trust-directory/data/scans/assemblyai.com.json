@@ -1,0 +1,133 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "assemblyai.com",
+  "reachable": true,
+  "homeUrl": "https://www.assemblyai.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/security",
+      "quote": "Security | AssemblyAI",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/security",
+      "quote": "rts, and updates always live in our trust center. shield soc 2 type 2 report we maintain a soc 2 type 2 report covering security, availabilit",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/data-processing-addendum",
+      "quote": "yai may (1) engage its affiliates as well as the authorized subprocessors listed in exhibit b to this dpa to access and process personal data in connection wi",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/privacy-policy",
+      "quote": "esearch benchmarks security agreements terms of service data processing addendum biometric data addendum biometric notice & consent faqs business associate a",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/privacy-policy",
+      "quote": "iceland, you may have additional rights under the eu or uk general data protection regulation (the “gdpr”) with respect to your personal data, as outlined below. for this s",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/privacy-policy",
+      "quote": "sonal data of children &emsp; california resident rights (“ccpa”) &emsp; notice of financial incentives &emsp; other state law privacy rights",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/privacy-policy",
+      "quote": "privacy policy | assemblyai new assemblyai-stt-3.7: next-generation transcription models. learn more about assemblyai-stt-3.7 &rarr; new assemblyai-tts-1.1: natural,",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/privacy-policy",
+      "quote": "t or storing data is completely secure. data retention we retain personal data about you for as long as necessary to provide you with our services or to perform our business or commercial purpo",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/data-processing-addendum",
+      "quote": "8.&emsp;personal data breach 8.1&emsp; in the event of a personal data breach, assemblyai shall, without undue delay, inform customer of the personal data breach and take such steps as assemblyai in its s",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.assemblyai.com/legal/privacy-policy",
+      "quote": "ncy or industry standard and that complies with applicable laws the signal issued by the control must be initiated by your browser and applies to the specific device and browser yo",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.assemblyai.com/legal/privacy-policy",
+    "security": "https://www.assemblyai.com/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.assemblyai.com/legal/privacy-policy",
+    "https://www.assemblyai.com/security",
+    "https://www.assemblyai.com/legal/terms-of-service",
+    "https://www.assemblyai.com/legal/data-processing-addendum",
+    "https://www.assemblyai.com/legal/biometric-data-addendum"
+  ],
+  "robotsSkipped": [
+    "https://app.vanta.com/assemblyai/trust/7n80syl8zln1bn1qm3x8eg/subprocessors",
+    "https://app.vanta.com/assemblyai/trust/7n80syl8zln1bn1qm3x8eg/subprocessors",
+    "https://app.vanta.com/assemblyai/trust/7n80syl8zln1bn1qm3x8eg/subprocessors",
+    "https://www.assemblyai.com/.well-known/security.txt"
+  ],
+  "notes": [
+    "Skipped 4 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:51:10.761Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "mem0.ai",
+  "reachable": true,
+  "homeUrl": "https://mem0.ai/",
+  "score": 7,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.mem0.ai/",
+      "quote": "Mem0 Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://mem0.ai/privacy-policy",
+      "quote": "ned by our agreements with such customers, including in our data processing addendum with such customers. if you have concerns regarding your personal information t",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://mem0.ai/privacy-policy",
+      "quote": "er and data protection contacts for the purposes of the eu general data protection regulation (\"gdpr\") and the uk gdpr, the data controller responsible for your personal inf",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://mem0.ai/privacy-policy",
+      "quote": "d security obligations, and, for free plan users only, help train our ai models. what will happen if i contact you? we will use your contact details a",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://mem0.ai/privacy-policy",
+      "quote": "cannot guarantee its absolute security. data retention we retain personal information for as long as necessary to fulfill the purposes described in this privacy policy, unless a longer reten",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://mem0.ai/privacy-policy",
+      "quote": "d individuals and the relevant supervisory authorities of a personal data breach where required by law. however, security risk is inherent in all internet and information technologies, and while we work to protect your p",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://mem0.ai/terms",
+      "quote": "of the mem0 service and outputs comply with all applicable laws. customer will be solely responsible for customer’s and its users’ use of the mem0 service and any outputs resulting therefr",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://mem0.ai/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.mem0.ai/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://mem0.ai/privacy-policy",
+    "https://trust.mem0.ai/",
+    "https://mem0.ai/terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:55:56.182Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

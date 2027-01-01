@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "alguna.com",
+  "reachable": true,
+  "homeUrl": "https://alguna.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.alguna.com/",
+      "quote": "Trust center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://alguna.com/static/dpa",
+      "quote": "alguna to appoint subprocessors. alguna makes its current list of subprocessors available to customer on request at [email protected] . alguna shall notify cu",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://alguna.com/static/website-privacy-notice",
+      "quote": "alguna inc. | website privacy privacy policy terms of use data processing addendum cookie settings do not sell or share my personal information",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://alguna.com/static/privacy-policy",
+      "quote": "ilarly significant effects. 3. legal bases for processing (gdpr / uk gdpr) we may rely on: consent , which you can withdraw at any time cont",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://alguna.com/static/dpa",
+      "quote": "ing gdpr, the uk data protection act 2018, uk gdpr, and the ccpa, each as amended or replaced. controller – the entity which determines the pur",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://alguna.com/static/terms-of-use",
+      "quote": "ill indemnify and hold harmless alguna and its affiliates against third-party claims arising from your customer data, your use of the service in violation of law, or your customer product. 15. ge",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://alguna.com/static/website-privacy-notice",
+      "quote": "d advertising records are kept according to each provider's retention settings. what you send us through a form or chat is kept for as long as we are in contact with you about it. international transfers our analytics an",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://alguna.com/static/privacy-policy",
+      "quote": "d from our services is at your own risk. in the event of a personal data breach, we will notify affected individuals and regulators as required by applicable law. 9. minors",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://alguna.com/static/privacy-policy",
+      "quote": "ur website privacy notice. 6. international transfers our servers are located in ireland (eu). we may also process data in the uk, the us, and other countries w",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://alguna.com/static/website-privacy-notice",
+    "security": null,
+    "trustCenter": "https://trust.alguna.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://alguna.com/static/website-privacy-notice",
+    "https://alguna.com/static/privacy-policy",
+    "https://trust.alguna.com/",
+    "https://alguna.com/use-cases/sales-led-growth",
+    "https://alguna.com/static/terms-of-use",
+    "https://alguna.com/static/dpa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 27,
+  "scannedAt": "2027-01-01T07:55:21.744Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

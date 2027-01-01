@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "ably.com",
+  "reachable": true,
+  "homeUrl": "https://ably.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://ably.com/security-and-compliance",
+      "quote": "Security and compliance at Ably | Ably Realtime",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://ably.com/security-and-compliance",
+      "quote": "resence, or access statistics. rest assured: compliance soc 2 type 2 ably regularly completes audits of our product, infrastructure, and pol",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://ably.com/data-processing-addendum-v2",
+      "quote": "type ii ( https://aws.amazon.com/compliance/soc-faqs/ ) and iso 27001 ( https://aws.amazon.com/compliance/iso-27001-faqs/ ) compliance, among other c",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://ably.com/data-processing-addendum-v2",
+      "quote": "on period, ably may (a) use on an interim basis an existing sub-processor listed under this section 17 whose technical and organisational measures address the",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://ably.com/privacy-v2",
+      "quote": "lity of goods or services. read more terms of service data processing addendum data protection acceptable use policy audit trail talk to our technical",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://ably.com/security-and-compliance",
+      "quote": "ry that must comply with regulations for safeguarding. eu gdpr-compliant any usage of personal data is communicated with the proper consent.",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://ably.com/privacy-v2",
+      "quote": "ytics purposes please visit this page: https://clearbit.com/ccpa-opt-out. for more information on the privacy practices of clearbit, please visi",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://ably.com/privacy-v2",
+      "quote": "egally required to do so. 8. data retention we will only retain your personal data for as long as reasonably necessary to fulfil the purposes we collected it for, including for the purposes of satis",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://ably.com/privacy-v2",
+      "quote": "we have put in place procedures to deal with any suspected personal data breach and will notify you and any applicable regulator of a breach where we are legally required to",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://ably.com/.well-known/security.txt",
+      "quote": "Contact: disclosure@ably.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://ably.com/data-processing-addendum-v2",
+      "quote": "ses entered into by ably and the customer will be: (a) the laws of ireland, if the customer is located in the eea or switzerland, or (b) the laws of england and wales",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://ably.com/privacy-v2",
+    "security": "https://ably.com/security-and-compliance",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://ably.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://ably.com/privacy-v2",
+    "https://ably.com/security-and-compliance",
+    "https://ably.com/data-processing-addendum-v2",
+    "https://ably.com/legals",
+    "https://ably.com/terms-v2",
+    "https://ably.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T07:48:12.100Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

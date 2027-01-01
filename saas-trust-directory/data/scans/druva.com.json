@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "druva.com",
+  "reachable": true,
+  "homeUrl": "https://www.druva.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.druva.com/",
+      "quote": "Druva, Inc. Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://security.druva.com/",
+      "quote": "ompliance attestations, certifications & authorizations (soc 2, hipaa, fedramp, iso 27001, csa star, etc.) security operations & cloud secur",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://security.druva.com/",
+      "quote": "s, certifications & authorizations (soc 2, hipaa, fedramp, iso 27001, csa star, etc.) security operations & cloud security incident response, vu",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.druva.com/privacy-policy",
+      "quote": "le, the <a href=\\\"/content/druvaincprogram/us/en/msa.html\\\">data processing addendum</a> (“dpa”) with druva.</p>\\r\\n<p><b>table of contents:</b></p>\\r\\n<ul>\\r\\n<li>",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.druva.com/privacy-policy",
+      "quote": "or <a href=\\\"https://www.druva.com/documents/druva_customer-gdpr-ccpa-dpa.pdf\\\">click here</a>.</p>\\r\\n<p><a href=\\\"#top\\\"><b>back to top</b></a",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.druva.com/privacy-policy",
+      "quote": "href=\\\"https://www.druva.com/documents/druva_customer-gdpr-ccpa-dpa.pdf\\\">click here</a>.</p>\\r\\n<p><a href=\\\"#top\\\"><b>back to top</b></a></p>",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.druva.com/applicant-privacy-notice",
+      "quote": "rk-related claims (e.g., worker compensation or insurance claims).</p>\\r\\n</li>\\r\\n<li><p>conducting training and performance reviews.</p>\\r\\n</li>\\r\\n<li><p>ensuring compliance with our em",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.druva.com/insync-privacy-policy",
+      "quote": "ion of data controlled by our clients</h6>\\r\\n<p>druva will retain personal data we process on behalf of our clients for as long as needed to provide services to our client. we will retain this personal informat",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.druva.com/privacy-policy",
+      "quote": "security protocols,&nbsp;please email&nbsp;<a href=\\\"mailto:security@druva.com\\\">security@druva.com</a>&nbsp;or review druva's security white papers",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.druva.com/terms-of-use",
+      "quote": "iness purposes and only in a manner that complies with all laws that apply to you and druva. if your use of the services is prohibited by applicable laws, then you are not authorized",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.druva.com/privacy-policy",
+    "security": "https://security.druva.com/",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.druva.com/privacy-policy",
+    "https://www.druva.com/insync-privacy-policy",
+    "https://www.druva.com/applicant-privacy-notice",
+    "https://security.druva.com/",
+    "https://www.druva.com/products/ediscovery-and-compliance/ediscovery",
+    "https://www.druva.com/learning-center/glossary",
+    "https://www.druva.com/terms-of-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 24,
+  "scannedAt": "2027-01-01T07:49:09.816Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

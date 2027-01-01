@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "lamin.ai",
+  "reachable": true,
+  "homeUrl": "https://lamin.ai/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://docs.lamin.ai/security",
+      "quote": "Security — Lamin Docs",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://docs.lamin.ai/security",
+      "quote": "ecurity ¶ important please see our trust center for the soc 2 report , security policies , controls & subprocessors. we’re soc2 certified a",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://docs.lamin.ai/security",
+      "quote": "we’re soc2 certified and monitor compliance with hipaa and iso 27001. see our status page for service health and availability. data exposure ¶",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://legal.lamin.ai/terms",
+      "quote": "and display the content so you can use laminhub, we use the subprocessors listed at trust.lamin.ai , and we delete the content on the schedule above. on a t",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://legal.lamin.ai/privacy-policy",
+      "quote": "he eea or the uk, you still have the rights below where the gdpr or the uk gdpr applies, because the service is offered to you. if lamin labs",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://docs.lamin.ai/security",
+      "quote": "ization using vitessce curate and ingest spatial data train a spatial ml model single-cell imaging generate single-cell images featurize single-cell ima",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://legal.lamin.ai/privacy-policy",
+      "quote": "choose through the ui. how long is data stored? ¶ lamin retains service data for the duration of the customer’s business relationship with lamin and for a period of time thereafter, to analyze the data for lamin’s own op",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://docs.lamin.ai/security",
+      "quote": "ervices. we regularly audit access to internal systems. bug bounty program ¶ keeping user data secure is a top priority at lamin. we welcome con",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://legal.lamin.ai/privacy-policy",
+      "quote": "where is data stored? ¶ your account data is stored on aws in the us-east-1 region. customer data in hosted databases and storage are stored on aws in the regio",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://legal.lamin.ai/privacy-policy",
+    "security": "https://docs.lamin.ai/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://legal.lamin.ai/privacy-policy",
+    "https://legal.lamin.ai/privacy-policy.md",
+    "https://docs.lamin.ai/security",
+    "https://legal.lamin.ai/terms",
+    "https://legal.lamin.ai/cdn-cgi/content?id=El9RVvnfsvikFNrCS_Zjnz.KvCzAgmHEpGsqyyxtoG4-1798790049.7942047-1.2.1.1-7_57j8l1mGuGU6qh1U_aTnzsq2LdglKr.9c_nbIjDtcv9dKTKowkTqf.a3Tv_L4k"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 31,
+  "scannedAt": "2027-01-01T07:54:18.235Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

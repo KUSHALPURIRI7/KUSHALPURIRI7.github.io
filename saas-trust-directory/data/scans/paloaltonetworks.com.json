@@ -1,0 +1,131 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "paloaltonetworks.com",
+  "reachable": true,
+  "homeUrl": "https://www.paloaltonetworks.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.paloaltonetworks.com/",
+      "quote": "Palo Alto Networks Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.paloaltonetworks.com/",
+      "quote": "parency compliance certifications and frameworks gdpr soc 2 type ii soc 3 cyber essentials cyber essentials plus dcc level 0 ncsc",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.paloaltonetworks.com/",
+      "quote": "ied privacy iso 22301:2019 iso 27701 iso 27032:2023 iso 27001:2022 iso 27017 iso 27018:2019 ncsc cir nebs anssi cspn tisax iso",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "scribed in our customer data processing agreement (dpa) and subprocessors list ). where we transfer personal data to a third party, we take reasonable and app",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "our role as a processor or service provider, please see our dpa and our trust center . when collecting, using, and disclosing personal informat",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "a clara, ca 95054, usa exercise your privacy rights (ccpa, gdpr, etc.) unsubscribe / opt out of marketing emails limit the use of sensitive",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "santa clara, ca 95054, usa exercise your privacy rights (ccpa, gdpr, etc.) unsubscribe / opt out of marketing emails limit the use of sen",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "ies) . palo alto networks may transfer personal data to certain third parties (including as described in our customer data processing agreement (dpa) and subprocessors list ). where we transfer personal",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "mation, and information as to how we determine applicable retention periods; information about the categories of recipients with whom we may share your p",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "you have requested, operation of our website, for detecting security incidents, fraud and other illegal actions, to perform services on behalf of the business (where the sensitive information is reasonably necessary and ",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.paloaltonetworks.com/",
+      "quote": "ed). quick summary subprocessors list available has a bug bounty or vulnerability disclosure program has a status page has a privacy policy",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.paloaltonetworks.com/legal-notices/privacy",
+      "quote": "r minor child in accordance with applicable jurisdictional laws, you must provide sufficient information to allow us to reasonably verify your child is",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.paloaltonetworks.com/legal-notices/privacy",
+    "security": null,
+    "trustCenter": "https://trust.paloaltonetworks.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.paloaltonetworks.com/legal-notices/privacy",
+    "https://trust.paloaltonetworks.com/",
+    "https://www.paloaltonetworks.com/legal-notices/trust-center",
+    "https://www.paloaltonetworks.com/legal-notices/trust-center/certifications",
+    "https://www.paloaltonetworks.com/legal-notices/trust-center/resources"
+  ],
+  "robotsSkipped": [
+    "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/legal/alpr-usage-and-privacy-policy.pdf",
+    "https://www.paloaltonetworks.com/content/dam/pan/en_US/assets/pdf/services/list-of-sub-processors-sheet.pdf"
+  ],
+  "notes": [
+    "Skipped 2 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 23,
+  "scannedAt": "2027-01-01T08:19:26.103Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

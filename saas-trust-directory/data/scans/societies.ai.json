@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "societies.ai",
+  "reachable": true,
+  "homeUrl": "https://societies.ai/",
+  "score": 7,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://societies.ai/privacy-policy",
+      "quote": "security posture has been independently verified through a soc 2 type i examination (january 2026), with a type ii audit currently in progress.",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://societies.ai/subprocessors",
+      "quote": "Subprocessors | Artificial Societies",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://societies.ai/legal",
+      "quote": "s with customers and handles data: the terms of service and data processing agreement you contract under, the privacy and cookie policies that apply to societies.ai",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://societies.ai/privacy-policy",
+      "quote": "ctly reveal special category data under article 9 of the uk gdpr and eu gdpr. where it does, we rely on article 9(2)(e): the data has been mani",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://societies.ai/privacy-policy",
+      "quote": "t or purchase our services; (d) are included in publicly available data sources we use for persona modelling; (e) otherwise interact with us. 1.3 platform users if you are a custome",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://societies.ai/privacy-policy",
+      "quote": "e individual’s reputation. right to object: public figures retain the full right to object to the processing and request erasure at any time (see section 8). further detail is provided in our legitimate inte",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://societies.ai/terms-of-service",
+      "quote": "ing to such requests, to the extent legally permitted. 8.7 data breach notification artificial societies shall notify the customer without undue delay (and",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://societies.ai/privacy-policy",
+    "security": null,
+    "trustCenter": null,
+    "subprocessors": "https://societies.ai/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://societies.ai/privacy-policy",
+    "https://societies.ai/subprocessors",
+    "https://societies.ai/legal",
+    "https://societies.ai/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T07:56:30.867Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

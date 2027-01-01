@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "mixpanel.com",
+  "reachable": true,
+  "homeUrl": "https://mixpanel.com/home/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.mixpanel.com/",
+      "quote": "Mixpanel Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/security-overview/",
+      "quote": "t potential abuse. mixpanel maintains a native and active soc 2 type ii attestation and is an iso 27001 and iso 27701 certified. the documents",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/security-overview/",
+      "quote": "ins a native and active soc 2 type ii attestation and is an iso 27001 and iso 27701 certified. the documents are available in our trust center . ad",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/privacy-policy/",
+      "quote": "s privacy privacy statement legal + terms of use dpa supplemental terms partner program agreement supply chain transparency st",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/privacy-policy/",
+      "quote": "privacy - privacy statement marketing privacy notice gdpr eu and india data residency ccpa hipaa lgpd pdpa apple app dev priv",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/privacy-policy/",
+      "quote": "eting privacy notice gdpr eu and india data residency ccpa hipaa lgpd pdpa apple app dev privacy guidance transparency report",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/privacy-policy/",
+      "quote": "ur deidentification processes comply with applicable law. retention. our criteria for deciding how long to retain personal information is generally based on whether such period is sufficient to fulfill the purposes for w",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/terms-of-use/",
+      "quote": "o protect customer content, and will notify customer of any security incident affecting customer content in accordance with the dpa. mixpanel's processing of personal information within customer content is governed by th",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://mixpanel.com/.well-known/security.txt",
+      "quote": "Contact: https://hackerone.com/mixpanel",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://mixpanel.com/legal/privacy-policy/",
+      "quote": "- privacy statement marketing privacy notice gdpr eu and india data residency ccpa hipaa lgpd pdpa apple app dev privacy guidance transparency re",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://mixpanel.com/legal/privacy-policy/",
+    "security": "https://mixpanel.com/legal/security/",
+    "trustCenter": "https://trust.mixpanel.com/",
+    "subprocessors": null,
+    "securityTxt": "https://mixpanel.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://mixpanel.com/legal/privacy-policy/",
+    "https://mixpanel.com/legal/marketing-privacy-notice/",
+    "https://mixpanel.com/legal/privacy-policy-prior-to-aug-2026/",
+    "https://trust.mixpanel.com/",
+    "https://mixpanel.com/legal/security/",
+    "https://mixpanel.com/legal/contact-us/",
+    "https://mixpanel.com/legal/security-overview/",
+    "https://mixpanel.com/legal/terms-of-use/",
+    "https://mixpanel.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 31,
+  "scannedAt": "2027-01-01T07:47:28.983Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

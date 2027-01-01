@@ -1,0 +1,134 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "cloudflare.com",
+  "reachable": true,
+  "homeUrl": "https://www.cloudflare.com/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/cybersecurity/",
+      "quote": "Everywhere Security | Unified Cybersecurity Platform | Cloudflare",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/",
+      "quote": "Sub-Processors - For Cloudflare services | Cloudflare",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/privacypolicy/",
+      "quote": "ta” as that term is defined under the european union (“eu”) general data protection regulations (“gdpr”) and its united kingdom (“uk”) gdpr counterpart. cloudflare is a data",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/privacypolicy/",
+      "quote": ", with a particular consumer or household as defined in the ccpa. it does not include information exempted from the scope of the ccpa. how we c",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/trust-hub/responsible-ai/",
+      "quote": "gainst cyber threats – using innovative products powered by machine learning models we build in-house. we use the power of cloudflare’s global network to detect a",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/privacypolicy/",
+      "quote": "es of limitation or contractual obligations. when the data retention period expires for a given type of data, we will delete or destroy it. if, for technical reasons, we are unable to do so, we will imple",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/.well-known/security.txt",
+      "quote": "Contact: https://hackerone.com/cloudflare",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.cloudflare.com/privacypolicy/",
+      "quote": "ce with their obligations under applicable data protection laws. if an end user requests that we fulfill a rights request, we will direct that end user to co",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.cloudflare.com/privacypolicy/",
+    "security": "https://www.cloudflare.com/cybersecurity/",
+    "trustCenter": null,
+    "subprocessors": "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/",
+    "securityTxt": "https://www.cloudflare.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.cloudflare.com/privacypolicy/",
+    "https://www.cloudflare.com/es-es/privacypolicy/",
+    "https://www.cloudflare.com/cybersecurity/",
+    "https://www.cloudflare.com/gdpr/subprocessors/cloudflare-services/",
+    "https://www.cloudflare.com/trust-hub/responsible-ai/",
+    "https://www.cloudflare.com/policies/terms/",
+    "https://www.cloudflare.com/website-terms/",
+    "https://www.cloudflare.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [
+    "https://trustandsafety.cloudflareaccess.com/cdn-cgi/access/login/trust.cloudflare.com?kid=e8c2c3afaba0be04a49f8e7f53e774676d1c1d6588eef5f7baa030757c407a3b&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjY5ZTZjZjI3MjU4YWNiZTUyMzRjYWQxMmNlMTQ1MDIzOTg3YjU0NjU4Mzg0MGU2ZmY1NTFkNzVlZmMzMDc1MWMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImU4YzJjM2FmYWJhMGJlMDRhNDlmOGU3ZjUzZTc3NDY3NmQxYzFkNjU4OGVlZjVmN2JhYTAzMDc1N2M0MDdhM2IiLCJob3N0bmFtZSI6InRydXN0LmNsb3VkZmxhcmUuY29tIiwicmVkaXJlY3RfdXJsIjoiL3JvYm90cy50eHQiLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NzkxNjkyLCJuYmYiOjE3OTg3OTEzOTIsImlhdCI6MTc5ODc5MTM5MiwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IklOIiwiYXBwX3Nlc3Npb25faGFzaCI6IjFhNWJhMzYxYjY0ODFlNzIyNjViZjc4Y2U2MGFiOTBhYzQwZTg2MDcwZmNiNGVjYTFiN2QyNjBlYmFkZWVmOWYifQ.DZezeJ-9G9meMbd_vj40qNmYveCK58XI4MdqfhQuCfBrAW2Z-_AzEDJ4JJypkT3D4I_gymujdbVqehLQkXGkT3WAM-x3JJ4iml9s7QhuORI5P0RwiguWfiCjDTEsP0oI26nMc7tIl5GpRmOba5mhP9DLHhY_KfIjDf4vVxsSKTJkEe_PJ37p_Nn0e5ox-_qDQn19HYZBu3ZVZbuo3EpH0Syo4hCVYSRsnE2d2g9RTuARo1AKKRS35QFYkuSKIFW_dUfzRLWmX0IF8c3PDl8v9mb9RdSxNIa2XgyavSIPw6NhZqixeSf0NGc8H4EC0KqJSVZMmqdNSp6GZZapTVqw1Q&redirect_url=%2Frobots.txt",
+    "https://trustandsafety.cloudflareaccess.com/cdn-cgi/access/login/trust.cloudflare.com?kid=e8c2c3afaba0be04a49f8e7f53e774676d1c1d6588eef5f7baa030757c407a3b&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjY5ZTZjZjI3MjU4YWNiZTUyMzRjYWQxMmNlMTQ1MDIzOTg3YjU0NjU4Mzg0MGU2ZmY1NTFkNzVlZmMzMDc1MWMifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6ImU4YzJjM2FmYWJhMGJlMDRhNDlmOGU3ZjUzZTc3NDY3NmQxYzFkNjU4OGVlZjVmN2JhYTAzMDc1N2M0MDdhM2IiLCJob3N0bmFtZSI6InRydXN0LmNsb3VkZmxhcmUuY29tIiwicmVkaXJlY3RfdXJsIjoiLyIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTg3OTE2OTMsIm5iZiI6MTc5ODc5MTM5MywiaWF0IjoxNzk4NzkxMzkzLCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiSU4iLCJhcHBfc2Vzc2lvbl9oYXNoIjoiZTQzYzk1MzVkOWZlOTY5OGYxZTk2OTRhYjAyMzRmMGUwOTkzNzgxMzdkMzQ2NDJhYTM4MzJmMzgwNTE0MWY4ZiJ9.4G499AE90q7Ox2zHx5Q6UkUUV_UqtKATQ0JA3lUTq96V7dV-HwwN8ZgLCcfyA_pQzn0w1nSvK-5BA_3o3k6IvFwCNIfcs_NCEL5shCAjqS_1zjGyOKOmNdncckNKHTSoPkt0k6TymO9rSWQEoqrUobv_L16IGX-aVmTRsYB8NNihHRC1-b0vbxxFLrOj11XWpAP8JdSAF9c_WXmbz0tGry2kRp24g3dlVL8R0S1WkMVOjS_xf6aQS2duvYOfgI7O8W22AjOGc6rygfliYIRSCXpPikdrlCiM2PQxALsA0RGTJROCUGzJIBtZnFvnMu-anNqmJW7mOKhH9sKNgWhxHA&redirect_url=%2F"
+  ],
+  "notes": [
+    "Skipped 2 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 32,
+  "scannedAt": "2027-01-01T08:16:38.296Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "onesignal.com",
+  "reachable": true,
+  "homeUrl": "https://onesignal.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://onesignal.com/privacy",
+      "quote": "Privacy - OneSignal",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://onesignal.com/privacy",
+      "quote": "our highest priorities view privacy policy contact us soc 2 type ii certified soc 2 is an auditing standard created by the american insti",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://onesignal.com/privacy",
+      "quote": "ii report is available by request on our enterprise plan. iso 27001/27701 certified iso 27001 and iso 27701 are international standards that esta",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://documentation.onesignal.com/docs/en/handling-personal-data",
+      "quote": ", restrict, or delete data when required if you require a data processing addendum (dpa) or standard contractual clauses, see our paid plans for details. how on",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://onesignal.com/privacy",
+      "quote": "available to customers by request on our enterprise plan. gdpr compliant in may of 2018, the european union implemented a law for its citize",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://onesignal.com/privacy",
+      "quote": "principle 10 (obligatory contracts for onward transfers). ccpa compliant the california consumer privacy act (ccpa) is a state statute that",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://documentation.onesignal.com/docs/en/handling-personal-data",
+      "quote": "s-overview, event-driven-journeys, integrations, build-with-ai (docs mcp), model-context-protocol (account mcp), user-model-migration-guide, mobile-troubleshooting, troubleshooting-web-push.\"},\"navigatio",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://onesignal.com/privacy_policy",
+      "quote": "o, such signals. 6. data retention generally speaking, we retain the sdk information and website information for as long as reasonably necessary to achieve our objectives as detailed in this privacy policy, and to comply",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://onesignal.com/.well-known/security.txt",
+      "quote": "Contact: mailto:security@onesignal.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://documentation.onesignal.com/docs/en/handling-personal-data",
+      "quote": "nkedin youtube powered by this documentation is built and hosted on mintlify, a developer documentation platform {\"docsconfig\":{\"theme\":\"mint\",\"$s",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://onesignal.com/privacy",
+    "security": "https://onesignal.com/privacy",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://onesignal.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://onesignal.com/privacy",
+    "https://onesignal.com/privacy_policy",
+    "https://documentation.onesignal.com/docs/en/handling-personal-data",
+    "https://onesignal.com/tos",
+    "https://onesignal.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [
+    "https://dashboard.onesignal.com/"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:50:21.865Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "elastic.co",
+  "reachable": true,
+  "homeUrl": "https://www.elastic.co/",
+  "score": 7,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.elastic.co/security",
+      "quote": "Elastic Security: Agentic SIEM, EDR, XDR, and automation | Elastic",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.elastic.co/legal/privacy-statement",
+      "quote": "if elastic itself, or through cooperation with the relevant dpa, does not resolve your complaint, you may have the possibility to engage in bin",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.elastic.co/legal/privacy-statement",
+      "quote": "your personal information as those terms are defined by the ccpa; the categories of third parties to whom we disclose or \"sell\" or with whom we",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.elastic.co/legal/privacy-statement",
+      "quote": "elerate query response for efficient data processing jina ai search models jina ai is part of elastic, bringing best-in-class models for embeddings, rer",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.elastic.co/legal/privacy-statement",
+      "quote": "le efforts to delete your personal data as required, but we retain records necessary to comply with a governmental authority or applicable federal, state, or local",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.elastic.co/legal/privacy-statement",
+      "quote": "iness purpose. please contact us with security questions at security@elastic.co . other information data retention: we retain information collect",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.elastic.co/legal/privacy-statement",
+      "quote": "your jurisdiction including, to the extent applicable, the laws in the eu, uk, and certain us states (see the us state privacy law requirements section below ). subject to certain exceptions u",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.elastic.co/legal/privacy-statement",
+    "security": "https://www.elastic.co/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.elastic.co/legal/privacy-statement",
+    "https://www.elastic.co/legal/product-privacy-statement",
+    "https://www.elastic.co/legal/candidate-privacy-statement",
+    "https://www.elastic.co/security",
+    "https://www.elastic.co/elasticsearch/piped-query-language",
+    "https://www.elastic.co/legal",
+    "https://www.elastic.co/legal/trade-compliance"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T08:17:11.591Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

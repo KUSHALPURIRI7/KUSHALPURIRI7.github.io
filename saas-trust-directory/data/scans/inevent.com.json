@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "inevent.com",
+  "reachable": true,
+  "homeUrl": "https://inevent.com/",
+  "score": 7,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.inevent.com/",
+      "quote": "InEvent Status",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://inevent.com/en/security-data-privacy.php",
+      "quote": "ur data safe from threats certifications and compliance soc 2 type 2 hipaa pci dss wcag 2.1 aa eu-u.s. and swiss-u.s. data privacy framew",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://inevent.com/en/subprocessors.php",
+      "quote": "Third-Party Subprocessors - InEvent",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://inevent.com/en/security-data-privacy.php",
+      "quote": "d, processed, and stored securely with user transparency. a data processing agreement (dpa) is available to define responsibilities and safeguard data handling betwe",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://inevent.com/en/security-data-privacy.php",
+      "quote": "wcag 2.1 aa eu-u.s. and swiss-u.s. data privacy framework gdpr nist standards owasp proactive controls soc 2 type 2 inevent is certified",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://inevent.com/en/privacy.php",
+      "quote": "tion regulation ('gdpr') and a 'service provider' under the california consumer privacy act ('ccpa'), and (2) inevent’s customers are the controllers under gdpr. ('data co",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://inevent.com/en/security-data-privacy.php",
+      "quote": "ort, or delete their information at any time. all data is hosted in secure, compliant cloud regions, and third-party integrations are carefully vet",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://inevent.com/en/security-data-privacy.php",
+    "security": null,
+    "trustCenter": "https://trust.inevent.com/",
+    "subprocessors": "https://inevent.com/en/subprocessors.php",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://inevent.com/en/security-data-privacy.php",
+    "https://inevent.com/en/privacy.php",
+    "https://trust.inevent.com/",
+    "https://inevent.com/en/subprocessors.php",
+    "https://inevent.com/en/terms.php"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 63,
+  "scannedAt": "2027-01-01T07:52:46.719Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

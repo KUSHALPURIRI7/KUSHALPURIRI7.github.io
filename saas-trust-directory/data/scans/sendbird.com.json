@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "sendbird.com",
+  "reachable": true,
+  "homeUrl": "https://sendbird.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.sendbird.com/",
+      "quote": "Sendbird Sendbird Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.sendbird.com/",
+      "quote": "es and appropriate industry practices like hipaa, gdpr, and soc2. compliance ccpa gdpr hipaa iso/iec 27001:2022 iso/iec 42001:2023",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.sendbird.com/",
+      "quote": "dbird has established core security principles based on the iso 27001 standards. it also incorporates requirements from multiple regulatory certifica",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://sendbird.com/sub-processors",
+      "quote": "Sub-processors | Sendbird",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.sendbird.com/",
+      "quote": "caiq app security application penetration testing legal data processing agreement ai ai governance ai ai risk management view all documents policies ac",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://sendbird.com/privacy-notice/archive",
+      "quote": "changed the corporation name 05/25/2017 – incorporated the gdpr compliance 11/28/2016 – amended to include eu-us and swiss-us privacy shield",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://sendbird.com/privacy",
+      "quote": "ia residents for residents of california, please find our california consumer privacy act disclosures [ here ]. california shine the light. the california “shine the",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trust.sendbird.com/",
+      "quote": "lly identifiable information (pii)? is my data used for training these models? what compliance certifications does sendbird's ai agent product have? whe",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://sendbird.com/privacy",
+      "quote": "of personal information your personal information will be retained for as long as necessary for the purposes for which it was collected, which in most cases do not exceed 5 years. when sendbird no longer needs to use you",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://sendbird.com/.well-known/security.txt",
+      "quote": "Contact: mailto:privacy@sendbird.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://sendbird.com/security",
+      "quote": "data governance requirements. regional hosting to support data residency needs clear data ownership and processing transparency flexible data retentio",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://sendbird.com/privacy",
+    "security": "https://sendbird.com/security",
+    "trustCenter": "https://trust.sendbird.com/",
+    "subprocessors": "https://sendbird.com/sub-processors",
+    "securityTxt": "https://sendbird.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://sendbird.com/privacy",
+    "https://sendbird.com/privacy-notice/archive",
+    "https://trust.sendbird.com/",
+    "https://sendbird.com/security",
+    "https://sendbird.com/sub-processors",
+    "https://sendbird.com/terms-of-service",
+    "https://trust.sendbird.com/?itemName=business_continuity&itemUid=c4223a81-5840-4e11-ac9f-2b812794a67e&source=click",
+    "https://trust.sendbird.com/?itemName=legal&source=click",
+    "https://sendbird.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:50:50.516Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

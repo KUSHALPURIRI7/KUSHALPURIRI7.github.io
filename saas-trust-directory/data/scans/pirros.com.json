@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "pirros.com",
+  "reachable": true,
+  "homeUrl": "https://www.pirros.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.pirros.com/security",
+      "quote": "Security & Trust: SOC 2 Type II, GDPR, CCPA | Pirros",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.pirros.com/security",
+      "quote": "security & trust: soc 2 type ii, gdpr, ccpa | pirros product platform overview build on everything",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.pirros.com/privacy/subprocessors",
+      "quote": "Sub-processors | Pirros",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.pirros.com/privacy",
+      "quote": "escribed in this privacy statement. pirros also enters into data processing agreements and model clauses with its vendors whenever feasible and appropriate. since it",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.pirros.com/privacy",
+      "quote": "“adequacy” from the european union under article 45 of the gdpr. pursuant to article 46 of the gdpr, pirros is providing for appropriate safegu",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.pirros.com/privacy",
+      "quote": "lies to california residents. it describes rights under the california consumer privacy act, as amended by the california privacy rights act (collectively, \"ccpa\"). infor",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.pirros.com/security",
+      "quote": "ur admins decide who can reach what. 02 your data never trains the model nothing your firm puts into pirros changes the engine another firm uses. where",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.pirros.com/privacy",
+      "quote": "rvices pirros engages, located in the united states. pirros retains service data for the duration of the customer’s business relationship with pirros and for a period of time thereafter, to analyze the data for pirros’s ",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.pirros.com/security",
+      "quote": "had a security incident? no. pirros has not experienced a security incident to date. we maintain a formal incident response plan under our soc 2 type ii program, led by the ceo, with customer notification as quickly as p",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.pirros.com/security",
+      "quote": "d to, with controls monitored continuously through drata. hosted on aws in the united states serverless, across multiple availability zones. aws i",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.pirros.com/privacy",
+    "security": "https://www.pirros.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.pirros.com/privacy/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.pirros.com/privacy",
+    "https://www.pirros.com/security",
+    "https://www.pirros.com/privacy/subprocessors",
+    "https://www.pirros.com/terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 16,
+  "scannedAt": "2027-01-01T07:54:53.198Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

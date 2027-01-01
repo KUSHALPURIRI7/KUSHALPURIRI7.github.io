@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "claimsorted.com",
+  "reachable": true,
+  "homeUrl": "https://claimsorted.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.claimsorted.com/",
+      "quote": "Trust center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://claimsorted.com/terms",
+      "quote": "tion regulation (gdpr), the uk data protection act 2018 (uk dpa 2018), and the california consumer privacy act (ccpa). 9.2 users must ensure t",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://claimsorted.com/privacy",
+      "quote": "rights to exercise rights under applicable laws, including gdpr, such as access, rectification, erasure, restriction, objection, or data portab",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://claimsorted.com/terms",
+      "quote": "pr), the uk data protection act 2018 (uk dpa 2018), and the california consumer privacy act (ccpa). 9.2 users must ensure they have the right to share personal data with",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://claimsorted.com/privacy",
+      "quote": "e, such as anomaly detection, and system optimisation. our ai/ml models are developed and improved using proprietary datasets and other carefully cura",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://claimsorted.com/privacy",
+      "quote": "rdless of jurisdictional variations. 4. data retention we retain personal data as long as necessary to maintain our relationship, provide our service, comply with legal obligation",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://claimsorted.com/terms",
+      "quote": "nal measures to protect personal data. notify users of any personal data breaches without undue delay. assist users in complying with their obligations under applicable data protec",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://claimsorted.com/.well-known/security.txt",
+      "quote": "Contact: mailto:security@claimsorted.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://claimsorted.com/terms",
+      "quote": "hat the processing of such data complies with all relevant laws. users must obtain all necessary consents from data subjects to allow claimsorted to proce",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://claimsorted.com/privacy",
+    "security": "https://claimsorted.com/security",
+    "trustCenter": "https://trust.claimsorted.com/",
+    "subprocessors": null,
+    "securityTxt": "https://claimsorted.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://claimsorted.com/privacy",
+    "https://trust.claimsorted.com/",
+    "https://claimsorted.com/security",
+    "https://claimsorted.com/terms",
+    "https://claimsorted.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 13,
+  "scannedAt": "2027-01-01T08:16:41.268Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

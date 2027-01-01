@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "customer.io",
+  "reachable": true,
+  "homeUrl": "https://customer.io/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://customer.io/security",
+      "quote": "Data Security and Compliance | Customer.io",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://customer.io/security",
+      "quote": "ry-standard frameworks. our platform is hipaa compliant and soc 2 type ii certified. request more information faqs frequently asked questions",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://customer.io/security",
+      "quote": "y? how do you communicate service outages? what is your iso 27001 compliance status? what is your pci compliance status? what is your policy",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://customer.io/legal/sub-processors",
+      "quote": "List of Subprocessors | Customer.io",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://customer.io/legal/privacy-policy",
+      "quote": "licy show menu acceptable use policy cookie declaration data processing addendum feature terms gdpr compliance list of subprocessors partner program agreement p",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://customer.io/legal/privacy-policy",
+      "quote": "y cookie declaration data processing addendum feature terms gdpr compliance list of subprocessors partner program agreement personal rights requ",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://customer.io/security",
+      "quote": "tect data and maintain trust in our platform’s integrity. ccpa and us data privacy laws we regularly review our data collection and processin",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://customer.io/legal/sub-processors",
+      "quote": "bprocessor purpose location more info openai, llc ai model inference for optional ai-powered features usa, eu https://openai.com/polic",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://customer.io/legal/privacy-policy",
+      "quote": "on our behalf. how long we retain personal information we retain your personal information for as long as we have an ongoing legitimate business need to do so (for example, to provide y",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://customer.io/legal/dpa",
+      "quote": "dpa, except as otherwise set forth in the agreement. 7.5. personal data breach. customer.io will notify company without undue delay, but in any event within the time frame required by applicable data protection",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://customer.io/legal/privacy-policy",
+      "quote": "ntractual clauses terms of service u.s. state data privacy laws usage policy mau addendum legal overview legal archive current revised august",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://customer.io/legal/privacy-policy",
+    "security": "https://customer.io/security",
+    "trustCenter": null,
+    "subprocessors": "https://customer.io/legal/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://customer.io/legal/privacy-policy",
+    "https://customer.io/security",
+    "https://customer.io/legal/sub-processors",
+    "https://customer.io/legal",
+    "https://customer.io/legal/acceptable-use-policy",
+    "https://customer.io/legal/dpa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 16,
+  "scannedAt": "2027-01-01T07:47:15.543Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

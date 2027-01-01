@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "superwall.com",
+  "reachable": true,
+  "homeUrl": "https://superwall.com/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/dpa",
+      "quote": "asures and is currently in the process of being audited for soc2 - type ii. customer data and management. superwall limits its personnel’s acc",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/subprocessors",
+      "quote": "Sub-Processors List | Superwall",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/privacy-policy",
+      "quote": "orials changelog legal privacy policy terms & conditions data processing addendum gdpr & superwall sub-processors list integrations services pricing get demo te",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/privacy-policy",
+      "quote": "privacy policy terms & conditions data processing addendum gdpr & superwall sub-processors list integrations services pricing get demo telepor",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/dpa",
+      "quote": "icable, eu data protection law, uk data protection law, the california consumer privacy act of 2018, sections 1798.100 through 1798.199 of the california civil code and an",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/privacy-policy",
+      "quote": "m , and our products and services, including connections to ai assistants through the model context protocol (mcp) (together, the “services”). it also covers information y",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/privacy-policy",
+      "quote": "ogs. operational logs stored in cloudflare workers logs are retained for up to seven days; this limit does not apply to separate audit records or other data stores. cont",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://superwall.com/legal/dpa",
+      "quote": "and the services as follows: private and public security bug bounty programs. superwall hires accredited third parties to perform audits and to a",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://superwall.com/legal/privacy-policy",
+    "security": null,
+    "trustCenter": null,
+    "subprocessors": "https://superwall.com/legal/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://superwall.com/legal/privacy-policy",
+    "https://superwall.com/legal/subprocessors",
+    "https://superwall.com/legal/terms-of-service",
+    "https://superwall.com/legal/dpa",
+    "https://superwall.com/legal/gdpr"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:53:12.107Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

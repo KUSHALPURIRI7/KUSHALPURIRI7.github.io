@@ -1,0 +1,131 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "keka.com",
+  "reachable": true,
+  "homeUrl": "https://www.keka.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.keka.com/security",
+      "quote": "Security | Keka HR",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.keka.com/privacy-policy",
+      "quote": "rd-party assurance reports and/or certifications (including soc 2 type ii and iso 27001), together with reasonable supporting security documentat",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.keka.com/privacy-policy",
+      "quote": "reports and/or certifications (including soc 2 type ii and iso 27001), together with reasonable supporting security documentation, and will provide",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.keka.com/sub-processors",
+      "quote": "Sub Processors | Keka HR",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.keka.com/privacy-policy",
+      "quote": "or data controller) in connection with the services. k. \"data processing addendum\" or \"dpa\". the contractual addendum entered into between keka and a subscriber",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.keka.com/privacy-policy",
+      "quote": "ces\"). this privacy policy is designed to comply with the general data protection regulation (\"gdpr\"), the digital personal data protection act, 2023 of india (\"dpdp act\"),",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.keka.com/privacy-policy",
+      "quote": "rsonal data protection act, 2023 of india (\"dpdp act\"), the california consumer privacy act as amended by the california privacy rights act (\"ccpa/cpra\"), and other applic",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.keka.com/security",
+      "quote": "tion resiliency and availability 99.9% uptime keka’s availability is consistently above 99.9%. customer data is 100% backed up to multiple online replicas with additional snapshots. 24x7x",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.keka.com/privacy-policy",
+      "quote": "a. general retention keka, acting as a data processor, retains personal data processed on behalf of a subscriber only for so long as necessary to provide the services to that subscriber and as required to comply with app",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.keka.com/terms-of-services",
+      "quote": "e with the laws of india, without reference to conflict of laws principles. subject to clause 18.2, the courts at hyderabad, telangana shall have exclusive jurisdiction ove",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.keka.com/privacy-policy",
+    "security": "https://www.keka.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.keka.com/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.keka.com/privacy-policy",
+    "https://www.keka.com/security",
+    "https://www.keka.com/sub-processors",
+    "https://www.keka.com/glossary",
+    "https://www.keka.com/terms-of-services",
+    "https://www.keka.com/payroll-service-terms"
+  ],
+  "robotsSkipped": [
+    "https://trust.keka.com/"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:48:49.069Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

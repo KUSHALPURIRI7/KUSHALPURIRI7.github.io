@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "gaiia.com",
+  "reachable": true,
+  "homeUrl": "https://gaiia.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.gaiia.com/",
+      "quote": "gaiia Trust Center | Security & Compliance",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.gaiia.com/",
+      "quote": "visit gaiia.com . compliance gdpr pci dss pipeda soc 2 type 2 documents get access reports disaster recovery test reports pci",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.gaiia.com/?_gl=1*1vecgqo*_gcl_au*NTc1NjMyNDcwLjE3OTgyNDIxNzE.&itemName=change_configuration_management&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+      "quote": "gaiia Trust Center | Security & Compliance",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.gaiia.com/",
+      "quote": "n test report summary view more legal subprocessors data processing agreement privacy policy view more risk profile impact level substantial hostin",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://gaiia.com/privacy-policy",
+      "quote": "ivalent to “personal data” as defined in the european union general data protection regulation (“ gdpr ”). you may address privacy-related inquiries to our eu representative",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://gaiia.com/privacy-policy",
+      "quote": "ifornia consumers and the rights afforded to them under the california consumer privacy act or “ccpa”. for more details about the personal information we collect from you",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trust.gaiia.com/",
+      "quote": "rotection failover/high availability ai ai overview ai training data and bias ai security view more data privacy data breach notificati",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://gaiia.com/privacy-policy",
+      "quote": "wyers, bankers, auditors, and insurers. data retention we retain information we collect as long as it is necessary and relevant to fulfill the purposes outlined in this privacy policy. in additi",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.gaiia.com/",
+      "quote": "ng data and bias ai security view more data privacy data breach notifications data out of system data privacy officer view more infrastructur",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.gaiia.com/",
+      "quote": "classification data backups view more app security responsible disclosure application penetration testing bot detection view more disaster recove",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://gaiia.com/privacy-policy",
+      "quote": "ted to their uses (to the extent required under applicable laws), we may use cookies, local storage or similar technologies to analyze trends, administer t",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://gaiia.com/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.gaiia.com/",
+    "subprocessors": "https://trust.gaiia.com/?_gl=1*1vecgqo*_gcl_au*NTc1NjMyNDcwLjE3OTgyNDIxNzE.&itemName=change_configuration_management&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://gaiia.com/privacy-policy",
+    "https://trust.gaiia.com/",
+    "https://trust.gaiia.com/?_gl=1*1vecgqo*_gcl_au*NTc1NjMyNDcwLjE3OTgyNDIxNzE.&itemName=change_configuration_management&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+    "https://gaiia.com/ai-policy",
+    "https://gaiia.com/website-terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 27,
+  "scannedAt": "2027-01-01T07:52:36.411Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

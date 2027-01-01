@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "stardex.com",
+  "reachable": true,
+  "homeUrl": "https://www.stardex.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.stardex.com/privacy",
+      "quote": "identify and address potential vulnerabilities. we maintain soc 2 type ii compliance. data breach response plan: we have a data breach response",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.stardex.com/data-processing-addendum",
+      "quote": "Stardex | Data Processing Addendum",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.stardex.com/privacy",
+      "quote": "our obligations as a processor are further detailed in our data processing addendum. the rights and choices described in this privacy policy (sections 8 and 9) a",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.stardex.com/data-processing-addendum",
+      "quote": "lating to the processing of personal data, including the eu general data protection regulation (gdpr), the uk gdpr, the california consumer privacy act (ccpa/cpra), and any o",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.stardex.com/privacy",
+      "quote": "ct us at support@stardex.ai. 9. california privacy rights (ccpa/cpra) if you are a california resident, you have additional rights under the c",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.stardex.com/privacy",
+      "quote": "n real-time to serve your queries and is not used for model training. see section 7 for details. for security purposes: we use your information to protect the security and",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.stardex.com/privacy",
+      "quote": "cannot guarantee absolute security. 6. data retention we retain different categories of data for different periods based on their purpose: customer data (candidate records, client records, no",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.stardex.com/data-processing-addendum",
+      "quote": "federal data protection and information commissioner. 8. data breach notification 8.1 in the event of a data breach affecting customer's personal data,",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.stardex.com/privacy",
+      "quote": "tions to you under this privacy policy or relevant privacy laws, please contact us at support@stardex.ai. to exercise any of these rights, please contact us at s",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.stardex.com/privacy",
+    "security": null,
+    "trustCenter": null,
+    "subprocessors": "https://www.stardex.com/data-processing-addendum",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.stardex.com/privacy",
+    "https://www.stardex.com/data-processing-addendum",
+    "https://www.stardex.com/terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:53:42.315Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

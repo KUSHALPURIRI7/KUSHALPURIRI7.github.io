@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "amplitude.com",
+  "reachable": true,
+  "homeUrl": "https://amplitude.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.amplitude.com/",
+      "quote": "Amplitude Trust Center | Powered by Wolfia",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.amplitude.com/",
+      "quote": "ion. grc@amplitude.com ask ai ⌘ k try asking do you have soc 2 type ii? which subprocessors do you use? how do you handle access control? ov",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://amplitude.com/security-and-privacy",
+      "quote": "y certifications amplitude has a soc 2 type ii report and iso 27001, 27017, and 27018 certifications. request reports and certificates through the",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://amplitude.com/subprocessor-list",
+      "quote": "Amplitude Subprocessor List",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.amplitude.com/",
+      "quote": "r personal data is processed data classification global data processing addendum customer-driven deletion api regulated customer data handling regional da",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://amplitude.com/privacy",
+      "quote": "scriminate against you for exercising your rights under the gdpr, ccpa or other applicable data privacy laws or regulations. we will not deny yo",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://amplitude.com/privacy",
+      "quote": "email us with your preferences at privacy@amplitude.com or ccpa@amplitude.com. sms and text messaging . if you choose to receive text messages",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trust.amplitude.com/",
+      "quote": "ources data security encryption and network protections maintain confidentiality and integrity of customer data throughout its lifecycle encryption at rest encryption in transit custome",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://amplitude.com/privacy",
+      "quote": "st or assistance requested by our customer. amplitude only retains the customer end user data we process on behalf of our customers for as long as necessary to provide the product to our customers or as required to compl",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://amplitude.com/.well-known/security.txt",
+      "quote": "Contact: https://tracker.bugcrowd.com/amplitude",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://amplitude.com/privacy",
+      "quote": "have a legal basis or bases for doing so under applicable laws. the legal bases depend on how you use the website and/or product, the product your organization has purchased or use",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://amplitude.com/privacy",
+    "security": "https://amplitude.com/security-and-privacy",
+    "trustCenter": "https://trust.amplitude.com/",
+    "subprocessors": "https://amplitude.com/subprocessor-list",
+    "securityTxt": "https://amplitude.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://amplitude.com/privacy",
+    "https://trust.amplitude.com/",
+    "https://amplitude.com/security-and-privacy",
+    "https://amplitude.com/subprocessor-list",
+    "https://amplitude.com/glossary/terms?siteLocation=nav",
+    "https://amplitude.com/glossary/terms",
+    "https://amplitude.com/terms",
+    "https://amplitude.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:47:21.782Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

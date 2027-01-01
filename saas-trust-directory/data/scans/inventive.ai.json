@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "inventive.ai",
+  "reachable": true,
+  "homeUrl": "https://www.inventive.ai/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/security",
+      "quote": "Security & Compliance | Inventive AI Data Protection",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/privacy",
+      "quote": "essed. book a demo platform about the platform security soc 2, data isolation, permissions integrations sharepoint, drive, slack, salesforce",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/security",
+      "quote": "databases and other infrastructure. they are soc 1, soc 2, iso 27001 and pci level 1 compliant among others. vulnerability management we conduct",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/privacy",
+      "quote": "ed in this privacy statement. inventive ai also enters into data processing agreements and model clauses with its vendors whenever feasible and appropriate. since it",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/privacy",
+      "quote": "“adequacy” from the european union under article 45 of the gdpr. pursuant to article 46 of the gdpr, inventive ai is providing for appropriate",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/privacy",
+      "quote": "e the functionality of the service. no use for generalized ai/ml model training: inventive ai affirms that any data received from google workspace apis, includ",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/privacy",
+      "quote": "ai engages, located in the united states. the inventive ai retains service data for the duration of the customer’s business relationship with the inventive ai and for a period of time thereafter, to analyze the data for ",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.inventive.ai/security",
+      "quote": "cryption data is encrypted at rest in amazon web services (aws) via industry-standard encryption (aes-256) and in transit between clients, aws, and vendo",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.inventive.ai/privacy",
+    "security": "https://www.inventive.ai/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.inventive.ai/privacy",
+    "https://www.inventive.ai/security",
+    "https://www.inventive.ai/glossary",
+    "https://www.inventive.ai/terms-and-condition"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T07:55:16.052Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

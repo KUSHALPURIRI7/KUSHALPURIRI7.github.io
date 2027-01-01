@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "mollie.com",
+  "reachable": true,
+  "homeUrl": "https://www.mollie.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.mollie.com/security",
+      "quote": "Mollie – About our security",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.mollie.com/security",
+      "quote": "contact our support team . certifications and licences soc 2 type 2 our security, availability, and confidentiality controls are independe",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.mollie.com/legal/sub-processors",
+      "quote": "Overview of Sub-processors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.mollie.com/legal/privacy",
+      "quote": "ird parties act as so-called processors. mollie concludes a data processing agreement with processors. this way, mollie ensures that your personal data are always pr",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.mollie.com/legal/privacy",
+      "quote": "ent, mollie acts as the controller as referred to in the eu general data protection regulation 2016/679 ( “ gdpr ” ) and uk gdpr. mollie acts in this position because as a li",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.mollie.com/legal/privacy",
+      "quote": "oses; to train,and assess mollie employees; to develop, train, use, and enhance our automated systems, including artificial intelligence models; to record evidence (if necessary); to provide support (such as via",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.mollie.com/legal/privacy",
+      "quote": "long does mollie keep your personal data? mollie will not retain your personal data longer than the mandatory statutory period or, if such a mandatory statutory period does not apply, no longer than is strictly necessary",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.mollie.com/legal/user-agreement/v11",
+      "quote": "s through your sales channel(s). if an actual or suspected data breach occurs within your organisation you must notify mollie of this without delay, and under no circumstances later than two days (48 hours) after its dis",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.mollie.com/.well-known/security.txt",
+      "quote": "Contact: https://hackerone.com/mollie",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.mollie.com/legal/privacy",
+      "quote": "easures to protect your data and to comply with applicable laws and regulations. mollie uses, for example, network segmentation, techniques such as firewalls, anti-ddos s",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.mollie.com/legal/privacy",
+    "security": "https://www.mollie.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.mollie.com/legal/sub-processors",
+    "securityTxt": "https://www.mollie.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.mollie.com/legal/privacy",
+    "https://www.mollie.com/security",
+    "https://www.mollie.com/legal/sub-processors",
+    "https://www.mollie.com/legal",
+    "https://www.mollie.com/legal/responsible-disclosure",
+    "https://www.mollie.com/legal/user-agreement/v11",
+    "https://www.mollie.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:48:04.347Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

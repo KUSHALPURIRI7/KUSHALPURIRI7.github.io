@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "prosights.co",
+  "reachable": true,
+  "homeUrl": "https://www.prosights.co/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.prosights.co/",
+      "quote": "Prosights Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://prism.prosights.co/privacy-policy",
+      "quote": "privacy program aligned with industry standards, including soc 2 controls. we completed a soc 2 type ii report on may 20, 2025. contact: suppor",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://prism.prosights.co/privacy-policy",
+      "quote": "tion or share it for cross-context behavioral advertising. subprocessor list. our subprocessor information is available upon request in our data processing",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://prism.prosights.co/privacy-policy",
+      "quote": "er data processed under a separate enterprise agreement and data processing addendum. we maintain a security and privacy program aligned with industry standards, i",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://prism.prosights.co/privacy-policy",
+      "quote": "google workspace apis are not used to develop, improve, or train generalized ai/ml models. 3) our use of service providers and technology partners we engage",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://prism.prosights.co/privacy-policy",
+      "quote": "gion is the united states. 8) retention & disposition we retain pi only as long as necessary for the purposes described, to satisfy legal, accounting, or reporting requirem",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://prism.prosights.co/privacy-policy",
+      "quote": "security measures (technical, organizational & physical) security incidents & breach notifications your privacy rights, eu/uk representative & how to exercise rights us",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://prism.prosights.co/privacy-policy",
+      "quote": "ransfer pi to jurisdictions with different data protection laws. where required, we use appropriate safeguards (e.g., eu standard contractual clauses and uk addendum)",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://prism.prosights.co/privacy-policy",
+    "security": "https://security.prosights.co/",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://prism.prosights.co/privacy-policy",
+    "https://security.prosights.co/",
+    "https://www.prosights.co/case-studies/hypergene",
+    "https://prism.prosights.co/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 31,
+  "scannedAt": "2027-01-01T07:56:21.764Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

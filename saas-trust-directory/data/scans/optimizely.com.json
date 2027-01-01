@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "optimizely.com",
+  "reachable": true,
+  "homeUrl": "https://www.optimizely.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/trust-center/security",
+      "quote": "Security",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/trust-center/security",
+      "quote": "ility model. due diligence includes review of iso 27001 and soc 2 report review. our facilities inside our facilities, we use industry-standa",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/trust-center/security",
+      "quote": "ualified disposal companies handle asset disposal following iso 27001 standard devices all workstation disks are encrypted all mac and windows",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/legal/sub-processors",
+      "quote": "Sub-Processors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/legal/privacy-notice",
+      "quote": "lly in the form of our software subscription agreement, and data processing agreement) to process that customer data (including personal information) under the instr",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/legal/privacy-notice",
+      "quote": "is subject to privacy requirements in the eu, eea and other gdpr relevant countries, and the united kingdom and switzerland. optimizely group",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/legal/privacy-notice",
+      "quote": "cope of the applicable laws, including, without limitation, california consumer privacy act of 2018, as amended by the california privacy rights act (collectively, the \" c",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/trust-center/security",
+      "quote": "oyee training all employees complete security and privacy training when they're hired, then annual awareness training roles may require extra training, such as secure code training human re",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/legal/privacy-notice",
+      "quote": "d & used by optimizely ? optimizely will only process and retain your personal information for as long as it is required: to make services requested by you or your employer available",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/trust-center/security",
+      "quote": "gn phase secure design through threat modeling a public bug bounty program hosted on bugcrowd, plus a responsible disclosure program for external",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.optimizely.com/legal/privacy-notice",
+      "quote": "is includes optimizely's compliance with applicable export laws, trade sanctions and embargoes of various countries including, without limitation, those of the european union and its me",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.optimizely.com/legal/privacy-notice",
+    "security": "https://www.optimizely.com/trust-center/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.optimizely.com/legal/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.optimizely.com/legal/privacy-notice",
+    "https://www.optimizely.com/trust-center/security",
+    "https://www.optimizely.com/legal/sub-processors",
+    "https://www.optimizely.com/legal/website-terms-of-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T08:19:24.652Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

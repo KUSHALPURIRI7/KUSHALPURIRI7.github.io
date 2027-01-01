@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "figma.com",
+  "reachable": true,
+  "homeUrl": "https://www.figma.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.figma.com/security/",
+      "quote": "Figma Security | Peace of Mind by Design",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.figma.com/security/",
+      "quote": "ly designed to safeguard our customers’ data and privacy. soc 2 figma has an soc 2 type 2 report that shows our commitment to protecting cust",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.figma.com/security/",
+      "quote": "align with the aicpa trust services criteria. learn more iso 27001+ iso 27017 iso 27018 iso 27701 figma has certified its product and service",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.figma.com/sub-processors/",
+      "quote": "Figma Sub-processors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.figma.com/legal/privacy/",
+      "quote": "services agreement ↗ . opens in a new tab terms of service data processing addendum figma ai terms community and developer terms terms of service creator agreem",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.figma.com/legal/privacy/",
+      "quote": "actual clauses as issued on 4 june 2021 under article 46(2) gdpr for transfers originating in the eea, switzerland (with amendments required und",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.figma.com/legal/privacy/",
+      "quote": "er’s personal information (as such terms are defined by the california consumer privacy act). you can also opt out of the “sale” or “sharing” of your personal information",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.figma.com/legal/privacy/",
+      "quote": "d aggregate data to protect your privacy for data we use to train ai models. click here for more information about the steps we take to protect your",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.figma.com/legal/privacy/",
+      "quote": "greements, and/or comply with applicable laws. the specific retention periods depend on the nature of the information and why it is collected and processed",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.figma.com/legal/privacy/",
+      "quote": "ose goods or services. to prevent, detect, and investigate security incidents that compromise the availability, authenticity, integrity, and or confidentiality of stored or transmitted personal information. to resist mal",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.figma.com/.well-known/security.txt",
+      "quote": "Contact: https://hackerone.com/figma",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.figma.com/sub-processors/",
+      "quote": "is protected as required under applicable data protection laws. when the use of a sub-processor involves the cross-border transfer of customer content, fig",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.figma.com/legal/privacy/",
+    "security": "https://www.figma.com/security/",
+    "trustCenter": null,
+    "subprocessors": "https://www.figma.com/sub-processors/",
+    "securityTxt": "https://www.figma.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.figma.com/legal/privacy/",
+    "https://www.figma.com/security/",
+    "https://www.figma.com/sub-processors/",
+    "https://www.figma.com/legal/",
+    "https://www.figma.com/legal/impressum/",
+    "https://www.figma.com/legal/tos/",
+    "https://www.figma.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 26,
+  "scannedAt": "2027-01-01T07:47:51.449Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

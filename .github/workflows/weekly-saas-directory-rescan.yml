@@ -1,0 +1,51 @@
+name: Weekly SaaS Trust Directory Rescan & Rebuild
+
+on:
+  schedule:
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Maximum number of oldest-scanned companies to rescan"
+        required: false
+        default: "150"
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  rescan-and-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: saas-trust-directory
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Rescan oldest company records
+        run: |
+          LIMIT="${{ github.event.inputs.limit || '150' }}"
+          node scripts/scan-batch.mjs --rescan-oldest --limit "$LIMIT" --concurrency 12 --timeout 10000 --delay 400
+
+      - name: Rebuild static directory
+        run: node scripts/build.mjs
+
+      - name: Commit and push changed data
+        working-directory: .
+        run: |
+          git config user.name "Kushal Puri"
+          git config user.email "KUSHALPURIRI7@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "Weekly SaaS Trust Directory rescan and rebuild ($(date -u +%Y-%m-%d))"
+            git push
+          else
+            echo "No changes detected; skipping commit."
+          fi

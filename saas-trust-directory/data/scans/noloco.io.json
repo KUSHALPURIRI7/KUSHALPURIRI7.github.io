@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "noloco.io",
+  "reachable": true,
+  "homeUrl": "https://noloco.io/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://noloco.io/security",
+      "quote": "Security | Noloco",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://noloco.io/security",
+      "quote": "ted in the eu on amazon web services in ireland, in soc 1, soc 2 and iso 27001 certified data centers. encrypted in transit and at rest 256-b",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://noloco.io/security",
+      "quote": "s our top priority. request our dpa view iso certificate iso/iec 27001:2022 certified independently audited by insight assurance, an accredited certi",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://noloco.io/security",
+      "quote": "greement request a copy of our dpa for signature, with our list of sub-processors. learn more iso/iec 27001 certificate our certificate of registration from in",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://noloco.io/security",
+      "quote": "ng and keeping your trust is our top priority. request our dpa view iso certificate iso/iec 27001:2022 certified independently audited by i",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://noloco.io/privacy",
+      "quote": "rocess personal data in line with our obligations under the general data protection regulation (no. 2016/679) (“gdpr”), the data protection act 2018 and any other laws which",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://noloco.io/security",
+      "quote": "o openai. never used for training neither noloco nor our ai providers train or fine-tune models on your prompts, files or records. data retention amazon bedrock doesn't st",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://noloco.io/privacy",
+      "quote": "ention we will keep personal data only for as long as the retention of such personal data is deemed necessary for the purposes for which that personal data are processed (as described in th",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://noloco.io/security",
+      "quote": "e discovered a security-related issue, please contact us at security@noloco.io . email security@noloco.io need a security review for your team? t",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://noloco.io/privacy",
+      "quote": "/679) (“gdpr”), the data protection act 2018 and any other laws which apply to us in relation to the processing of personal data (collectively referred to as “da",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://noloco.io/privacy",
+    "security": "https://noloco.io/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://noloco.io/privacy",
+    "https://noloco.io/security",
+    "https://noloco.io/terms-of-service"
+  ],
+  "robotsSkipped": [
+    "https://founders.noloco.co/+/vewwYPh4WzPYQPxh_DJeBsOq/frmNshiYKxFwZUsrW5PHXUJQ"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 15,
+  "scannedAt": "2027-01-01T07:53:52.174Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

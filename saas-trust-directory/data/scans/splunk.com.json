@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "splunk.com",
+  "reachable": true,
+  "homeUrl": "https://www.splunk.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://customertrust.splunk.com/",
+      "quote": "Splunk Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://customertrust.splunk.com/",
+      "quote": "visories page here: https://advisory.splunk.com/ badges soc 2 type ii gdpr hipaa pci fedramp moderate iso 27001 iso 27017 iso 2",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://customertrust.splunk.com/",
+      "quote": "s soc 2 type ii gdpr hipaa pci fedramp moderate iso 27001 iso 27017 iso 27018 csa star 2 our philosophy customers turn to splun",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://customertrust.splunk.com/",
+      "quote": "ter recovery plan has cyber insurance will enter into a dpa has a bug bounty or vulnerability disclosure program deletes customer data",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://customertrust.splunk.com/",
+      "quote": "re: https://advisory.splunk.com/ badges soc 2 type ii gdpr hipaa pci fedramp moderate iso 27001 iso 27017 iso 27018 csa star",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.cisco.com/site/us/en/about/legal/privacy.html",
+      "quote": "it persoonsgegevens .) your california privacy rights california consumer privacy act (ccpa) / california privacy rights act (cpra) for business purposes in the l",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.splunk.com/en_us/products/cyber-security.html",
+      "quote": "cisco talos. learn more ai risk and defense protect ai models, agents, and applications with visibility, guardrails, risk detection, and acc",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.cisco.com/site/us/en/about/legal/privacy.html",
+      "quote": "to fulfill the purposes for which it was collected. we will retain and use your personal data as necessary to comply with our business requirements and legal obligations, resolve dispute",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.cisco.com/site/us/en/about/legal/privacy.html",
+      "quote": "elating to your use. for example, if we learn of a system's security breach, we may attempt to notify you by posting a notice on our websites, sending an email, or otherwise contac",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://advisory.splunk.com/.well-known/security.txt",
+      "quote": "Contact: https://advisory.splunk.com/report",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.splunk.com/en_us/products/cyber-security.html",
+      "quote": "back products cloud platform data platform hosted in the cloud enterprise data platform deployed on-prem, in a private cloud, or",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.cisco.com/site/us/en/about/legal/privacy.html",
+    "security": "https://www.splunk.com/en_us/products/cyber-security.html",
+    "trustCenter": "https://customertrust.splunk.com/",
+    "subprocessors": null,
+    "securityTxt": "https://advisory.splunk.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.cisco.com/site/us/en/about/legal/privacy.html",
+    "https://customertrust.splunk.com/",
+    "https://www.splunk.com/en_us/products/cyber-security.html",
+    "https://www.splunk.com/en_us/legal.html",
+    "https://www.splunk.com/en_us/legal/terms/terms-of-use.html",
+    "https://www.splunk.com/en_us/legal/splunk-dpa.html",
+    "https://advisory.splunk.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 27,
+  "scannedAt": "2027-01-01T08:19:58.216Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

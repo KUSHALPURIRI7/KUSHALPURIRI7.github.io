@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "brex.com",
+  "reachable": true,
+  "homeUrl": "https://www.brex.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.brex.com/trust",
+      "quote": "Stay secure with advanced protection from Brex",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.brex.com/trust",
+      "quote": "regulatory compliance in addition to being soc 1 type ii, soc 2 type ii, and pci-dss compliant, brex also fulfills requirements from finra, it",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.brex.com/legal/privacy",
+      "quote": "nformation on how brex handles company data, please see our data processing addendum . brex as an employer. any personal information we collect or process in our c",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.brex.com/legal/applicant-privacy-policy-global",
+      "quote": "ata transfer mechanism permitted under article 46 of the uk gdpr, such as the european commission's standard contractual clauses and the uk inte",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.brex.com/legal/privacy",
+      "quote": "gly \"share\" or \"sell,\" as those terms are defined under the california privacy rights act, the personal information of minors under 16 who are california residents. if y",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.brex.com/legal/applicant-privacy-policy-global",
+      "quote": "ing, licenses and professional memberships, certifications, trainings, academic record, and other non-publicly available educational record information held by an education institution. professi",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.brex.com/legal/privacy",
+      "quote": "ent data types in the context of different services, actual retention periods can vary significantly. we determine the appropriate retention period for personal information based on the amount, nature and sensitivity of ",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.brex.com/security.txt",
+      "quote": "Contact: security@brex.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.brex.com/legal/privacy",
+      "quote": "rvices and features you use, your location, and applicable laws. if you provide us with information about another individual, you represent you have the authority",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.brex.com/legal/privacy",
+    "security": "https://www.brex.com/trust",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://www.brex.com/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.brex.com/legal/privacy",
+    "https://www.brex.com/legal/applicant-privacy-policy-global",
+    "https://www.brex.com/trust",
+    "https://www.brex.com/legal/platform-agreement",
+    "https://www.brex.com/legal/brex-cash-partner-banks",
+    "https://www.brex.com/legal/state-disclosures",
+    "https://www.brex.com/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:47:07.229Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

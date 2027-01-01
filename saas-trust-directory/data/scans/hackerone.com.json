@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "hackerone.com",
+  "reachable": true,
+  "homeUrl": "https://www.hackerone.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.hacker.one/",
+      "quote": "HackerOne's Assurance Profile",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.hacker.one/",
+      "quote": "pdated 2026-12-08t15:50:20.675556+00:00 certifications soc 2 type 2 iso 27001 gdpr pci dss ccpa fedramp vendor security alliance",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.hacker.one/",
+      "quote": "-08t15:50:20.675556+00:00 certifications soc 2 type 2 iso 27001 gdpr pci dss ccpa fedramp vendor security alliance eu - us dpf uk",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.hackerone.com/policies/privacy",
+      "quote": "ne using the contact details below. a copy of our standard data processing agreement which incorporates the standard contractual clauses is available here . eu-u.s",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.hackerone.com/policies/privacy",
+      "quote": "red to as \" services \"). for the purposes of the uk and eu gdpr (together \" gdpr \"), the hackerone entities listed above are \"controllers\" of y",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.hackerone.com/policies/privacy",
+      "quote": "rocess your personal data (see the contact details below). california privacy rights act of 2020 (cpra) the california privacy rights act (\"cpra\") may also apply to ca",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.hackerone.com/policies/privacy",
+      "quote": "ols miss. h1 ai red teaming adversarial testing for your ai systems and models. h1 response always-on vulnerability disclosure, from report to remediated",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.hackerone.com/policies/privacy",
+      "quote": "impacts upon you. retention to determine the appropriate retention period of personal data, we consider its amount, nature, and sensitivity, and the purp",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.hackerone.com/policies/privacy",
+      "quote": "hackerone privacy policy | hackerone skip to main content new research: exposure debt",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.hackerone.com/terms",
+      "quote": "t laws, and the transmission of technical or personal data laws), (c) ensure that, in the event a customer requests hackerone or a community member to undertake research, vulnerabil",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.hackerone.com/policies/privacy",
+    "security": "https://trust.hacker.one/",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.hackerone.com/policies/privacy",
+    "https://trust.hacker.one/",
+    "https://www.hackerone.com/terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T08:17:46.985Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

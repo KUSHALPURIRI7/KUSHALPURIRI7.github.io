@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "zuddl.com",
+  "reachable": true,
+  "homeUrl": "https://www.zuddl.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.zuddl.com/",
+      "quote": "Zuddl Zuddl Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "se images may be uploaded to our servers in compliance with soc2, gdpr, ccpa,cpra and iso/iec 27001:2013. this is not mandatory and users can ch",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "to our servers in compliance with soc2, gdpr, ccpa,cpra and iso/iec 27001:2013. this is not mandatory and users can choose to not have a profile picture.",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.zuddl.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+      "quote": "Zuddl Zuddl Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "eriences inc privacy policy terms of service security cpra dpa gdpr",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "o the directive 96/46/ec (data protection directive) or the gdpr, ccpa/cpra and any other laws, regulations and secondary legislation placed by",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "61, and joyn zuddl experiences pvt ltd, hyderabad india. “ ccpa ” means california consumer privacy act, 2018; “cpra” means california privacy",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trust.zuddl.com/",
+      "quote": "ments vsa core legal ai terms of use ai ai overview ai training data and bias ai security view more risk profile hosting major cloud pr",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "d by this privacy policy. data retention: unless a longer retention period is required or permitted by law, zuddl will only hold data on our systems for the period necessary to fulfil the purposes outlined in this privac",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "or end user has any reason to believe that there has been a data breach, kindly inform zuddl on security@zuddl.com although zuddl makes best possible efforts to tran",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "sers residing in the state of california may write to us at security@zuddl.com to learn more about the specific categories of personal information we",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.zuddl.com/privacy-policy",
+      "quote": "ase study built on zuddl check out these stunning events hosted on zuddl and find your inspiration! resources customer stories events & webi",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.zuddl.com/privacy-policy",
+    "security": "https://www.zuddl.com/security",
+    "trustCenter": "https://trust.zuddl.com/",
+    "subprocessors": "https://trust.zuddl.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.zuddl.com/privacy-policy",
+    "https://trust.zuddl.com/",
+    "https://www.zuddl.com/security",
+    "https://trust.zuddl.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "https://www.zuddl.com/terms-of-service",
+    "https://www.zuddl.com/dpa",
+    "https://www.zuddl.com/terms-of-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:52:26.763Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

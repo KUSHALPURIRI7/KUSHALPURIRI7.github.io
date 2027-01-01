@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "runpulse.com",
+  "reachable": true,
+  "homeUrl": "https://www.runpulse.com/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.runpulse.com/",
+      "quote": "Trust center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.runpulse.com/security",
+      "quote": "erified by oneleet and independent audits. trust center soc 2 type ii certified for ongoing security controls. gdpr aligned with eu data",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.runpulse.com/security",
+      "quote": "y controls. gdpr aligned with eu data protection laws. iso 27001 certified to global isms standards. hipaa baa available for enterprise plan",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.runpulse.com/security",
+      "quote": "mers. contact hello@runpulse.com for details. do you sign data processing agreements (dpas) and hipaa business associate agreements (baas)? yes. we sign gdpr‑com",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.runpulse.com/security",
+      "quote": "soc 2 type ii certified for ongoing security controls. gdpr aligned with eu data protection laws. iso 27001 certified to global isms st",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.runpulse.com/terms-of-service",
+      "quote": "uding any output, as part of a dataset that may be used for training, fine-tuning, developing, testing or improving any machine learning or artificial intelligence technology; access or use the services in any manne",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.runpulse.com/privacy-policy",
+      "quote": "nnels to send us sensitive or confidential information. we retain your information for as long as is reasonably necessary for the purposes specified in this privacy notice. when determining the length",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.runpulse.com/privacy-policy",
+      "quote": "rivacy practices or this privacy notice, please email us at security@trypulse.ai . ‍ start scaling with pulse talk to our team about private depl",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.runpulse.com/privacy-policy",
+    "security": "https://www.runpulse.com/security",
+    "trustCenter": "https://trust.runpulse.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.runpulse.com/privacy-policy",
+    "https://trust.runpulse.com/",
+    "https://www.runpulse.com/security",
+    "https://www.runpulse.com/industry/legal",
+    "https://www.runpulse.com/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:56:07.190Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

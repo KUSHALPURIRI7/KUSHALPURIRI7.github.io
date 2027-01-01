@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "bitrise.io",
+  "reachable": true,
+  "homeUrl": "https://bitrise.io/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://bitrise.io/platform/devops/security",
+      "quote": "Mobile App Security and Compliance | Bitrise",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://bitrise.io/platform/devops/security",
+      "quote": "it the trust center → certified, compliant, audit-ready soc 2 type ii independently audited, annually pci dss assessed yearly by a qsa",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://bitrise.io/platform/devops/security",
+      "quote": "rly by a qsa gdpr fully compliant as a data controller iso 27001 held by all our core infrastructure providers “bitrise has been instrumental",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://bitrise.io/legal/terms-of-service",
+      "quote": "tomer selects any such optional feature, the applicable the data processing agreement, provided at the time customer makes such a selection, shall apply within the s",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://bitrise.io/platform/devops/security",
+      "quote": "tly audited, annually pci dss assessed yearly by a qsa gdpr fully compliant as a data controller iso 27001 held by all our core infrast",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://bitrise.io/legal/terms-of-service",
+      "quote": "n regulation, “gdpr”), the uk data protection act 2018, the california consumer privacy act of 2018 (“ccpa”), the japanese act on the protection of personal information (a",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://bitrise.io/legal/terms-of-service",
+      "quote": "mer. customer data remains customer’s property. customer remains solely responsible for all its customer data and represents that it has (and will have) all rights that are necessary to gra",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://bitrise.io/legal/privacy-policy",
+      "quote": "linked to your account or form submission on our systems is retained for a period as described in section 4.3.4. the advertisement service provider’s own retenti",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://bitrise.io/legal/privacy-policy",
+      "quote": "t react native ota updates: the complete guide for 2026 security incident report how we detected and stopped an ai-driven attack documentation support le",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://bitrise.io/platform/devops/security",
+      "quote": "ning. continuous scanning via invicti, rapid7, and grype. bug bounty. standing bounty program for outside security researchers put us through your",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://bitrise.io/platform/devops/security",
+      "quote": "-site vpn find out more bitrise on aws runs in your own aws account, vpc, and region. source code never leaves your environment. find out more bitrise runners f",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://bitrise.io/legal/privacy-policy",
+    "security": "https://bitrise.io/platform/devops/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://bitrise.io/legal/privacy-policy",
+    "https://bitrise.io/platform/devops/security",
+    "https://bitrise.io/legal/terms-of-service",
+    "https://bitrise.io/legal"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T07:50:46.896Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

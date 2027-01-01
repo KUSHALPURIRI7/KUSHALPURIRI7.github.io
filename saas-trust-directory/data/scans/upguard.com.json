@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "upguard.com",
+  "reachable": true,
+  "homeUrl": "https://www.upguard.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.upguard.com/",
+      "quote": "UpGuard Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.upguard.com/security",
+      "quote": "ard is committed to securely managing your data. upguard is soc 2, type ii compliant, and undergoes attestation on an annual basis. if you’re a",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.upguard.com/company/privacy",
+      "quote": "h upguard summit, webinars & exclusive events. compliance iso 27001 nist csf nist 800 sig lite apra cps 230 dpdp upguard mfq dora sig core tools",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.upguard.com/product/trust-exchange/subprocessors-listing",
+      "quote": "Trust Centre Subprocessors | UpGuard",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.upguard.com/company/privacy",
+      "quote": "l applicable privacy laws, including but not limited to the general data protection regulation (“gdpr”), california consumer privacy act of 2018 as amended by california priv",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.upguard.com/company/privacy",
+      "quote": "limited to the general data protection regulation (“gdpr”), california consumer privacy act of 2018 as amended by california privacy rights act of 2020 (“ccpa”), and priva",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.upguard.com/company/privacy",
+      "quote": "o not use google workspace api data to develop, improve, or train generalized artificial intelligence (ai) and/or machine learning (ml) models. data accessed via google workspace api i",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.upguard.com/company/privacy",
+      "quote": "ch countries such as the usa. personal information will be retained so long as it is required to provide the services, maintain platform access, prevent fraud",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.upguard.com/.well-known/security.txt",
+      "quote": "Contact: mailto:security@upguard.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.upguard.com/company/privacy",
+    "security": "https://www.upguard.com/security",
+    "trustCenter": "https://trust.upguard.com/",
+    "subprocessors": "https://www.upguard.com/product/trust-exchange/subprocessors-listing",
+    "securityTxt": "https://www.upguard.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.upguard.com/company/privacy",
+    "https://trust.upguard.com/",
+    "https://www.upguard.com/security",
+    "https://www.upguard.com/product/trust-exchange/subprocessors-listing",
+    "https://www.upguard.com/tools/ai-policy-generator",
+    "https://www.upguard.com/glossary",
+    "https://www.upguard.com/company/terms-and-conditions",
+    "https://www.upguard.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:49:44.246Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

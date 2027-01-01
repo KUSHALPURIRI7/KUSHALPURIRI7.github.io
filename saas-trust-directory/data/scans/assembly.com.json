@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "assembly.com",
+  "reachable": true,
+  "homeUrl": "https://assembly.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://assembly.com/security",
+      "quote": "Security | Assembly",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://assembly.com/security",
+      "quote": "ed, audited, and on by default. get started trust center soc 2 soc 2 type ii hipaa hipaa ★ ★ ★ ★ ★ ★ ★ ★ gdpr gdpr ccpa ccpa why assembly",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://security.assembly.com/subprocessors",
+      "quote": "Assembly | Trust Center",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://assembly.com/security",
+      "quote": "ai model inference, payments, and analytics — each bound by data processing agreements. the current, complete list is maintained in the trust center and updated when",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://assembly.com/legal/privacy-policy",
+      "quote": "s absolute security. 9. your data protection rights under general data protection regulation (gdpr) if you are a resident of the european union (eu) and european economic",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://assembly.com/legal/privacy-policy",
+      "quote": "ur web browser. 11. your data protection rights under the california consumer privacy act (ccpa) if you are a california resident, you are entitled to learn what data",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://assembly.com/legal/privacy-policy",
+      "quote": "uct ai features, assembly does not use inputs or outputs to train ai models. for mcp connections, the third-party ai provider is an independent third party that the customer has chosen — not assem",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://assembly.com/legal/privacy-policy",
+      "quote": "purpose with your consent. 6. retention of data we will retain your personal data only for as long as is necessary for the purposes set out in this privacy policy. we will retain and use your pe",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://assembly.com/legal/terms-of-service",
+      "quote": "your jurisdiction (including but not limited to copyright laws), the laws applicable to you in your customer’s jurisdiction. you will comply with all applicable laws, rules and regula",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://assembly.com/legal/privacy-policy",
+    "security": "https://assembly.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://security.assembly.com/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://assembly.com/legal/privacy-policy",
+    "https://assembly.com/security",
+    "https://security.assembly.com/subprocessors",
+    "https://assembly.com/legal/terms-of-service",
+    "https://assembly.com/legal/ai-policy"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:51:08.602Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

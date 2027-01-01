@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "theneo.io",
+  "reachable": true,
+  "homeUrl": "https://www.theneo.io/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.theneo.io/security",
+      "quote": "Theneo Security & Compliance | SOC 2, ISO 27001, GDPR",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "compliant with iso/iec 27001:2022 and undergoes independent soc 2 type ii audits. further detail is set out in annex ii of our data processing ag",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "es an information security management system compliant with iso/iec 27001:2022 and undergoes independent soc 2 type ii audits. further detail is set out",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.theneo.io/data-processing-agreement",
+      "quote": "nce of the services. ‍ 11.2. the processor will update the sub-processor list in annex iii as published on its website at least fifteen (15) days before any",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "inc. processes that data on the customer's behalf under our data processing agreement. if your personal data appears in a customer's content, the customer is respons",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "ta protection laws, including u.s. privacy legislation, the gdpr, and the uk gdpr. ‍ 2. our roles for the personal data described in this pol",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "mply with applicable u.s. state privacy laws, including the ccpa/cpra, to the extent they apply to us. we do not sell personal information and d",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "vide the requested functionality. content submitted through ai features is not used to train general-purpose ai models, with one exception: theneo inc. may use documentation you have chosen to make",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "nd to meet legal obligations. in particular: account data: retained while your account is active; deletion requests are completed within 30 days of verification, except for data we must keep for legal, security, or accou",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "all liability for damages, unauthorized access, misuse, or security breaches arising from it. you must ensure your content complies with applicable laws and that sensitive information is adequately protected; theneo inc.",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.theneo.io/privacy-terms",
+      "quote": "ocess personal data in accordance with the data protection laws of the jurisdictions where our users are located, to the extent they apply to us — including australia (privacy a",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.theneo.io/privacy-terms",
+    "security": "https://www.theneo.io/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.theneo.io/privacy-terms",
+    "https://www.theneo.io/security",
+    "https://www.theneo.io/data-processing-agreement"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:53:52.185Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

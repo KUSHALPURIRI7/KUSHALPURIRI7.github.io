@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "yellow.ai",
+  "reachable": true,
+  "homeUrl": "https://yellow.ai/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.yellow.ai/",
+      "quote": "Yellow.ai Yellow AI Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.yellow.ai/",
+      "quote": "certified with iso/iec 27001:2022, iso/iec 27701:2019, and soc 2 type ii attested. we comply with applicable data protection laws as both \"proce",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://yellow.ai/privacy-policy/",
+      "quote": "sure secure and safe personal data processing. yellow.ai is iso 27001:2013 and iso 27018:2019 certified regarding the security of information managem",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.yellow.ai/?itemName=data_privacy&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&itemuid=176a2871-a5a2-4c04-974f-d88be6486c55&source=click",
+      "quote": "Yellow.ai Yellow AI Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://yellow.ai/privacy-policy/",
+      "quote": "(“gdpr”) and, as appropriate, according to the terms of the data processing addendum accessible at https://yellow.ai/dpa (“dpa”): a. the customer will be the cont",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://yellow.ai/privacy-policy/",
+      "quote": "process personal data both as a processor as defined in the general data protection regulation (“gdpr”) and, as appropriate, according to the terms of the data processing add",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://trust.yellow.ai/",
+      "quote": "iso/iec 27001:2022 iso/iec 27701:2019 soc 2 type 2 ccpa pci dss v4.0.1 yellow.ai trusted by 1300+ global brands including logitec",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trust.yellow.ai/",
+      "quote": "on testing bot detection view more ai ai overview ai training data and bias ai security view more esg anti-bribery and corruption a",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.yellow.ai/",
+      "quote": "ts data processing agreement view more data privacy data breach notifications data privacy officer data protection impact assessment (dpia) acc",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.yellow.ai/",
+      "quote": "roactive stance on threat detection, we operate a dedicated vulnerability disclosure program (vdp) . we actively collaborate with the global security community to i",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://yellow.ai/terms-of-service/",
+      "quote": "or use of this website or the services are governed by the laws of the commonwealth of delaware, usa, without regard to its conflict of law provisions. if the application of the",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://yellow.ai/privacy-policy/",
+    "security": null,
+    "trustCenter": "https://trust.yellow.ai/",
+    "subprocessors": "https://trust.yellow.ai/?itemName=data_privacy&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&itemuid=176a2871-a5a2-4c04-974f-d88be6486c55&source=click",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://yellow.ai/privacy-policy/",
+    "https://trust.yellow.ai/",
+    "https://trust.yellow.ai/?itemName=data_privacy&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&itemuid=176a2871-a5a2-4c04-974f-d88be6486c55&source=click",
+    "https://yellow.ai/terms-of-service/",
+    "https://trust.yellow.ai/?itemName=legal&itemUid=e43710df-7d7a-44f1-bf28-ff97e73c8cec&itemuid=176a2871-a5a2-4c04-974f-d88be6486c55&source=click"
+  ],
+  "robotsSkipped": [
+    "https://yellow.ai/.well-known/security.txt"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:58:39.183Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "reducto.ai",
+  "reachable": true,
+  "homeUrl": "https://reducto.ai/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.reducto.ai/",
+      "quote": "Reducto Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://reducto.ai/industries/legal",
+      "quote": "layouts while preserving line numbers and reading order. soc2, hipaa compliant protects privileged, confidential, and regulated legal data w",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://reducto.ai/privacy",
+      "quote": "on. our current security documentation, certifications, and subprocessor list are available at https://trust.reducto.ai . no system is completely secure, and",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://reducto.ai/privacy",
+      "quote": "growth plan agreement or a signed agreement that includes a data processing addendum may have additional rights regarding international data transfers. processing o",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://reducto.ai/privacy",
+      "quote": "personal information only for purposes permitted under the ccpa regulations without a right to limit, such as using login credentials to give y",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://reducto.ai/privacy",
+      "quote": "his policy, governs that content, and we do not use it to train our models unless the applicable agreement allows it. if your information was submitted t",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://reducto.ai/privacy",
+      "quote": "s described in section 4.1(a) (categories of recipients). retention periods are in section 6 (how long we keep information). category examples sources",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://reducto.ai/.well-known/security.txt",
+      "quote": "Contact: mailto:support@reducto.ai",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://reducto.ai/terms",
+      "quote": "ere, and you are responsible for complying with your local laws. certain features or service levels may vary by region. 1.3 accounts . you must give us accurate account information and keep it cur",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://reducto.ai/privacy",
+    "security": null,
+    "trustCenter": "https://trust.reducto.ai/",
+    "subprocessors": null,
+    "securityTxt": "https://reducto.ai/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://reducto.ai/privacy",
+    "https://trust.reducto.ai/",
+    "https://reducto.ai/industries/legal",
+    "https://reducto.ai/terms",
+    "https://reducto.ai/legal/archive",
+    "https://reducto.ai/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:55:28.232Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

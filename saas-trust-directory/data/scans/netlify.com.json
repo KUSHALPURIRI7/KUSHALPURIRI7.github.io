@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "netlify.com",
+  "reachable": true,
+  "homeUrl": "https://www.netlify.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.netlify.com/trust-center/",
+      "quote": "Netlify Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.netlify.com/trust-center/",
+      "quote": "netlify is reviewed and trusted by compliance programs soc 2 type ii independent audit of our security, availability, and confidentiality c",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.netlify.com/trust-center/",
+      "quote": "our security, availability, and confidentiality controls. iso/iec 27001 certified information security management system. iso/iec 27018:2019 certif",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+      "quote": "Netlify Trust Center",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.netlify.com/privacy/",
+      "quote": "tomers. such data processing activities are governed by our data processing agreement. if you use the netlify services as part of your organization (for example, you",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.netlify.com/privacy/",
+      "quote": "ay not provide for the same level of data protection as the general data protection regulation (“gdpr”). when we engage in cross-border transfers to countries that do not ens",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.netlify.com/privacy/",
+      "quote": "ent, you have the rights listed below, as recognized by the california consumer privacy act (ccpa). however, these rights are not absolute, and in certain cases we may dec",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.netlify.com/privacy/",
+      "quote": "your code or content. we do not use your code or content to train ai models unless you explicitly opt in. 1. applicability this privacy statemen",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.netlify.com/privacy/",
+      "quote": "16, we will close the account. 7. data retention we may retain your personal data for a period of time consistent with the original purpose of collection or as long as required to fulfill our legal obligations. we determ",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.netlify.com/privacy/",
+      "quote": "sometimes, we record and transcribe sales or support calls hosted on various video-conferencing technologies to enable our sales and support teams t",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.netlify.com/privacy/",
+    "security": "https://www.netlify.com/security/",
+    "trustCenter": "https://www.netlify.com/trust-center/",
+    "subprocessors": "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.netlify.com/privacy/",
+    "https://www.netlify.com/trust-center/",
+    "https://www.netlify.com/security/",
+    "https://www.netlify.com/trust-center/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:46:53.855Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

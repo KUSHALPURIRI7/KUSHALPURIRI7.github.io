@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "klaviyo.com",
+  "reachable": true,
+  "homeUrl": "https://www.klaviyo.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.klaviyo.com/",
+      "quote": "Klaviyo Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.klaviyo.com/",
+      "quote": "links website url quick links website url badges soc 2 type ii iso 27001 iso 27017 pci:dss gdpr ccpa quick summary one o",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.klaviyo.com/",
+      "quote": "url quick links website url badges soc 2 type ii iso 27001 iso 27017 pci:dss gdpr ccpa quick summary one or more annual third-",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.klaviyo.com/legal/subprocessors",
+      "quote": "Klaviyo Sub-processors - Klaviyo",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.klaviyo.com/legal",
+      "quote": "agreement for customer’s use of our platform and services. data processing agreement - the dpa describes how klaviyo processes personal data sent by customers throu",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.klaviyo.com/legal",
+      "quote": "e klaviyo analytics klaviyo data platform klaviyo and gdpr klaviyo pricing channels omnichannel marketing email marketing sms ma",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://trust.klaviyo.com/",
+      "quote": "soc 2 type ii iso 27001 iso 27017 pci:dss gdpr ccpa quick summary one or more annual third-party audit(s) has a formal mobile",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.klaviyo.com/legal/data-processing-agreement",
+      "quote": "7. duration the period for which the personal data will be retained, or, if that is not possible, the criteria used to determine that period: the duration is defined in clause 10 of the dpa. 8. sub-processor (if applica",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.klaviyo.com/legal/data-processing-agreement",
+      "quote": ", and reasonably cooperate in the investigation of any such security incident and any obligation of customer under applicable data protection laws to make any notifications to individuals, supervisory authorities, govern",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.klaviyo.com/",
+      "quote": "lable has cyber insurance will enter into a dpa has a bug bounty or vulnerability disclosure program deletes customer data on request has an",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.klaviyo.com/legal",
+      "quote": "how is klaviyo’s service set up? klaviyo’s platform is hosted on aws cloud infrastructure and is a one-to-many, software-as-a-service solution f",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.klaviyo.com/legal",
+    "security": "https://www.klaviyo.com/security",
+    "trustCenter": "https://trust.klaviyo.com/",
+    "subprocessors": "https://www.klaviyo.com/legal/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.klaviyo.com/legal",
+    "https://trust.klaviyo.com/",
+    "https://www.klaviyo.com/security",
+    "https://www.klaviyo.com/legal/subprocessors",
+    "https://www.klaviyo.com/legal/data-processing-agreement",
+    "https://www.klaviyo.com/legal/intellectual-property-notices",
+    "https://www.klaviyo.com/de/legal"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 34,
+  "scannedAt": "2027-01-01T08:18:25.151Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,10 @@
+{
+  "name": "saas-trust-directory",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "scan": "node scripts/scan-batch.mjs",
+    "build": "node scripts/build.mjs"
+  }
+}

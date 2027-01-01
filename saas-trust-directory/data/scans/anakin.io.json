@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "anakin.io",
+  "reachable": true,
+  "homeUrl": "https://anakin.io/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://anakin.io/security",
+      "quote": "Security | Anakin.io",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://anakin.io/privacy",
+      "quote": ", crawl, search, and act on any site, at production scale. soc 2 type ii iso 27001 gdpr products url scraper map crawl search api agentic",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://anakin.io/privacy",
+      "quote": "h, and act on any site, at production scale. soc 2 type ii iso 27001 gdpr products url scraper map crawl search api agentic search browser s",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://anakin.io/terms",
+      "quote": "pplicable data protection laws. such safeguards may include data processing agreements and standard contractual clauses (sccs) with third-party service providers. 2",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://anakin.io/privacy",
+      "quote": "ing 8. how we share information 9. storage and security 10. gdpr data protection rights 11. international data transfers 12. children 13. data p",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://anakin.io/terms",
+      "quote": "nchmark, or improve a competing product or service, or to train models primarily intended to compete with the services; create multiple accounts to",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://anakin.io/privacy",
+      "quote": "store and secure information we collect data retention we retain personal data only for as long as necessary to fulfill the purposes described in this privacy policy, unless a longer reten",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://anakin.io/security",
+      "quote": "nakin.io if something goes wrong if we become aware of a security incident affecting your data, we’ll notify affected customers without undue delay, consistent with our obligations under gdpr and applicable law. one api ",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://anakin.io/.well-known/security.txt",
+      "quote": "Contact: mailto:support@anakin.io",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://anakin.io/privacy",
+    "security": "https://anakin.io/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://anakin.io/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://anakin.io/privacy",
+    "https://anakin.io/security",
+    "https://anakin.io/terms",
+    "https://anakin.io/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 13,
+  "scannedAt": "2027-01-01T07:53:30.281Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

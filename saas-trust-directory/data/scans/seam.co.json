@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "seam.co",
+  "reachable": true,
+  "homeUrl": "https://www.seam.co/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.seam.co/trust-center",
+      "quote": "Seam Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.seam.co/trust-center",
+      "quote": "rrent list of subprocessors. documents request access to soc 2 reports, policies, and other compliance documentation. request documents sub",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal/seam-privacy-notice",
+      "quote": ". the data processing agreement describes how to obtain the list of sub-processors. sharing of information seam does not sell or provide personal information",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal/seam-privacy-notice",
+      "quote": "cloud hosting, storage and video processing providers. the data processing agreement describes how to obtain the list of sub-processors. sharing of information",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal/seam-privacy-notice",
+      "quote": "platform. seam generally is a processor (for example, under gdpr in the european economic area) or a service provider (for example, under ccpa i",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal/seam-privacy-notice",
+      "quote": "an economic area) or a service provider (for example, under ccpa in california) for each platform user with respect to the personal information",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal/seam-privacy-notice",
+      "quote": ", including audio, for its own product development or model training only when the platform user or its customer has obtained opt-in consent from the people whose footage is used for those purposes. c",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal/seam-privacy-notice",
+      "quote": "tice in place at the time of its collection. camera media retention and access. for clips that seam stores from arlo and tapo cameras, access expires after seven days and the media is scheduled for deletion. the associat",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal",
+      "quote": "information, and how you can manage certain information. vulnerability disclosure guidelines we provide guidelines on how to disclose vulnerabilities to seam.",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.seam.co/legal/seam-platform-terms-of-service",
+      "quote": "e. you will use all reasonable measures in compliance with laws and meeting or exceeding industry standards (a) to protect and secure platform data from unauthorized access,",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.seam.co/legal/seam-privacy-notice",
+    "security": "https://www.seam.co/trust-center",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.seam.co/legal/seam-privacy-notice",
+    "https://www.seam.co/trust-center",
+    "https://www.seam.co/legal",
+    "https://www.seam.co/legal/seam-platform-terms-of-service",
+    "https://www.seam.co/legal/dpa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 28,
+  "scannedAt": "2027-01-01T07:52:37.705Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

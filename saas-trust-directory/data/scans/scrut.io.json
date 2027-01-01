@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "scrut.io",
+  "reachable": true,
+  "homeUrl": "https://www.scrut.io/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.scrut.io/",
+      "quote": "Trust Vault",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.scrut.io/privacy-policy",
+      "quote": "without the pitch. take a tour solutions frameworks soc 2 iso 27001 gdpr pci dss hipaa nist ai rmf custom frameworks build compli",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.scrut.io/privacy-policy",
+      "quote": "the pitch. take a tour solutions frameworks soc 2 iso 27001 gdpr pci dss hipaa nist ai rmf custom frameworks build compliance your w",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.scrut.io/terms-of-use",
+      "quote": "any processes any customer personal data (as defined in the dpa) on behalf of customer in connection with the provision of the services, the da",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.scrut.io/privacy-policy",
+      "quote": "take a tour solutions frameworks soc 2 iso 27001 gdpr pci dss hipaa nist ai rmf custom frameworks build compliance your way.",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.scrut.io/privacy-policy",
+      "quote": "ce with applicable data protection laws, including gdpr and ccpa where relevant. your rights & preferences as a data subject subject to the gdp",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.scrut.io/privacy-policy",
+      "quote": "); 3. what device you use to access the website and its details (model, operating system, etc.); 4. cookies and web beacon data 5. name; and e-mail.",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.scrut.io/company/security",
+      "quote": "rs. minimal and purpose-bound retention customer data is retained for five weeks post-offboarding, archived for one year in encrypted cross-region backups, and then securely deleted. sub-processor transparency we only wo",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.scrut.io/terms-of-use",
+      "quote": "licable export control laws, including u.s. export control laws. company will not have any liability to customer for any non-performance of its obligations under this agreement to the ext",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.scrut.io/privacy-policy",
+    "security": "https://www.scrut.io/company/security",
+    "trustCenter": "https://trust.scrut.io/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.scrut.io/privacy-policy",
+    "https://trust.scrut.io/",
+    "https://www.scrut.io/company/security",
+    "https://www.scrut.io/glossary",
+    "https://www.scrut.io/terms-of-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:48:55.205Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "juicebox.ai",
+  "reachable": true,
+  "homeUrl": "https://juicebox.ai/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.juicebox.ai/",
+      "quote": "Juicebox Trust center | Powered by Wolfia",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://juicebox.ai/privacy-policy",
+      "quote": "do not sell or share my personal information status soc 2 type ii gdpr the future of recruiting starts with juicebox try juicebox f",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.juicebox.ai/subprocessors",
+      "quote": "Subprocessors | Juicebox Trust center | Powered by Wolfia",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.juicebox.ai/",
+      "quote": "ai bias audit (nyc local law 144 compliance) open link data processing addendum request access data protection impact assessment (dpia) request access fu",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://juicebox.ai/privacy-policy",
+      "quote": "olicy terms of service cookie policy cookie choices gdpr & ccpa do not sell or share my personal information status soc 2 type ii",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://juicebox.ai/privacy-policy",
+      "quote": "terms of service cookie policy cookie choices gdpr & ccpa do not sell or share my personal information status soc 2 type ii gdpr",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://juicebox.ai/privacy-policy",
+      "quote": "ared repository, use it to supplement or refresh profiles available to other customers, or disclose customer data requested by one customer to other customers. customers are independently respo",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://juicebox.ai/privacy-policy",
+      "quote": "sonal information where required under applicable laws, we retain personal information only for as long as is necessary to fulfil the purposes for which it was collected and processed, in accordance",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://firebasestorage.googleapis.com/v0/b/juicebox-ai-dev.appspot.com/o/security.txt?alt=media&token=ca925fa2-1a4d-4479-9327-3ff87eaa4baa",
+      "quote": "Contact: https://juicebox.ai/responsible-disclosure",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://juicebox.ai/privacy-policy",
+      "quote": ", and to exercise any rights you may have under applicable laws in relation to such customer data, please contact the relevant customer directly. personal information",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://juicebox.ai/privacy-policy",
+    "security": "https://trust.juicebox.ai/",
+    "trustCenter": "https://trust.juicebox.ai/",
+    "subprocessors": "https://trust.juicebox.ai/subprocessors",
+    "securityTxt": "https://firebasestorage.googleapis.com/v0/b/juicebox-ai-dev.appspot.com/o/security.txt?alt=media&token=ca925fa2-1a4d-4479-9327-3ff87eaa4baa"
+  },
+  "pagesChecked": [
+    "https://juicebox.ai/privacy-policy",
+    "https://trust.juicebox.ai/",
+    "https://trust.juicebox.ai/subprocessors",
+    "https://juicebox.ai/services-agreement",
+    "https://firebasestorage.googleapis.com/v0/b/juicebox-ai-dev.appspot.com/o/security.txt?alt=media&token=ca925fa2-1a4d-4479-9327-3ff87eaa4baa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:54:10.225Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

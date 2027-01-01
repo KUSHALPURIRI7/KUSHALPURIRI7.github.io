@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "greenboard.com",
+  "reachable": true,
+  "homeUrl": "https://www.greenboard.com/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.greenboard.com/",
+      "quote": "Greenboard | Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.greenboard.com/privacy-policy",
+      "quote": "new free, open-source compliance agents security & privacy soc 2 type 2 and the trust center all products firm types financial advisors pri",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.greenboard.com/subprocessors",
+      "quote": "Greenboard | Trust Center",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.greenboard.com/privacy-policy",
+      "quote": "retention of personal information your rights and choices general data protection regulation (\"gdpr\") california privacy rights updates to the privacy policy how to cont",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.greenboard.com/privacy-policy",
+      "quote": "formation for several \"business purposes\" as defined in the california consumer privacy act of 2018, cal. civ. code § 1798.100 et seq. and its implementing regulations (th",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trust.greenboard.com/",
+      "quote": "al security policy view all subprocessors anthropic ai model provider data location: united states auth0 identity & authentication d",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.greenboard.com/privacy-policy",
+      "quote": "information to the extent permitted by applicable law, we retain your personal information as long as needed for the purposes for which it was provided or there is another lawful ba",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.greenboard.com/terms-of-service",
+      "quote": "nt breach of its confidentiality obligations or applicable laws or regulations. for the avoidance of doubt, customer materials constitutes confidential information of customer and greenboard",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.greenboard.com/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.greenboard.com/",
+    "subprocessors": "https://trust.greenboard.com/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.greenboard.com/privacy-policy",
+    "https://www.greenboard.com/book-demo?source=privacy-policy",
+    "https://trust.greenboard.com/",
+    "https://trust.greenboard.com/subprocessors",
+    "https://www.greenboard.com/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:55:39.345Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

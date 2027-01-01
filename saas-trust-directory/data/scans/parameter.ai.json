@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "parameter.ai",
+  "reachable": true,
+  "homeUrl": "https://www.parameter.ai/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.parameter.ai/",
+      "quote": "Parameter Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/legal/privacy",
+      "quote": "scanning by industry fintech healthcare by framework soc 2 iso 27001 pci dss fedramp resources learn blog knowledge center glossa",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/legal/privacy",
+      "quote": "g by industry fintech healthcare by framework soc 2 iso 27001 pci dss fedramp resources learn blog knowledge center glossary videos",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/legal/privacy",
+      "quote": "e the information only to deliver services to us. a current list of subprocessors is available on request. 4.2 foundation model providers our services rely on",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/legal/privacy",
+      "quote": "customer data is governed by the customer's order form, our data processing addendum (dpa), and, where applicable, a business associate agreement (baa). 1. informa",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/security",
+      "quote": "h a business associate agreement for teams that need one. gdpr personal data is processed under our data processing addendum, with standard c",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/legal/privacy",
+      "quote": "int with a supervisory authority 7.1 california residents (ccpa/cpra) california residents have rights to know, delete, correct, and limit the",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/legal/privacy",
+      "quote": "actual or legal obligations. we do not use customer data to train foundation models. we may use information derived from customer data only where it has been aggr",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/legal/privacy",
+      "quote": "section 7.1 explains how to opt out. 5. data retention we retain personal information for as long as needed to provide the services, comply with our legal obligations, resolve disp",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/.well-known/security.txt",
+      "quote": "Contact: mailto:security@parameter.ai",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.parameter.ai/security",
+      "quote": "l clauses for eea, uk, and swiss transfers. request a dpa data residency your data is processed in the us and never leaves your assigned infrastructure",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.parameter.ai/legal/privacy",
+    "security": "https://www.parameter.ai/security",
+    "trustCenter": "https://trust.parameter.ai/",
+    "subprocessors": null,
+    "securityTxt": "https://www.parameter.ai/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.parameter.ai/legal/privacy",
+    "https://trust.parameter.ai/",
+    "https://www.parameter.ai/security",
+    "https://www.parameter.ai/legal/terms",
+    "https://www.parameter.ai/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:57:32.472Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

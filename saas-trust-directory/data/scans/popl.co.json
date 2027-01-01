@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "popl.co",
+  "reachable": true,
+  "homeUrl": "https://popl.co/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.popl.co/",
+      "quote": "Digital Business Cards for Teams & Individuals",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://popl.co/pages/dpa",
+      "quote": "privacy policy security & trust report soc 2 report california privacy notice data protection addendum do not",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://popl.co/pages/dpa",
+      "quote": "perational security policies and practices 7. appendix 3: list of subprocessors 1. definitions 1.1 “data protection laws” means applicable laws relating to",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://privacy.popl.co/privacy-policy",
+      "quote": "protection authorities at https://www.gdprregister.eu/gdpr/dpa-gdpr/ . inquiries controller contact information popl [email protected] da",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://privacy.popl.co/privacy-policy",
+      "quote": "se your personal information sms privacy terms eea/uk/ch (gdpr) us state privacy notices make a privacy request your privacy choices priv",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://privacy.popl.co/privacy-policy",
+      "quote": "specific notice at the time the information is collected. ccpa compliance for purposes of the ccpa, popl is a \"service provider\" with respect",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://privacy.popl.co/privacy-policy",
+      "quote": "feedback, including name, email address, photos we will retain customer data for as long as the customer is an active user of our saas product, and for a pe",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://privacy.popl.co/privacy-policy",
+      "quote": "ormation for a longer period. when determining the specific retention period, we take into account various criteria, such as the type of service provided to",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://popl.co/pages/dpa",
+      "quote": "ater than seventy-two (72) hours from becoming aware of the security incident, notify customer and provide customer with: (i) a detailed description of the securi",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://popl.co/.well-known/security.txt",
+      "quote": "Contact: mailto:security@popl.co",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://privacy.popl.co/privacy-policy",
+      "quote": "ason to do so. 2. international visitors our services are hosted in the united states and are intended for visitors located within the united state",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://privacy.popl.co/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.popl.co/",
+    "subprocessors": null,
+    "securityTxt": "https://popl.co/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://privacy.popl.co/privacy-policy",
+    "https://privacy.popl.co/privacy-policy?expandAll=true",
+    "https://trust.popl.co/",
+    "https://popl.co/pages/dpa",
+    "https://popl.co/pages/terms-of-service",
+    "https://popl.co/pages/terms-of-use",
+    "https://popl.co/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:52:51.688Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

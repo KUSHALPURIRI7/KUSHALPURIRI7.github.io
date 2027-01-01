@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "zalos.ai",
+  "reachable": true,
+  "homeUrl": "https://www.zalos.ai/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/security",
+      "quote": "Security & Compliance | Zalos",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/privacy-policy",
+      "quote": "essed in an unauthorised way, altered or disclosed. we hold soc 2 type ii certification, audited annually by an independent third party, and evid",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/privacy-policy",
+      "quote": "on that customer's documented instructions under a separate data processing agreement between zalos inc and the customer — who remains the data controller — and such",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/security",
+      "quote": "n that our security controls actually hold in production. gdpr eu data-region selection, data processing agreements, and the right to erasure",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/privacy-policy",
+      "quote": "stors and other providers, such as cloud hosting providers, ai model and inference providers, authentication and workflow infrastructure providers,",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/privacy-policy",
+      "quote": "hese websites. 11. how long we keep your personal data we retain your information for as long as it is necessary for the purposes for which it was collected and processed. additionally, we ret",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/privacy-policy",
+      "quote": "detect, respond to, and, where required, notify you of any personal data breach affecting your personal data. where a breach poses a risk to your rights and freedoms, we will notify affected individuals and the relevant ",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/security",
+      "quote": "security incident, or privacy concern to our security team. security@zalos.io trusted by industry leaders first, build your finance process graph",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.zalos.ai/terms-conditions",
+      "quote": "), etc.), so if your interactions would be subject to such laws, you may not use this site. you may not use the site in a manner that would violate the gramm-leach-bliley act (glba). al",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.zalos.ai/privacy-policy",
+    "security": "https://www.zalos.ai/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.zalos.ai/privacy-policy",
+    "https://www.zalos.ai/security",
+    "https://www.zalos.ai/terms-conditions"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T07:57:15.610Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

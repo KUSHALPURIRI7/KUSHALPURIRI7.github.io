@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "factorialhr.com",
+  "reachable": true,
+  "homeUrl": "https://factorial.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.factorial.co/",
+      "quote": "Factorial Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.factorial.co/",
+      "quote": "rd311/2022 high iso/iec 27001:2022 iso/iec 42001:2023 soc 2 type 2 soc 3 documents documents one legal brochure documents soc2 brid",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.factorial.co/",
+      "quote": "” z menu przeglądarki. compliance ens rd311/2022 high iso/iec 27001:2022 iso/iec 42001:2023 soc 2 type 2 soc 3 documents documents one le",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://factorial.com/sub-processors",
+      "quote": "All-in-One Human Resources (HR) Software - FactorialHR",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://factorial.com/privacy",
+      "quote": "ransfers on an eu adequacy decision under article 45 of the gdpr. in the absence of an adequacy decision to transfer your data to the third coun",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://factorial.com/privacy",
+      "quote": "ving your experience as a potential customer. ii) internal training: we provide structured feedback and training to employees on communication practices. from these recordings, we can gene",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://factorial.com/privacy",
+      "quote": "fense and regulatory compliance. we inform you that we may retain certain specific recordings and/or transcripts necessary for factorial's defense against legal claims, contractual disputes, or administ",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://careers.factorial.com/terms",
+      "quote": "lso has procedures in place to deal with any suspected data security breach. we will notify you and any applicable regulator of a suspected data security breach where we",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://factorial.com/.well-known/security.txt",
+      "quote": "Contact: mailto:security@factorial.co",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://factorial.com/privacy",
+      "quote": "legal advisory services. when we process your data, it is hosted in the eu and processed within the territory of the eu as a general rule, we engag",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://factorial.com/privacy",
+    "security": "https://trust.factorial.co/",
+    "trustCenter": null,
+    "subprocessors": "https://factorial.com/sub-processors",
+    "securityTxt": "https://factorial.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://factorial.com/privacy",
+    "https://trust.factorial.co/",
+    "https://factorial.com/sub-processors",
+    "https://careers.factorial.com/terms",
+    "https://factorial.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:47:52.793Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

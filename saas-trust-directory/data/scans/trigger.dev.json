@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "trigger.dev",
+  "reachable": true,
+  "homeUrl": "https://trigger.dev/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trigger.dev/security",
+      "quote": "Security | Trigger.dev",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/privacy",
+      "quote": "contact brand kit terms privacy dpa security soc2 gdpr hipaa © 2027 api hero ltd.",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/subprocessors",
+      "quote": "Sub-processors | Trigger.dev",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/privacy",
+      "quote": "rawlers company contact brand kit terms privacy dpa security soc2 gdpr hipaa © 2027 api hero ltd.",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/privacy",
+      "quote": "act brand kit terms privacy dpa security soc2 gdpr hipaa © 2027 api hero ltd.",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/privacy",
+      "quote": "visit the third party website: www.allaboutcookies.org . ccpa notice regarding online advertising on the site if you are a california resid",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/privacy",
+      "quote": "esearch and development and service enhancements (including training and developing ai). compliance with a legal obligation. to pursue our legitimate interests in pr",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/privacy",
+      "quote": "gitimate business interests. to determine the appropriate retention period for personal information, we consider the amount, nature and sensitivity of the",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal/dpa",
+      "quote": "h request. 9. incident management 9.1. in the case of a personal data breach, trigger.dev shall not later than 72 hours after having become aware of it notify the personal data breach to the customer providing the custom",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trigger.dev/.well-known/security.txt",
+      "quote": "Contact: https://github.com/triggerdotdev/trigger.dev/security/advisories/new",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://trigger.dev/legal",
+      "quote": ".2. the customer: 9.2.1. must comply with all applicable laws and regulations with respect to its use of the trigger.dev service and its activities under the agreement; 9.2.2. mu",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://trigger.dev/legal/privacy",
+    "security": "https://trigger.dev/security",
+    "trustCenter": null,
+    "subprocessors": "https://trigger.dev/legal/subprocessors",
+    "securityTxt": "https://trigger.dev/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://trigger.dev/legal/privacy",
+    "https://trigger.dev/security",
+    "https://trigger.dev/legal/subprocessors",
+    "https://trigger.dev/legal",
+    "https://trigger.dev/legal/dpa",
+    "https://trigger.dev/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 14,
+  "scannedAt": "2027-01-01T07:54:38.107Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "perplexity.ai",
+  "reachable": true,
+  "homeUrl": "https://www.perplexity.ai/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.perplexity.ai/",
+      "quote": "Perplexity AI Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/security",
+      "quote": "ity perplexity is built with modern security principles. soc 2 type 2 certified soc 2 type 2 certified by independent auditors — ensuring you",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/legal/sub-processor-notification-subscription",
+      "quote": "Sub-Processor Notification Subscription | Perplexity",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "quote": "licies & guidelines privacy & data protection perplexity data processing addendum perplexity privacy notice responsible ai at perplexity self-serve data options",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "quote": "for data protection matters, pursuant to article 27 of the general data protection regulation (“gdpr”). if you are in the european economic area or the united kingdom, veras",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/legal/dpa",
+      "quote": "k privacy laws (including gdpr), us privacy laws (including ccpa) and any similar applicable law of any other jurisdiction which relates to data",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "quote": "rform our contract with you. we do not use the content of emails to create, train, improve, or fine-tune ai models. if you sync your google account with the services, we only use and disclose",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "quote": "ssary to fulfil the purposes in this notice unless a longer retention period is required or permitted by law. this includes the purposes of satisfying legal",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/security",
+      "quote": "ess imperative. recognizing the existential threat posed by data breaches, we have implemented stringent measures to safeguard sensitive information. our policy strictly prohibits the storage of customer data on company ",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/.well-known/security.txt",
+      "quote": "Contact: mailto:security@perplexity.ai",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.perplexity.ai/hub/legal/privacy-notice",
+      "quote": "we collect this data to process transactions, comply with laws, manage our business, or provide services. note that we do not use such data for any purposes",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.perplexity.ai/hub/legal/privacy-notice",
+    "security": "https://www.perplexity.ai/hub/security",
+    "trustCenter": "https://trust.perplexity.ai/",
+    "subprocessors": "https://www.perplexity.ai/hub/legal/sub-processor-notification-subscription",
+    "securityTxt": "https://www.perplexity.ai/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.perplexity.ai/hub/legal/privacy-notice",
+    "https://trust.perplexity.ai/",
+    "https://www.perplexity.ai/hub/security",
+    "https://www.perplexity.ai/hub/legal/sub-processor-notification-subscription",
+    "https://www.perplexity.ai/hub/legal/dpa",
+    "https://www.perplexity.ai/hub/legal/responsible-ai",
+    "https://www.perplexity.ai/hub/legal/self-serve-data-options",
+    "https://www.perplexity.ai/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T08:19:26.024Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

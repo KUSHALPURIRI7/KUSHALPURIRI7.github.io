@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "newscatcherapi.com",
+  "reachable": true,
+  "homeUrl": "https://www.newscatcherapi.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.oneleet.com/newscatcher",
+      "quote": "Trust center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+      "quote": "nce security & compliance iso clients f1000-trusted soc2 type ii gdpr-ready see all certificates pricing docs contact sales ap",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/sub-processors",
+      "quote": "Sub-processors | NewsCatcher",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+      "quote": "gh our api — our processing of that data is governed by our data processing addendum and our agreement with that customer, not by this policy. this policy governs o",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+      "quote": "& compliance iso clients f1000-trusted soc2 type ii gdpr-ready see all certificates pricing docs contact sales api dashboard c",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+      "quote": "tate privacy rights if you are a california resident, the ccpa (as amended by the cpra) gives you the right to know the categories and specifi",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+      "quote": "rnment ids, etc.) as query input. to answer queries sent to ai features of the services, we pass them to the ai model and web search providers listed under disclosure of information below. news co",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+      "quote": "d compliance with a legal obligation. data retention we retain personal information for as long as necessary to provide the services, comply with our legal obligations, resolve disputes, a",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+      "quote": "which are available under nda on request. in the event of a security incident affecting your personal information, we will notify affected individuals and/or customers, and relevant authorities, as required b",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.newscatcherapi.com/company/legal/terms-and-conditions",
+      "quote": "represents that it is not located in, organized under the laws of, or ordinarily resident in a country or region subject to comprehensive u.s. sanctions, and is not on, or owned or controlled",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.newscatcherapi.com/company/legal/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.oneleet.com/newscatcher",
+    "subprocessors": "https://www.newscatcherapi.com/company/legal/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.newscatcherapi.com/company/legal/privacy-policy",
+    "https://trust.oneleet.com/newscatcher",
+    "https://www.newscatcherapi.com/company/legal/sub-processors",
+    "https://www.newscatcherapi.com/company/legal/terms-of-service",
+    "https://www.newscatcherapi.com/company/legal/terms-and-conditions",
+    "https://www.newscatcherapi.com/company/legal/dpa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 28,
+  "scannedAt": "2027-01-01T07:54:53.017Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

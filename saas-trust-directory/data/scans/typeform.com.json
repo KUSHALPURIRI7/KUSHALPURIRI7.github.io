@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "typeform.com",
+  "reachable": true,
+  "homeUrl": "https://www.typeform.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.typeform.com/",
+      "quote": "Typeform Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/privacy-policy",
+      "quote": "ur platform-wide security program, which is certified under soc 2 type ii, iso/iec 27001:2022, iso/iec 27017, iso/iec 27018, iso/iec 27701, csa s",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/privacy-policy",
+      "quote": "e security program, which is certified under soc 2 type ii, iso/iec 27001:2022, iso/iec 27017, iso/iec 27018, iso/iec 27701, csa star, and hipaa, and is",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/data-processing-agreement",
+      "quote": "-with- in order to receive notifications for changes in the sub-processor list pursuant to this section. said page includes a current list of approved subproc",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal",
+      "quote": "terms and policies service terms and conditions read data processing agreement read ccpa notice read cookie policy read developer terms and condition",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/privacy-policy",
+      "quote": "me to ask any questions you may have by sending an email to gdpr@typeform.com . we have structured this privacy policy based on the role you pl",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal",
+      "quote": "ms and conditions read data processing agreement read ccpa notice read cookie policy read developer terms and conditions read leg",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/data-processing-agreement",
+      "quote": "timeframes, ensuring transparency and accountability. 2.4 training and awareness. all employees receive mandatory training on security, privacy, and compliance topics. role-specific training is prov",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/service-terms-and-conditions",
+      "quote": ". notwithstanding deletion of the account, the company may retain your data as reasonably necessary for compliance with applicable law or as otherwise set forth in our privacy not",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/data-processing-agreement",
+      "quote": "icles 32 to 36 of the gdpr, if applicable. with respect to data breaches, we will notify you without undue delay upon we becoming aware of a personal data breach affecting personal data and, i",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.typeform.com/legal/privacy-policy",
+      "quote": "isplay name) is stored exclusively in a postgresql database hosted on aws rds within our production vpc. all data at rest is encrypted with aes-256,",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.typeform.com/legal",
+    "security": null,
+    "trustCenter": "https://trust.typeform.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.typeform.com/legal",
+    "https://www.typeform.com/legal/privacy-policy",
+    "https://trust.typeform.com/",
+    "https://www.typeform.com/legal/service-terms-and-conditions",
+    "https://www.typeform.com/legal/data-processing-agreement",
+    "https://www.typeform.com/legal/ccpa-notice"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 27,
+  "scannedAt": "2027-01-01T07:48:06.525Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "honeycomb.io",
+  "reachable": true,
+  "homeUrl": "https://www.honeycomb.io/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.honeycomb.io/",
+      "quote": "honeycomb Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.honeycomb.io/",
+      "quote": "unt and providing support for the service. certifications: soc 2 type 2 , gdpr , hipaa , eu-us data privacy framework , uk extension to eu-us da",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.honeycomb.io/subprocessors",
+      "quote": "Subprocessors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.honeycomb.io/",
+      "quote": "rs list available has cyber insurance will enter into a dpa has a bug bounty or vulnerability disclosure program deletes customer data",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://trust.honeycomb.io/",
+      "quote": "ng support for the service. certifications: soc 2 type 2 , gdpr , hipaa , eu-us data privacy framework , uk extension to eu-us data privacy fra",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.honeycomb.io/privacy",
+      "quote": "cluding, without limitation, california consumers under the california consumer privacy act or “ccpa,”, as well as the california privacy rights act or “cpra”, colorado co",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.honeycomb.io/ai-terms",
+      "quote": "honeycomb intelligence, including, without limitation, the ai model providers set forth therein (“ai providers”). we may use additional third parti",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.honeycomb.io/",
+      "quote": "lable has cyber insurance will enter into a dpa has a bug bounty or vulnerability disclosure program deletes customer data on request has an",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.honeycomb.io/privacy",
+      "quote": "vacy notice and as permitted by applicable data protection laws, including as required pursuant to the eu-u.s. data privacy framework, the uk extension thereto, and the swiss extension",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.honeycomb.io/privacy",
+    "security": "https://docs.honeycomb.io/security-compliance",
+    "trustCenter": "https://trust.honeycomb.io/",
+    "subprocessors": "https://www.honeycomb.io/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.honeycomb.io/privacy",
+    "https://trust.honeycomb.io/",
+    "https://docs.honeycomb.io/security-compliance",
+    "https://www.honeycomb.io/subprocessors",
+    "https://www.honeycomb.io/terms",
+    "https://www.honeycomb.io/ai-terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T08:18:05.928Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

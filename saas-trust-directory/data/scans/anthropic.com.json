@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "anthropic.com",
+  "reachable": true,
+  "homeUrl": "https://www.anthropic.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.anthropic.com/",
+      "quote": "Anthropic Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/legal",
+      "quote": "esource for security certifications and audit reports, like soc 2 type ii reports, and other compliance documentation. visit trust center § 04",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/legal/privacy",
+      "quote": "luding to the united states and the countries listed on our subprocessor list , where laws regarding the protection of personal data may be less stringent th",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/legal",
+      "quote": "t my data, and how long do you keep it? how do i sign the dpa? can i sign an anthropic business associate agreement? can i set up zero da",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/legal/privacy",
+      "quote": "otection law that applies to you. for example, where the eu gdpr or uk gdpr applies, we will respond within one calendar month of receiving a ve",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/legal/privacy",
+      "quote": "olicy for information on how our large language models are ‘trained’ and how personal data obtained from third party sources, including where others may submit personal data wh",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/legal/privacy",
+      "quote": "retention, data lifecycle, and security controls anthropic retains your personal data for as long as reasonably necessary for the purposes and criteria outlined in this privacy policy and explained fur",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/.well-known/security.txt",
+      "quote": "Contact: https://hackerone.com/4f1f16ba-10d3-4d09-9ecc-c721aad90f24/embedded_submissions/new",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.anthropic.com/legal/non-user-privacy-policy",
+      "quote": "only use your personal data in accordance with applicable laws. we use your personal data for the following purposes and rely upon the following lega",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.anthropic.com/legal/privacy",
+    "security": null,
+    "trustCenter": "https://trust.anthropic.com/",
+    "subprocessors": null,
+    "securityTxt": "https://www.anthropic.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.anthropic.com/legal/privacy",
+    "https://www.anthropic.com/legal/non-user-privacy-policy",
+    "https://www.anthropic.com/legal/consumer-health-data-privacy-policy",
+    "https://trust.anthropic.com/",
+    "https://www.anthropic.com/legal",
+    "https://www.anthropic.com/legal/aup",
+    "https://www.anthropic.com/legal/consumer-terms",
+    "https://www.anthropic.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 32,
+  "scannedAt": "2027-01-01T08:15:47.864Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

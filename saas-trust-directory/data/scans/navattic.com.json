@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "navattic.com",
+  "reachable": true,
+  "homeUrl": "https://www.navattic.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.navattic.com/",
+      "quote": "Navattic Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.navattic.com/company/security",
+      "quote": "identity auth0 duo cyberark certified security controls soc 2 type ii with zero exceptions, gdpr compliance and a dpa, so your security revie",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/subprocessors",
+      "quote": "List of Subprocessors | Navattic",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/privacy",
+      "quote": "and - our processing of this information is governed by our data processing agreement with the applicable customer. references in this privacy policy to information",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/privacy",
+      "quote": "act”); (4) personal data, as defined by the european union general data protection regulation (the “gdpr”), and (5) personal information, as defined by canada’s personal inf",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/privacy",
+      "quote": "statutes, the “pii laws”), (2) information protected by the california consumer privacy act (the “ccpa”) and the california online privacy protection act (“caloppa”), (3)",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/subprocessors",
+      "quote": "inc. may engage and use data processors with access to certain customer data (each a “subprocessor”). this page provides important information about the ide",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/privacy",
+      "quote": "he websites. b. emails submitted and used for marketing are retained while navattic pursues relevant marketing efforts. other than as listed above, we will determine the retention period for personal information based on",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/data-processing-agreement",
+      "quote": "ction laws or supervisory authority. 8.6 in the event of a personal data breach, company shall, without undue delay, inform customer of the personal data breach and take such steps as company in its sole",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/privacy",
+      "quote": "r privacy team at privacy@navattic.com related policies responsible disclosure program our program to facilitate the responsible disclosure of possible securi",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.navattic.com/legal/privacy",
+      "quote": "ts, or otherwise challenge our compliance with the privacy laws, by contacting us at privacy@navattic.com. navattic shall respond within at least 30 days, subje",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.navattic.com/legal/privacy",
+    "security": "https://www.navattic.com/company/security",
+    "trustCenter": "https://trust.navattic.com/",
+    "subprocessors": "https://www.navattic.com/legal/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.navattic.com/legal/privacy",
+    "https://www.navattic.com/legal/figma-plugin-privacy-notice",
+    "https://trust.navattic.com/",
+    "https://www.navattic.com/company/security",
+    "https://www.navattic.com/legal/subprocessors",
+    "https://www.navattic.com/legal/terms",
+    "https://www.navattic.com/legal/data-processing-agreement",
+    "https://www.navattic.com/legal"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:53:17.436Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

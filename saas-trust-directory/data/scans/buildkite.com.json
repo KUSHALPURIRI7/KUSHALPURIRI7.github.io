@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "buildkite.com",
+  "reachable": true,
+  "homeUrl": "https://buildkite.com/home/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.buildkite.com/",
+      "quote": "Buildkite Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/security/",
+      "quote": "ult) to inject secrets securely or use buildkite secrets . soc2 compliance buildkite maintains a soc 2 type ii report - an independent audit p",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/legal/subprocessors/",
+      "quote": "Subprocessors | Buildkite",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/legal/terms-of-service/",
+      "quote": "arties will separately execute buildkite’s standard form of data processing addendum. in the event of any conflict between the terms set forth herein and the terms",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/legal/privacy-policy/",
+      "quote": "processing activities will also be subject to the eu or uk general data protection regulation ( gdpr ). buildkite will also comply with the data privacy laws of any other",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/security/",
+      "quote": "e-in-depth approach to keeping your data safe. for more details of our continuous compliance model, please see our trust site . security testing and practices buildkite maintai",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/legal/privacy-policy/",
+      "quote": "regard to the purposes for which it is used. we will only retain personal information for as long as we have a legitimate purpose to do so. buildkite needs to retain personal infor",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/security/",
+      "quote": "y, with remediation prioritized and tracked to completion. bug bounty program we run a private bug bounty program. we welcome people to join by cont",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://buildkite.com/about/legal/privacy-policy/",
+      "quote": "this privacy policy and compliance with applicable privacy laws. this officer may have other duties within our business and also be assisted by internal and external professionals and advisors.",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://buildkite.com/about/legal/privacy-policy/",
+    "security": "https://buildkite.com/about/security/",
+    "trustCenter": "https://trust.buildkite.com/",
+    "subprocessors": "https://buildkite.com/about/legal/subprocessors/",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://buildkite.com/about/legal/privacy-policy/",
+    "https://trust.buildkite.com/",
+    "https://buildkite.com/about/security/",
+    "https://buildkite.com/about/legal/subprocessors/",
+    "https://buildkite.com/about/legal/",
+    "https://buildkite.com/about/legal/terms-of-service/",
+    "https://buildkite.com/about/legal/acceptable-use-policy/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 33,
+  "scannedAt": "2027-01-01T07:49:32.956Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

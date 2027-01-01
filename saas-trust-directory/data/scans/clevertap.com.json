@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "clevertap.com",
+  "reachable": true,
+  "homeUrl": "https://clevertap.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://clevertap.com/security/",
+      "quote": "Security and Compliance | CleverTap - CleverTap",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://clevertap.com/security/",
+      "quote": "auditors. clevertap currently is compliant with gdpr, ccpa, soc 2 type ii, iso 27001, and hipaa. access & workflows limit data access with int",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://clevertap.com/security/",
+      "quote": "rtap currently is compliant with gdpr, ccpa, soc 2 type ii, iso 27001, and hipaa. access & workflows limit data access with internal controls. ev",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://clevertap.com/privacy-policy/",
+      "quote": "to ensure appropriate data protection standards. a current list of sub-processors engaged in connection with the service is available through our trust portal .",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://clevertap.com/privacy-policy/",
+      "quote": "ng is governed by the applicable customer agreement and the data processing addendum; and clevertap does not use customer end user data for its own independent mar",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://clevertap.com/privacy-policy/",
+      "quote": "operates, including but not limited to: the european union general data protection regulation (gdpr); the uk gdpr; the california consumer privacy act as amended by the ca",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://clevertap.com/privacy-policy/",
+      "quote": "neral data protection regulation (gdpr); the uk gdpr; the california consumer privacy act as amended by the california privacy rights act (cpra); the digital personal d",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://clevertap.com/privacy-policy/",
+      "quote": "ecific cookies, third-party providers, purposes of use, and retention periods is available in our cookie policy . 9. data retention clevertap applies data",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://clevertap.com/privacy-policy/",
+      "quote": "t with the principle of least privilege. in the event of a personal data breach affecting customer end user data processed in clevertap’s capacity as a data processor, clevertap will notify the relevant customer without ",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://clevertap.com/privacy-policy/",
+      "quote": "(or “service provider” under applicable u.s. state privacy laws) when providing the service to customers and processing personal data relating to customer end users on their beha",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://clevertap.com/privacy-policy/",
+    "security": "https://clevertap.com/security/",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://clevertap.com/privacy-policy/",
+    "https://clevertap.com/security/",
+    "https://clevertap.com/glossary-list/",
+    "https://clevertap.com/terms-service/",
+    "https://clevertap.com/terms-of-service-for-c4s/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:51:20.497Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "hockeystack.com",
+  "reachable": true,
+  "homeUrl": "https://www.hockeystack.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.hockeystack.com/",
+      "quote": "HockeyStack Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/data-processing-agreement",
+      "quote": "n those contained in this appendix and dpa. ‍ annex iii – list of sub-processors the controller has authorised the use of the following sub-processors: sub-p",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/privacy-policy",
+      "quote": "e use to deliver the hockeystack platform are listed in our data processing agreement . vendors and public institutions. where necessary to make use of services req",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/privacy-policy",
+      "quote": "processing operations in compliance with the european union general data protection regulation (\"gdpr\") and other applicable privacy and data protection laws, including the c",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/privacy-policy",
+      "quote": "applicable privacy and data protection laws, including the california consumer privacy act as amended by the california privacy rights act (\"ccpa\") and other us state pri",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/privacy-policy",
+      "quote": "ough mcp only to fulfill your requests and do not use it to train ai models. the hockeystack chatgpt plugin is read-only. it can retrieve workspace",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/privacy-policy",
+      "quote": "sing is based on consent. all other data described above is retained for as long as necessary for the purposes for which we collected it, or to provide our services, resolve",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/privacy-policy",
+      "quote": "tain a documented incident response plan. in the event of a personal data breach, we will notify affected users and applicable supervisory authorities as required by law, incl",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.hockeystack.com/legal/privacy-policy",
+      "quote": "international transfers hockeystack hosts platform data on aws's eu-central-1 region in frankfurt, germany. data security hockeystack takes a defense-in-depth app",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.hockeystack.com/legal/privacy-policy",
+    "security": "https://security.hockeystack.com/",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.hockeystack.com/legal/privacy-policy",
+    "https://security.hockeystack.com/",
+    "https://www.hockeystack.com/legal/data-processing-agreement",
+    "https://www.hockeystack.com/legal/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 26,
+  "scannedAt": "2027-01-01T07:54:55.977Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

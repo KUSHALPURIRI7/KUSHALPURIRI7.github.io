@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "railway.app",
+  "reachable": true,
+  "homeUrl": "https://railway.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.railway.com/",
+      "quote": "Railway Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.railway.com/",
+      "quote": "equest access to our security documentation. compliance soc 2 type 2 soc 3 hipaa gdpr eu-us dpf swiss-us dpf documents all publ",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.railway.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+      "quote": "Railway Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://railway.com/legal/privacy",
+      "quote": "personal data may be transferred to the u.s. pursuant to a data processing agreement incorporating standard data protection clauses and/or the data privacy framewor",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://railway.com/legal/privacy",
+      "quote": "iceland, you may have additional rights under the eu or uk general data protection regulation (the \"gdpr\") with respect to your personal data, as outlined below. for this s",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://railway.com/legal/privacy",
+      "quote": "wise set forth in applicable data privacy laws, such as the california consumer privacy act, as amended by the california privacy rights act of 2020 (the \"ccpa\"), and othe",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://railway.com/legal/privacy",
+      "quote": "t or storing data is completely secure. data retention we retain personal data about you for as long as necessary to provide you with our services or to perform our business or commercial purpo",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.railway.com/",
+      "quote": "ent privacy policy view more data privacy cookies data breach notifications data privacy officer view more access control data access log",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://railway.com/legal/privacy",
+      "quote": "email legal dpa acceptable use enterprise agreement bug bounty program privacy policy terms of service cookies system status © 2027 railwa",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://railway.com/legal/privacy",
+      "quote": "mbers_en . transfers of personal data the services may be hosted in the united states (\"u.s.\"), the netherlands, singapore, or other location offer",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://railway.com/legal/privacy",
+    "security": "https://trust.railway.com/",
+    "trustCenter": "https://trust.railway.com/",
+    "subprocessors": "https://trust.railway.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://railway.com/legal/privacy",
+    "https://trust.railway.com/",
+    "https://trust.railway.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T08:19:30.348Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

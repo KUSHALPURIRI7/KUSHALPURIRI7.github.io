@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "hotglue.com",
+  "reachable": true,
+  "homeUrl": "https://hotglue.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "Hotglue - Security",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "dates to keep customer applications protected. compliance soc 2 type ii hotglue undergoes an annual independent soc 2 type ii examination cove",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "tions have been accredited under certifications including: iso 27001 soc 1/ssae 16/isae 3402 pci level 1 fisma moderate sarbanes-oxley (sox) ph",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "gages subprocessors to help deliver the services. a current list of subprocessors is available on request. infrastructure hotglue's physical infrastructure is",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "ices for processing personal data on behalf of customers. a data processing addendum (dpa) is available on request. customers can also request that their hotglue en",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "e report is available to customers under nda upon request. gdpr and data processing hotglue maintains gdpr-oriented practices for processing p",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "uction environments. access control access to systems containing customer data is granted on a least-privilege, need-to-know basis and approved by an authoriz",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://hotglue.com/privacy",
+      "quote": "rmation consistent with applicable law. data retention we retain information for as long as necessary to provide the services, comply with legal obligations, resolve disputes, enfor",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": ". for any questions regarding security, please reach out to security@hotglue.io . the hotglue team can rapidly deploy security updates to keep custo",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://hotglue.com/security",
+      "quote": "ustomers can also request that their hotglue environment be hosted in a specific aws region, including eu processing where elected. subprocessors h",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://hotglue.com/privacy",
+    "security": "https://hotglue.com/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://hotglue.com/privacy",
+    "https://hotglue.com/security",
+    "https://hotglue.com/terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 14,
+  "scannedAt": "2027-01-01T07:53:10.020Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

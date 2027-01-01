@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "spade.com",
+  "reachable": true,
+  "homeUrl": "https://spade.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.spade.com/",
+      "quote": "Spade Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://spade.com/security/",
+      "quote": "s controls to deploy our services confidently and safely. soc 2 certified spade’s data protection methods comply with soc 2 standards to ensur",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://spade.com/dpa/",
+      "quote": "ntegrity of personal data in accordance with soc 2 type ii, iso 27001, or a substantially similar standard, and as described at https://spade.com/sec",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://spade.com/privacy/",
+      "quote": "tter social terms of service privacy policy msa sla dpa &copy; spade 2027",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://spade.com/security/",
+      "quote": "2 type ii certified owasp top 10 development standards gdpr-aligned data handling practices report a security concern to report an issu",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://spade.com/dpa/",
+      "quote": "er, and roles 2. processing instructions 3. personnel 4. ccpa limitations on processing 5. security and security incident 6. subprocessing",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://spade.com/dpa/",
+      "quote": "processing the period for which the personal data will be retained, or, if that is not possible, the criteria used to determine that period: personal data will be retained for as long as necessary taking into account the",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://spade.com/dpa/",
+      "quote": "he overall security of personal data or the services. 5.2 security incident . spade will notify client without undue delay and within twenty-four (24) hours of becoming aware of any actual or reasonably suspected unautho",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://spade.com/privacy/",
+      "quote": "on in violation of this privacy policy, you may alert us at security@spade.com. international visitors our website is hosted in the united states (“u",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://spade.com/privacy/",
+      "quote": "t security@spade.com. international visitors our website is hosted in the united states (“u.s.”) and intended for visitors located within the u.s. if",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://spade.com/privacy/",
+    "security": "https://spade.com/security/",
+    "trustCenter": "https://trust.spade.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://spade.com/privacy/",
+    "https://trust.spade.com/",
+    "https://spade.com/security/",
+    "https://spade.com/terms/",
+    "https://spade.com/dpa/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 24,
+  "scannedAt": "2027-01-01T07:54:04.988Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "incident.io",
+  "reachable": true,
+  "homeUrl": "https://incident.io/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.incident.io/",
+      "quote": "incident.io Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://incident.io/security",
+      "quote": "rinciple of incident.io—from our tech to our culture. we're soc 2 type i & ii and gdpr compliant to ensure your data stays safe. visit the trust",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://incident.io/legal/sub-processors",
+      "quote": "Sub-processors | incident.io",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://incident.io/legal/privacy",
+      "quote": "4 go to page terms and conditions service level agreement data processing addendum sub-processors dora addendum privacy policy sms terms vulnerability disclosure",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://incident.io/security",
+      "quote": "o—from our tech to our culture. we're soc 2 type i & ii and gdpr compliant to ensure your data stays safe. visit the trust center vulnerability",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://incident.io/legal/terms",
+      "quote": "d by, controlling, or under common control with a party. \"ai services\" means the machine learning, ai, or generative ai models and related functionalities made available by incident.io within or as part of",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://incident.io/legal/privacy",
+      "quote": "r the purposes of the owner’s legitimate interests shall be retained as long as needed to fulfill such purposes. users may find specific information regarding",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://incident.io/.well-known/security.txt",
+      "quote": "Contact: mailto:security@incident.io",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://incident.io/legal/terms",
+      "quote": "rties; (e) use the services in violation of any applicable laws; (f) access, use or view the services for the purpose of creating a product or service that is",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://incident.io/legal/privacy",
+    "security": "https://incident.io/security",
+    "trustCenter": "https://trust.incident.io/",
+    "subprocessors": "https://incident.io/legal/sub-processors",
+    "securityTxt": "https://incident.io/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://incident.io/legal/privacy",
+    "https://trust.incident.io/",
+    "https://incident.io/security",
+    "https://incident.io/legal/sub-processors",
+    "https://incident.io/legal/terms",
+    "https://incident.io/legal/sla",
+    "https://incident.io/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 14,
+  "scannedAt": "2027-01-01T07:48:11.232Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

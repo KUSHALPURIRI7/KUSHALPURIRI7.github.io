@@ -1,0 +1,16 @@
+# CiteTrust Global SaaS Trust Directory
+
+> Free public index of security and compliance documentation links across 1,150 SaaS and software vendors, maintained by CiteTrust.
+
+- Directory Home: https://kushalpuriri7.github.io/saas-trust-directory/
+- CiteTrust Application: https://citetrust-app.cloud.run
+- Sitemap Index: https://kushalpuriri7.github.io/saas-trust-directory/sitemap.xml
+- Company Page Pattern: https://kushalpuriri7.github.io/saas-trust-directory/c/<slug>/
+- Client Search Index JSON: https://kushalpuriri7.github.io/saas-trust-directory/data/index.json
+- Source Repository: https://github.com/KUSHALPURIRI7/KUSHALPURIRI7.github.io
+
+## What Each Page Contains
+Each vendor page lists only publicly accessible security and compliance resources located by automated checks of public web pages (such as trust centers, security pages, SOC 2 and ISO/IEC 27001 pages, subprocessor lists, Data Processing Addenda, privacy policies, GDPR/CCPA notices, AI data disclosures, retention and breach notice statements, and security contacts), linked directly to the vendor's source URL with a short quoted snippet and the date checked.
+
+## Disclaimer
+Informational only. Pages are generated automatically from public web pages and are not a security audit, certification, legal opinion, or endorsement. Vendors may request an update or removal via https://github.com/KUSHALPURIRI7/KUSHALPURIRI7.github.io/issues/new?template=update-or-remove.yml.

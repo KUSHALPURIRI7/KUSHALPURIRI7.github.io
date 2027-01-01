@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "exa.ai",
+  "reachable": true,
+  "homeUrl": "https://exa.ai/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.exa.ai/",
+      "quote": "exa.ai Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://exa.ai/use-cases/legal",
+      "quote": "the live web, with a source citation behind every answer. soc 2 type ii zero data retention start building talk to sales what happens if a",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://exa.ai/use-cases/legal",
+      "quote": "s. upgrade to growth enterprise agreements baa, a custom dpa, and custom data-security arrangements. data for legal, built into the index",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://exa.ai/use-cases/legal",
+      "quote": "controls for security, availability, and confidentiality. gdpr eu data residency available; data-subject rights and lawful-basis handling hon",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://exa.ai/use-cases/legal",
+      "quote": "broker locatesmarter $116,490 under the delete act and the ccpa [ 3 ] . an unregistered data broker owes $200 for each day it fails to register",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://exa.ai/privacy-policy",
+      "quote": "used to improve our products and technology, including by training and fine-tuning models that power our services for submitting personal information to us, please use",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://exa.ai/security",
+      "quote": "exa labs vulnerability disclosure policy exa site index fetch the exa site index at: https://exa.ai/llms.txt",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://exa.ai/privacy-policy",
+      "quote": "nsidered \"personal information\" under certain data privacy laws, we have nevertheless described how we collect, use and disclose such information in this privacy policy, so that you have an unde",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://exa.ai/privacy-policy",
+    "security": "https://exa.ai/security",
+    "trustCenter": "https://trust.exa.ai/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://exa.ai/privacy-policy",
+    "https://exa.ai/privacy-policy/california-privacy-disclosure",
+    "https://trust.exa.ai/",
+    "https://exa.ai/security",
+    "https://exa.ai/use-cases/legal"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:53:47.912Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

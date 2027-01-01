@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "stacksync.com",
+  "reachable": true,
+  "homeUrl": "https://www.stacksync.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.stacksync.com/security",
+      "quote": "Security & Trust: SOC 2, ISO 27001, HIPAA | Stacksync",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.stacksync.com/security",
+      "quote": "security & trust: soc 2, iso 27001, hipaa | stacksync skip to content we’ve partnered with supabase",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.stacksync.com/security",
+      "quote": "security & trust: soc 2, iso 27001, hipaa | stacksync skip to content we’ve partnered with supabase to make da",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://docs.stacksync.com/security-and-other-resources/security/subprocessors",
+      "quote": "Subprocessors | Security and Other Resources | Stacksync Documentation",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://docs.stacksync.com/security-and-other-resources/legal/privacy-notice",
+      "quote": "ee and applicant privacy notice acceptable use policy (aup) data processing addendum (dpa) ai addendum referral program policy stacksync certified partner program t",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://docs.stacksync.com/security-and-other-resources/legal/global-employee-and-applicant-privacy-notice",
+      "quote": "ata subject have certain rights under chapter iii of the eu general data protection regulation (gdpr), depending on the legal basis and the purpose of the processing, in part",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.stacksync.com/security",
+      "quote": "s associate agreement for hipaa workloads, and covers gdpr, ccpa and dpf transfers. it encrypts data with tls 1.2+ in transit and aes-256 at res",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://docs.stacksync.com/security-and-other-resources/legal/privacy-notice",
+      "quote": "e. we do not use it for advertising, ad personalization, or training generalized ai/ml models. we do not allow human access to your google user data except (a) wit",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://docs.stacksync.com/security-and-other-resources/legal/privacy-notice",
+      "quote": "its compliance with the dpf principles. 12. security and retention we implement appropriate technical and organizational security measures. personal data is retained only for as long as needed for the purposes outlined o",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://docs.stacksync.com/security-and-other-resources/legal/privacy-notice",
+      "quote": "to the risk of processing your personal data. stacksync is hosted on leading cloud service providers (linked on our security page at https://stacksy",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://docs.stacksync.com/security-and-other-resources/legal/privacy-notice",
+    "security": "https://www.stacksync.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://docs.stacksync.com/security-and-other-resources/security/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://docs.stacksync.com/security-and-other-resources/legal/privacy-notice",
+    "https://docs.stacksync.com/security-and-other-resources/legal/global-employee-and-applicant-privacy-notice",
+    "https://www.stacksync.com/security",
+    "https://docs.stacksync.com/security-and-other-resources/security/subprocessors",
+    "https://docs.stacksync.com/security-and-other-resources/legal/terms-of-service-and-conditions-tc",
+    "https://docs.stacksync.com/security-and-other-resources/legal/service-consumption-tables",
+    "https://docs.stacksync.com/security-and-other-resources/legal/acceptable-use-policy-aup"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 26,
+  "scannedAt": "2027-01-01T07:56:03.882Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

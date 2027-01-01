@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "onetrust.com",
+  "reachable": true,
+  "homeUrl": "https://www.onetrust.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.onetrust.com/trust/",
+      "quote": "OneTrust Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.onetrust.com/privacy/",
+      "quote": ") is iso/iec 27001:2013 and iso/iec 27701:2019 certified. soc 2 onetrust, llc and onetrust technology limited have been audited and received",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.onetrust.com/privacy/",
+      "quote": "how we secure your personal information clear filters iso/iec 27001:2013 and 27701:2019 certified onetrust llc’s integrated management system (im",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://legal.onetrust.com/",
+      "quote": "aw. the list of onetrust subprocessors is maintained on the subprocessor page . updates to the subprocessors list are made available to customers at least th",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.onetrust.com/trust/",
+      "quote": "ght-medium\\\">contracts &amp; legal documents<br>\\r\\n </span>dpa, msa, scc, etc.</span></p>\\r\\n\"}}\" id=\"text-a845d4e737\" class=\"cmp-text\"> cont",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.onetrust.com/privacy/",
+      "quote": "rity & risk teams ai and platform teams by regulation gdpr us privacy eu ai act view all regulatory solutions platform back onetr",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.onetrust.com/privacy/",
+      "quote": "nal information that could be considered a ‘sale’ under the california consumer privacy act (amended by the california privacy rights act). we may share and disclose infor",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.onetrust.com/privacy/",
+      "quote": "ai and platform teams by regulation gdpr us privacy eu ai act view all regulatory solutions platform back onetrust platform platform o",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://legal.onetrust.com/",
+      "quote": "ities for data minimization (for example, auto-deletion and retention periods) and onetrust encourages its customers to configure the services to reduce the",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://legal.onetrust.com/",
+      "quote": "ivacy regulations such as the ccpa (and other u.s. privacy laws), eu gdpr, swiss fadp, and uk gdpr and industry standards. the master terms incorporate the onetrust dpa. the dpa lays down",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.onetrust.com/privacy/",
+    "security": "https://www.onetrust.com/trust/",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.onetrust.com/privacy/",
+    "https://www.onetrust.com/privacy-notice/",
+    "https://www.onetrust.com/trust/",
+    "https://www.onetrust.com/glossary/",
+    "https://www.onetrust.com/about-us/legal/",
+    "https://legal.onetrust.com/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 40,
+  "scannedAt": "2027-01-01T08:19:30.040Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

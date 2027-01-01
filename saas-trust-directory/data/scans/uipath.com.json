@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "uipath.com",
+  "reachable": true,
+  "homeUrl": "https://www.uipath.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.uipath.com/",
+      "quote": "UiPath Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.uipath.com/",
+      "quote": "m/legal/trust-and-security ). compliance soc 1 type 2 soc 2 type 2 iso/iec 42001:2023 iso/iec 27001:2022 iso/iec 27001 soa iso/iec",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.uipath.com/",
+      "quote": "liance soc 1 type 2 soc 2 type 2 iso/iec 42001:2023 iso/iec 27001:2022 iso/iec 27001 soa iso/iec 27017:2015 iso/iec 27018:2019 iso 9001:2",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+      "quote": "st for business efficiency and growth. please find here the list of sub-processors we use for such processing. personal data such as name, e-mail address, associ",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.uipath.com/ja/legal/trust-and-security/privacy-policy",
+      "quote": "swiss-u.s.dpfに依拠して受領される個人データの当社の取扱いに関する未解決の苦情について、euデータ保護機関（dpa）、英国の情報コミッショナーオフィス（ico）及びスイス連邦データ保護情報コミッショナー（fdpic）の設置する委員会と協力し、それぞれの助言に従うことを約束し",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+      "quote": "old the personal data protection principles provided by the gdpr even for non-eu uipath entities. terms like “ personal data ”, “ processor ”, “",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+      "quote": "e a resident of the state of california, as provided by the ccpa. if legally required we may also provide personal data to third parties in t",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+      "quote": "uipath does not use google api data to develop, improve or train generalized or non-personalized ai and/or ml models, and does not transfer it to third parties for that purpose. u",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+      "quote": "ur internal policies and procedures regarding personal data retention. this means that we retain different categories of data for different periods of time depending on the type of data, the category of data subject to w",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.uipath.com/.well-known/security.txt",
+      "quote": "Contact: security@uipath.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.uipath.com/",
+    "subprocessors": null,
+    "securityTxt": "https://www.uipath.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.uipath.com/legal/trust-and-security/privacy-policy",
+    "https://www.uipath.com/ja/legal/trust-and-security/privacy-policy",
+    "https://trust.uipath.com/",
+    "https://www.uipath.com/legal/trust-and-security",
+    "https://www.uipath.com/legal/trust-and-security/legal-terms",
+    "https://www.uipath.com/legal/trust-and-security/report/delete-account-data",
+    "https://www.uipath.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 30,
+  "scannedAt": "2027-01-01T08:19:45.654Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

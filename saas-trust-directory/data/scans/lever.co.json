@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "lever.co",
+  "reachable": true,
+  "homeUrl": "https://www.lever.co/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "Security | Lever",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "and practices have been independently verified against the soc 2 and iso 27001 framework. the security strategy and compliance initiatives at e",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "ices have been independently verified against the soc 2 and iso 27001 framework. the security strategy and compliance initiatives at employ are dire",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.employinc.com/sub-processors",
+      "quote": "Sub-Processors | Employ | Employ Inc.",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.lever.co/legal",
+      "quote": "xt & acceptable use policy addendum security exhibit gdpr data processing addendum cpra data processing addendum pdf presigned gdpr data processing addendum and",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "can be requested by contacting customer support or sales. gdpr & ccpa lever by employ's information security parameters comply with the gener",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "requested by contacting customer support or sales. gdpr & ccpa lever by employ's information security parameters comply with the general data",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "ance window. data backup and recovery employ performs a daily backup of all customer data where all backup data is stored encrypted in amazon s3 using aes-256 encryption",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "ed data as needed. data retention lever by employ's data retention for the lever by employ platform period is a rolling 6 months for application logs and system logs. lever by employ customers can configure d",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "and deviations from security best practices. responsible vulnerability disclosure if you would like to report a vulnerability or have any security concerns with",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.lever.co/security",
+      "quote": "hysical security lever by employ uses amazon web services (aws) — us-west2 and eu-central1 regions. employ does not have physical access to the aws data centers. for our corpor",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": null,
+    "security": "https://www.lever.co/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.employinc.com/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.lever.co/security",
+    "https://www.employinc.com/sub-processors",
+    "https://www.lever.co/legal",
+    "https://www.lever.co/legal/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [
+    "No privacy policy page was found; text signals were checked on the pages that were reachable."
+  ],
+  "requests": 27,
+  "scannedAt": "2027-01-01T08:18:45.470Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

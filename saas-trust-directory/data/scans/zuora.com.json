@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "zuora.com",
+  "reachable": true,
+  "homeUrl": "https://www.zuora.com/",
+  "score": 4,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.zuora.com/",
+      "quote": "Zuora Status",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.zuora.com/privacy-statement/",
+      "quote": "please e-mail privacy@zuora.com . data retention we will retain your information for as long as needed to provide you services and fulfill the purposes described in this state",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.zuora.com/solutions/zuora-platform/security/",
+      "quote": "fied a vulnerability, please submit your report through our bug bounty program below. report vulnerability your journey starts here as your cust",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.zuora.com/solutions/zuora-platform/security/",
+      "quote": "e security options for granular environment permissions and data residency requirements. global business management run your globally distributed busi",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.zuora.com/privacy-statement/",
+    "security": "https://www.zuora.com/solutions/zuora-platform/security/",
+    "trustCenter": "https://trust.zuora.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.zuora.com/privacy-statement/",
+    "https://trust.zuora.com/",
+    "https://www.zuora.com/solutions/zuora-platform/security/"
+  ],
+  "robotsSkipped": [
+    "https://zuora.okta.com/app/zuora_wordpressprodsso_2/exk19grgu8sSpOazn1d8/sso/saml?SAMLRequest=jVJNT%2BMwEP0rke%2BJ4yylwWqKulRoK7FLRQuHvVSOMw0WyTjrcQjLr8dtthJ7ACH54pk3mvcxs8uXtomewZGxWDCRpCwC1LYyWBfsfnsd5%2BxyPiPVNp1c9P4R7%2BBPD%2BSjMIckj42C9Q6lVWRIomqBpNdys%2Fh5I7MklZ2z3mrbsHHkc7AiAucDFxatlgXblVOdajGZ6G%2FnWQ4l5GKvS5GJ6eR8CrCHvUjLXGfl2RmLHk4qsoOKFVEPKySv0IdSmk3jVIS3TXMpLuQk%2F82i9T9q3w2Ogj%2BjVo4gkj%2B223W8vt1sWbQ40b2ySH0LbgPu2Wi4v7sp2KP3HUnOh2FIXnvrVKJty4cuVlVrkLNoGXw0qPyR9Ak9Iu2TH%2BGq68bSbrCu6hwQBUMrIrvLOLw8iYva1X1Om%2B5WvaKoch5a%2FBALG2OTRyPcu7y%2BmsD8QwHaogf0vGv62iDxIMeENtYQHxbEWRpTsKoJX1NjbJHP%2BDsup3v6FZavlmvbGP03WjSNHa4cKA8F864HFl1b1yr%2FMV2RiGPFVPH%2BCJU9Ugfa7A1UjM%2FHpf%2Ff7fwN&RelayState=%2Fprivacy-statement%2F&redirect_to=https://www.zuora.com/privacy-statement/"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 20,
+  "scannedAt": "2027-01-01T08:20:16.582Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

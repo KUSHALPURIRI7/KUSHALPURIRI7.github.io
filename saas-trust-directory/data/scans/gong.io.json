@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "gong.io",
+  "reachable": true,
+  "homeUrl": "https://www.gong.io/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.gong.io/",
+      "quote": "Gong Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.gong.io/",
+      "quote": "27018:2019 iso/iec 27701 iso/iec 42001:2023 pci dss soc 2 tx-ramp level 2 documents all public private get access bulk download",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.gong.io/",
+      "quote": "r. compliance csa star csa star level 1 eu-us dpf iso/iec 27001 iso/iec 27017:2015 iso/iec 27018:2019 iso/iec 27701 iso/iec 42001:2023",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/sub-processors",
+      "quote": "Sub Processors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/privacy-policy",
+      "quote": "truction of the respective customer, in accordance with our data processing addendum with them. accordingly, this privacy policy (which describes gong’s privacy and",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/privacy-policy",
+      "quote": "y applicable law, including but not limited to the eu or uk general data protection regulation (gdpr), the brazilian data protection act (lgpd), the ccpa, or the swiss federa",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/privacy-policy",
+      "quote": "essing addendum with the customer. for the purposes of the california consumer privacy act (“ ccpa ”), in the last 12 months, we may have collected the following categori",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/privacy-policy",
+      "quote": "nd other employment-related information. personal data contained in customer data which is provided by our customers or processed on their behalf and under their",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/privacy-policy",
+      "quote": "s as indicated in section ‎11 below. 4. data retention we retain personal data for as long as we deem it as reasonably necessary in order to maintain and expand our relationship and provide you with our servi",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/data-processing-addendum",
+      "quote": "tion reports commonly made available to gong customers. 8. personal data breach management and notification 8.1. gong will maintain security incident management policies and proce",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.gong.io/",
+      "quote": "data elements data erasure view more app security responsible disclosure penetration testing secure development training infrastructure status m",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.gong.io/legal/privacy-policy",
+      "quote": "). 10. data controller/processor certain data protection laws and regulations, such as the eu gdpr, uk gdpr, the brazilian data protection act, and the ccpa, typically disti",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.gong.io/legal/privacy-policy",
+    "security": "https://www.gong.io/platform/trust",
+    "trustCenter": "https://trust.gong.io/",
+    "subprocessors": "https://www.gong.io/legal/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.gong.io/legal/privacy-policy",
+    "https://trust.gong.io/",
+    "https://www.gong.io/platform/trust",
+    "https://www.gong.io/legal/sub-processors",
+    "https://www.gong.io/legal/terms-and-conditions",
+    "https://www.gong.io/legal/data-processing-addendum",
+    "https://www.gong.io/blog/ai-governance-operating-discipline"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:49:16.354Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

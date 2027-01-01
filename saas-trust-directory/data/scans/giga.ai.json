@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "giga.ai",
+  "reachable": true,
+  "homeUrl": "https://giga.ai/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.giga.ai/",
+      "quote": "Giga Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://giga.ai/privacy-policy",
+      "quote": "verse impacts contact us cookie declaration compliant soc 2 type ii (aicpa) independently audited security, availability, and confidentiali",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://giga.ai/privacy-policy",
+      "quote": "tandard ensuring responsible ai development and governance. iso 27001 global standard for information security management and data protection. pci ds",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://giga.ai/data-processing-addendum",
+      "quote": "subprocessors is maintained at https://trust.giga.ai/ (the “subprocessor list”). 6.2 giga will enter into a written agreement with each subprocessor imposi",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://giga.ai/privacy-policy",
+      "quote": "of service enterprise pilot terms prohibited use policy data processing addendum your privacy choices do not sell or share my personal information © 2026 gi",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://giga.ai/privacy-policy",
+      "quote": "n and definitions collecting and using your personal data gdpr privacy ccpa/cpra privacy notice (california privacy rights) children's priva",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://giga.ai/privacy-policy",
+      "quote": "ons collecting and using your personal data gdpr privacy ccpa/cpra privacy notice (california privacy rights) children's privacy link to ot",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://giga.ai/enterprise-pilot-terms",
+      "quote": "ll not use customer materials submitted during the pilot to train or improve any ai or machine learning models, other than as strictly necessary for giga to provide the pilot services",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://giga.ai/privacy-policy",
+      "quote": "nsent. retention of your personal data the company will retain your personal data only for as long as is necessary for the purposes set out in this privacy policy. we will retain and use your pe",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://giga.ai/data-processing-addendum",
+      "quote": "will notify customer without undue delay upon confirming a security incident, providing customer with reasonable information relating to such security incident, including information required to be provided by giga to cu",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://giga.ai/data-processing-addendum",
+      "quote": "be interpreted consistent with applicable data protection laws, and includes “personal data” under european data protection laws, “personal information” under the ccpa, and “persona",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://giga.ai/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.giga.ai/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://giga.ai/privacy-policy",
+    "https://trust.giga.ai/",
+    "https://giga.ai/terms-of-service",
+    "https://giga.ai/enterprise-pilot-terms",
+    "https://giga.ai/data-processing-addendum"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:55:42.648Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

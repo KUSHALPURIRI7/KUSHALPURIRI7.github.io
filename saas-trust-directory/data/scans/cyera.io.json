@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "cyera.io",
+  "reachable": true,
+  "homeUrl": "https://www.cyera.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.cyera.io/",
+      "quote": "Cyera Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://security.cyera.io/",
+      "quote": "iso/iec 27018:2025 fedramp high ens rd311/2022 high soc 2 c5 gdpr ccpa hipaa pci dss eu-us dpf vpat acn cyera is review",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://security.cyera.io/",
+      "quote": "hout cyera's specific prior written consent. compliance iso/iec 27001:2022 iso/iec 42001:2023 iso/iec 27017:2015 iso/iec 27018:2025 fedramp h",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://security.cyera.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=title",
+      "quote": "Cyera Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.cyera.com/legal/privacy-policy",
+      "quote": "customer under our master saas agreement (“agreement”) and data processing addendum (“dpa”) thereto, the terms of the agreement and dpa will govern our processing",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.cyera.com/legal/privacy-policy",
+      "quote": "ple, the legal basis in the table below is only relevant to gdpr- and lgpd-protected individuals. important note : nothing in this privacy polic",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.cyera.com/legal/privacy-policy",
+      "quote": "above). additional information for california residents ‍ ccpa . if you are a california resident, the california consumer privacy act (“ccpa”",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.cyera.com/legal/privacy-policy",
+      "quote": "whether raw, aggregated, anonymized or derived, to create, train or improve foundational or generalized artificial intelligence or machine learning models. where platform features use ai to process google us",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.cyera.com/legal/privacy-policy",
+      "quote": "ediately if you expect unauthorized use of your account. ‍ retention of your personal data . your personal data will be stored for as long as we need to maintain it for legitimate business purposes or you send us a valid",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://security.cyera.io/",
+      "quote": "urity integrations view more data privacy cookies data breach notifications data into system ai ai acceptable use policy ai capabilities an",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.cyera.com/legal/privacy-policy",
+      "quote": "“targeted advertising” under applicable u.s. state privacy laws for which you have a right to opt out by using the cookie icon on our website. this does not apply to google user data, whi",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.cyera.com/legal/privacy-policy",
+    "security": "https://security.cyera.io/",
+    "trustCenter": null,
+    "subprocessors": "https://security.cyera.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=title",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.cyera.com/legal/privacy-policy",
+    "https://security.cyera.io/",
+    "https://security.cyera.io/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=title",
+    "https://security.cyera.io/?itemName=business_continuity&itemUid=d07ed677-95eb-4172-8946-8b0628310027&itemname=overview&source=click",
+    "https://security.cyera.io/?itemName=business_continuity&itemUid=d04f3376-ffef-40fd-badb-d9b4d9e6b8ab&itemname=overview&source=click",
+    "https://security.cyera.io/?itemName=business_continuity&itemUid=ffcd773e-b889-46d3-a297-dbb30ef96da0&itemname=overview&source=click"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T07:49:25.650Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

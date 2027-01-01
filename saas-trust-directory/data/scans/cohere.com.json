@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "cohere.com",
+  "reachable": true,
+  "homeUrl": "https://cohere.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://cohere.com/security",
+      "quote": "AI Security and Data Protection | Cohere",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://cohere.com/security",
+      "quote": "m is hosted on industry-leading cloud infrastructure and is soc 2 type ii compliant our advanced threat detection systems continuously monitor",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://cohere.com/model-training-privacy-notice",
+      "quote": "rols for information security and ai management through our iso 27001 and iso 42001 certifications; safety mitigations and evaluations to identify,",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trustcenter.cohere.com/subprocessors",
+      "quote": "Cohere Inc | Trust Center",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://cohere.com/privacy",
+      "quote": "ions of the enterprise agreement and, where applicable, the data processing addendum entered into between the parties. 2. collection and use of personal informati",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://cohere.com/privacy",
+      "quote": "information based on the following legal grounds under the gdpr and uk gdpr: purpose categories of personal information legal bases sec",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://cohere.com/privacy",
+      "quote": "personal information or practices that are exempt from the california consumer privacy act (“ ccpa ”), and it does not cover personal information about individuals who re",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://cohere.com/privacy",
+      "quote": "ivities of our research lab, cohere labs, as well as in certain cases use of our hosted ai models and products (“ cohere products ”) available via the cohere api saas platform",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://cohere.com/privacy",
+      "quote": "personal information consistent with applicable laws. we retain personal information only for as long as necessary to fulfill the purposes for which it was collected, to meet business or legal r",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://cohere.com/security",
+      "quote": "ystems? let us know and you could get a reward. the cohere bug bounty program is designed to recognize the community’s support in protecting our user",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://cohere.com/privacy",
+      "quote": "w and regulations. when we have a legal obligation under laws outside the eu/uk or our processing is not pursuant to a legal obligation, we have a legitimat",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://cohere.com/privacy",
+    "security": "https://cohere.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://trustcenter.cohere.com/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://cohere.com/privacy",
+    "https://cohere.com/model-training-privacy-notice",
+    "https://cohere.com/archived-privacy-policy",
+    "https://cohere.com/security",
+    "https://trustcenter.cohere.com/subprocessors",
+    "https://cohere.com/legal",
+    "https://cohere.com/terms-of-use"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:50:10.256Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

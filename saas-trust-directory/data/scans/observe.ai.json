@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "observe.ai",
+  "reachable": true,
+  "homeUrl": "https://www.observe.ai/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.observe.ai/",
+      "quote": "HyperComply",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.observe.ai/contact-center-security",
+      "quote": "and standards, including iso 27001, pci dss, gdpr ccpa and soc 2 type 2, to strike a balance between low-security control friction and maintaini",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.observe.ai/contact-center-security",
+      "quote": "and global data privacy practices and standards, including iso 27001, pci dss, gdpr ccpa and soc 2 type 2, to strike a balance between low-security",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.observe.ai/web-privacy-policy",
+      "quote": "tions are set out in our contracts with them, including our data processing addendum - not in this privacy policy. if your personal information is included in custo",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.observe.ai/web-privacy-policy",
+      "quote": "e eea, uk, and switzerland this section applies if the eu general data protection regulation (\"gdpr\"), the uk gdpr, or the swiss federal act on data protection applies to o",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.observe.ai/web-privacy-policy",
+      "quote": "ivacy laws. it serves as our notice at collection under the california consumer privacy act, as amended (\"ccpa\"). ‍ personal information collected and disclosed in the pa",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.observe.ai/web-privacy-policy",
+      "quote": "ot use personal data collected under this privacy policy to train large language models or other artificial intelligence models. we do not make decisions about you based solely on automated processin",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.observe.ai/web-privacy-policy",
+      "quote": "tions, resolve disputes, and enforce our agreements. to set retention periods, we consider the amount, nature, and sensitivity of the information, the risk",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.observe.ai/contact-center-security",
+      "quote": "to report a potential security issue, please contact us at security@observe.ai . see observe.ai in action schedule a demo schedule a demo the",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.observe.ai/contact-center-security",
+      "quote": "liable infrastructure. observe.ai uses amazon web services (aws), exclusively, for the hosting of staging and production environments. which provides al",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.observe.ai/web-privacy-policy",
+    "security": "https://www.observe.ai/contact-center-security",
+    "trustCenter": "https://trust.observe.ai/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.observe.ai/web-privacy-policy",
+    "https://trust.observe.ai/",
+    "https://www.observe.ai/contact-center-security",
+    "https://www.observe.ai/platform/trust-security-responsible-ai",
+    "https://www.observe.ai/terms"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:51:01.195Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

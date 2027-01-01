@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "vapi.ai",
+  "reachable": true,
+  "homeUrl": "https://vapi.ai/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.vapi.ai/",
+      "quote": "Vapi Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://security.vapi.ai/",
+      "quote": "n. compliance ccpa iso/iec 42001 soa gdpr hipaa soc 2 iso/iec 27001 soa iso/iec 27001:2022 iso/iec 42001:2023 pci dss v4.0.1",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://security.vapi.ai/",
+      "quote": "pliance ccpa iso/iec 42001 soa gdpr hipaa soc 2 iso/iec 27001 soa iso/iec 27001:2022 iso/iec 42001:2023 pci dss v4.0.1 soc 3 vapi i",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://security.vapi.ai/?ai=nucleitest&itemName=risk_profile&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&rf=%2F%2Foast.pro&sk=nucleitest&source=click&wpedon-stripe-checkout-redirect=1",
+      "quote": "Vapi Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://security.vapi.ai/",
+      "quote": "ocessors ), made in accordance with section 3.2 of the vapi data processing addendum (the “dpa”). details of the update vapi is adding the following subprocesso",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://vapi.ai/privacy",
+      "quote": "support, in accordance with applicable regulations like the gdpr. use of data vapi inc. uses the collected data for various purposes: to pr",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://vapi.ai/privacy",
+      "quote": "of your web browser. your data protection rights under the california consumer privacy act (ccpa) if you are a california resident, you are entitled to learn what data w",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://vapi.ai/privacy",
+      "quote": "e sample phrases, knowledge base content, dialog flows, and ai model parameters. assistant data is kept for as long as the customer maintains their",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://vapi.ai/privacy",
+      "quote": "es for which it was collected. retention of data we will retain your personal data only for as long as is necessary for the purposes set out in this privacy policy. we will retain and use your pe",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://security.vapi.ai/",
+      "quote": "encryption-at-rest encryption-in-transit data privacy data breach notifications privacy whitepaper access control data access logging passwor",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://security.vapi.ai/",
+      "quote": "ities and improve our products and services. databricks is hosted in the united states and is subject to appropriate contractual, security, and priv",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://vapi.ai/privacy",
+    "security": "https://security.vapi.ai/",
+    "trustCenter": null,
+    "subprocessors": "https://security.vapi.ai/?ai=nucleitest&itemName=risk_profile&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&rf=%2F%2Foast.pro&sk=nucleitest&source=click&wpedon-stripe-checkout-redirect=1",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://vapi.ai/privacy",
+    "https://security.vapi.ai/",
+    "https://security.vapi.ai/?ai=nucleitest&itemName=risk_profile&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&rf=%2F%2Foast.pro&sk=nucleitest&source=click&wpedon-stripe-checkout-redirect=1",
+    "https://vapi.ai/terms-of-service",
+    "https://vapi.ai/",
+    "https://security.vapi.ai/?ai=nucleitest&itemName=legal&itemUid=c6baf16e-0c50-44c4-accb-ff002acb78dd&rf=%2F%2Foast.pro&sk=nucleitest&source=click&wpedon-stripe-checkout-redirect=1"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:52:57.690Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

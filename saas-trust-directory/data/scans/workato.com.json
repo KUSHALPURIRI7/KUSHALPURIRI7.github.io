@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "workato.com",
+  "reachable": true,
+  "homeUrl": "https://www.workato.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.workato.com/",
+      "quote": "Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal/sub-processors",
+      "quote": "Workato — Connect your apps. Automate your work. | Workato",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal",
+      "quote": "agreements terms of service embedded edition agreement data processing addendum subprocessors embedded software supplemental terms additional product terms",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal/website-privacy-policy",
+      "quote": "controller for your personal data. for the purposes of the gdpr, workato, inc. is established in the eea through and workato europe, s.a., with",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal/website-privacy-policy",
+      "quote": "ited states, attn: legal. moreover, we are required by the california consumer privacy act of 2018 (“ccpa”) to provide this ccpa notice to california residents to explain",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal/terms-of-service",
+      "quote": "t in no event will workato use the account holder data to train or improve any models, except with account holder’s prior written permission or instruction. (b) pl",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal/website-privacy-policy",
+      "quote": "ns 13-15 for more details. 8. data retention workato will retain your personal information for a period of time consistent with the original purpose of collection (see the “use of per",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal/website-privacy-policy",
+      "quote": "al information will be deleted. 9. incident management and data breach notification if workato becomes aware of and determines that an incident involving p",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal",
+      "quote": "licy third party code of conduct accessibility statement responsible disclosure us (english) us (english) singapore hong kong 대한민국 (한국어) 日本 (日本語) philippines",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.workato.com/legal/website-privacy-policy",
+      "quote": "privacy policy, subject to its compliance with applicable laws. workato may conduct manual review of its use of these technologies, including the output generated by these technologies.",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.workato.com/legal",
+    "security": "https://www.workato.com/legal/security",
+    "trustCenter": "https://trust.workato.com/",
+    "subprocessors": "https://www.workato.com/legal/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.workato.com/legal",
+    "https://www.workato.com/legal/website-privacy-policy",
+    "https://trust.workato.com/",
+    "https://www.workato.com/legal/security",
+    "https://www.workato.com/legal/sub-processors",
+    "https://www.workato.com/legal/terms-of-service",
+    "https://www.workato.com/legal/embedded-edition-agreement",
+    "https://www.workato.com/legal/dpa"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 24,
+  "scannedAt": "2027-01-01T08:19:59.607Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

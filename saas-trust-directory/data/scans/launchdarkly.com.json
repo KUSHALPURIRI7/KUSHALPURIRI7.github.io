@@ -1,0 +1,133 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "launchdarkly.com",
+  "reachable": true,
+  "homeUrl": "https://launchdarkly.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/security/",
+      "quote": "Trust, security, and privacy. | LaunchDarkly",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/security/",
+      "quote": "standards. total peace of mind. launchdarkly trust center soc 2 type ii trust services principles iso 27001 information security manageme",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/security/",
+      "quote": "trust center soc 2 type ii trust services principles iso 27001 information security management system fedramp authorized federal risk an",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/subprocessors/",
+      "quote": "List of Subprocessors | LaunchDarkly",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/privacy/",
+      "quote": "tform readiness security program addendum privacy policy data processing addendum end of life policy list of subprocessors code of conduct support terms and",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/security/",
+      "quote": "a privacy program in accordance with privacy laws including gdpr and ccpa. launchdarkly provides comprehensive privacy and security protections",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/security/",
+      "quote": "program in accordance with privacy laws including gdpr and ccpa. launchdarkly provides comprehensive privacy and security protections that ena",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/policies/subscription-terms/",
+      "quote": "e care). launchdarkly represents and warrants that it will maintain the confidentiality of customer data and, except as required by applicable law, will not disclose customer data to a",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/privacy/",
+      "quote": "for which it is processed. the length of time for which we retain information depends on the purposes for which we collected and use it and your choices, after which time we may delete and/or aggregate it. we may also re",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/privacy/",
+      "quote": "or someone else’s data is no longer secure, please contact security@launchdarkly.com . 8. data retention we keep your information for the time n",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://launchdarkly.com/privacy/",
+      "quote": "use and disclose this data, subject to applicable law. the laws of some jurisdictions such as the laws of the european economic area and the united kingdom require data controllers to tell you",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://launchdarkly.com/privacy/",
+    "security": "https://launchdarkly.com/security/",
+    "trustCenter": null,
+    "subprocessors": "https://launchdarkly.com/subprocessors/",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://launchdarkly.com/privacy/",
+    "https://launchdarkly.com/policies/privacy/",
+    "https://launchdarkly.com/security/",
+    "https://launchdarkly.com/subprocessors/",
+    "https://launchdarkly.com/policies/subscription-terms/",
+    "https://launchdarkly.com/terms-of-service/",
+    "https://launchdarkly.com/policies/subscription-terms-enterprise/"
+  ],
+  "robotsSkipped": [
+    "https://app.vanta.com/launchdarkly.com/trust/gu6fblhdgsyexg8g2xsj0",
+    "https://app.vanta.com/launchdarkly.com/trust/gu6fblhdgsyexg8g2xsj0"
+  ],
+  "notes": [
+    "Skipped 2 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 17,
+  "scannedAt": "2027-01-01T07:46:57.509Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

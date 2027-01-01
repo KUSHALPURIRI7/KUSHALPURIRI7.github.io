@@ -1,0 +1,131 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "cultureamp.com",
+  "reachable": true,
+  "homeUrl": "https://www.cultureamp.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/trust",
+      "quote": "Culture Amp Trust Home | Culture Amp",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/privacy-policy",
+      "quote": "during transmission and once it is received. culture amp is iso27001 certified. however, please note that transmitting information over the interne",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/subprocessor-list",
+      "quote": "Subprocessor list | Culture Amp",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/privacy-policy",
+      "quote": "on. privacy policy overview general terms ai addendum data processing addendum security addendum subprocessor list privacy policy ai acceptable use policy",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/subprocessor-list",
+      "quote": "culture amp including confluence, jira and trello. usa gdpr dpa and sccs in place. view privacy policy⁠ (opens in a new tab) amazon web s",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/privacy-policy",
+      "quote": "rence endpoints may be located within aws or google cloud-available regions, depending on the model and infrastructure. access to bedrock or vertex is via culture amp managed vpcs",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/privacy-policy",
+      "quote": "ministrators, respondents and individual feedback users we retain your personal information for as long as we provide our services to the customer and until the customer requests us to delete your personal information, o",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/privacy-policy",
+      "quote": "y of our platform, contact our information security team at security@cultureamp.com . (b) where your personal information is located we have server",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.cultureamp.com/company/legal/privacy-policy",
+      "quote": "es, europe and australia. your personal information will be hosted in the servers opted for by your company. however, as some of our offices and serv",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.cultureamp.com/company/legal/privacy-policy",
+    "security": "https://www.cultureamp.com/company/trust",
+    "trustCenter": null,
+    "subprocessors": "https://www.cultureamp.com/company/legal/subprocessor-list",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.cultureamp.com/company/legal/privacy-policy",
+    "https://www.cultureamp.com/company/trust",
+    "https://www.cultureamp.com/company/legal/subprocessor-list",
+    "https://www.cultureamp.com/company/legal",
+    "https://www.cultureamp.com/company/legal/terms",
+    "https://www.cultureamp.com/company/legal/ai-addendum"
+  ],
+  "robotsSkipped": [
+    "https://trust.cultureamp.com/"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:49:39.061Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

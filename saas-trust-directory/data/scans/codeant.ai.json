@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "codeant.ai",
+  "reachable": true,
+  "homeUrl": "https://codeant.ai/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://codeant.ai/external-security",
+      "quote": "External Security: See What Attackers See | CodeAnt AI",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://codeant.ai/privacy-policy",
+      "quote": "deal advisers and auditors why legal, accounting, and soc 2 and hipaa audits examples law firms, accountants, auditors authorities",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://codeantai.trust.site/subprocessors",
+      "quote": "CodeAnt AI, Inc. - Approved Subprocessors List | By Sprinto",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://codeant.ai/privacy-policy",
+      "quote": "ren, other services, changes and contact terms of service data processing agreement legal codeant ai privacy policy effective date: november 6, 2026 privac",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://codeant.ai/privacy-policy",
+      "quote": "respond within the time the law allows: one month under the gdpr and uk gdpr, and 45 days under us state laws, each extendable where the law per",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://codeant.ai/privacy-policy",
+      "quote": "rest of this policy, is our notice at collection under the california consumer privacy act and similar state laws. in the past 12 months we collected the categories below",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://codeant.ai/privacy-policy",
+      "quote": "rict data minimization: we collect only what we need, never train ai models on your data, and delete what we no longer need. our commitments are set",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://codeant.ai/privacy-policy",
+      "quote": "we delete on a schedule. every category of data has a fixed retention period ( section 8 ), and we delete or de-identify it when that period ends. 8. you stay in control. customers choose where their data is processed,",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://codeant.ai/privacy-policy",
+      "quote": "5 bryant st., unit 403, san francisco, ca 94107, usa. email security@codeant.ai with the subject line “privacy request”. 2. information we collect",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://codeant.ai/dpa",
+      "quote": "er if it believes an instruction infringes data protection laws, or if law requires it to process customer personal data in another way, unless the law prohibits that notice. 4. c",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://codeant.ai/privacy-policy",
+    "security": "https://codeant.ai/external-security",
+    "trustCenter": null,
+    "subprocessors": "https://codeantai.trust.site/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://codeant.ai/privacy-policy",
+    "https://codeant.ai/external-security",
+    "https://codeantai.trust.site/subprocessors",
+    "https://codeant.ai/dpa",
+    "https://codeant.ai/terms-and-conditions"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:56:23.678Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

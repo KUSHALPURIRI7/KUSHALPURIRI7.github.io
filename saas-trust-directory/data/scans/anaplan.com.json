@@ -1,0 +1,124 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "anaplan.com",
+  "reachable": true,
+  "homeUrl": "https://www.anaplan.com/",
+  "score": 7,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.anaplan.com/",
+      "quote": "Anaplan Assurance Profile",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.anaplan.com/",
+      "quote": "2-31t20:58:31.071370+00:00 certifications soc 1 type 2, soc 2 type 2 iso-27001, 27017, 27018, 27701, & 42001 csa trusted cloud provider",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.anaplan.com/privacy-statement/",
+      "quote": "anaplan adopts this notice and statement to comply with the california consumer privacy act of 2018 and its regulations (“ccpa”) and the subsequent california privacy righ",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.anaplan.com/privacy-statement/",
+      "quote": "zation anaplan retail intelligence sense high-variance retail demand with specialized ai models that help you interpret demand swings, adjust faster, and make more informed p",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.anaplan.com/privacy-statement/",
+      "quote": "ts customers and in compliance with applicable law. we will retain your data for as long as your account is active or as needed to provide you with services. we will retai",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.anaplan.com/privacy-statement/",
+      "quote": "mpromised), please contact us&nbsp;at&nbsp;<a href=\\\"mailto:security@anaplan.com\\\">security@anaplan.com</a>.<br>\\r\\n&nbsp;</p>\\r\\n<h4><b>platform dat",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.anaplan.com/terms-of-use/",
+      "quote": "t to the following terms and conditions and all applicable laws.</p>\\r\\n<p>by accessing and using this site, you accept the following terms and conditions, without limitation",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.anaplan.com/privacy-statement/",
+    "security": "https://trust.anaplan.com/",
+    "trustCenter": "https://trust.anaplan.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.anaplan.com/privacy-statement/",
+    "https://trust.anaplan.com/",
+    "https://www.anaplan.com/terms-of-use/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 38,
+  "scannedAt": "2027-01-01T08:15:54.032Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

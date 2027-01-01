@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "singlestore.com",
+  "reachable": true,
+  "homeUrl": "https://www.singlestore.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.singlestore.com/security/",
+      "quote": "SingleStore Security, Compliance and Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.singlestore.com/security/",
+      "quote": "rust at singlestore. singlestore helios® is iso 27001 and soc 2 type 2 certified. data is encrypted at rest and in transit, access runs through",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.singlestore.com/security/",
+      "quote": "mpliance and trust at singlestore. singlestore helios® is iso 27001 and soc 2 type 2 certified. data is encrypted at rest and in transit, access ru",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://aws.amazon.com/compliance/sub-processors/",
+      "quote": "Amazon Web Services (AWS) Sub-processors",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://aws.amazon.com/compliance/sub-processors/",
+      "quote": "-processors that aws has engaged in accordance with the aws data processing addendum (aws dpa) to provide processing activities on customer data (as defined in the",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.singlestore.com/privacy-notice/",
+      "quote": "on to the information described in our privacy notice , the california consumer privacy act of 2018 (as amended by the california privacy rights act of 2020) (“ccpa”) requ",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://aws.amazon.com/compliance/sub-processors/",
+      "quote": "ices appsync connects applications to events, data, and ai models with graphql eventbridge builds event-driven apps at scale across aws, saa",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.singlestore.com/privacy-notice/",
+      "quote": "information” section of the privacy notice. retention we retain personal information for as long as necessary to provide the services and fulfill the transactions you have requested, comply",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.singlestore.com/privacy-notice/",
+      "quote": "change language english system status privacy terms legal responsible disclosure © singlestore, inc.",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.singlestore.com/privacy-notice/",
+      "quote": "o the laws of your country. specifically, while our website servers are located in the united states, and our affiliated companies and third party service provide",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.singlestore.com/privacy-notice/",
+    "security": "https://www.singlestore.com/security/",
+    "trustCenter": null,
+    "subprocessors": "https://aws.amazon.com/compliance/sub-processors/",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.singlestore.com/privacy-notice/",
+    "https://www.singlestore.com/eu-uk-privacy-notice/",
+    "https://www.singlestore.com/security/",
+    "https://aws.amazon.com/compliance/sub-processors/",
+    "https://www.singlestore.com/legal/",
+    "https://www.singlestore.com/terms/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 31,
+  "scannedAt": "2027-01-01T07:50:25.227Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "vercel.com",
+  "reachable": true,
+  "homeUrl": "https://vercel.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.vercel.com/",
+      "quote": "Vercel Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://security.vercel.com/",
+      "quote": "application development, visit vercel.com . compliance soc 2 iso/iec 27001 pci dss hipaa hitech gdpr ccpa cpra eu-us dpf s",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://security.vercel.com/",
+      "quote": "tion development, visit vercel.com . compliance soc 2 iso/iec 27001 pci dss hipaa hitech gdpr ccpa cpra eu-us dpf swiss-us dpf uk",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://security.vercel.com/?itemName=legal&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+      "quote": "Vercel Trust Center",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://vercel.com/legal/privacy-notice",
+      "quote": "erms support terms enterprise service level agreement data processing addendum business associate agreement dora addendum notices and license informatio",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://vercel.com/legal/privacy-notice",
+      "quote": "personal information under data privacy laws, including the general data protection regulation (\"gdpr\"). vercel acts as a data controller for personal information that we co",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://security.vercel.com/",
+      "quote": "soc 2 iso/iec 27001 pci dss hipaa hitech gdpr ccpa cpra eu-us dpf swiss-us dpf uk extension to eu-us dpf pipeda dsa",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://vercel.com/legal/privacy-notice",
+      "quote": "and services, such as browser type and settings, device details (e.g., device type, screen size, operating system, model, model number), language preferences, internet service provider, mobile network",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://vercel.com/legal/privacy-notice",
+      "quote": "es with your consent . how we retain your information we retain your information for the minimum necessary period to fulfill our legal and contractual obligations, develop our sites and service",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://security.vercel.com/",
+      "quote": "dards supplier code of conduct data privacy cookies data breach notifications data privacy officer view more access control data access int",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://vercel.com/.well-known/security.txt",
+      "quote": "Contact: https://hackerone.com/vercel",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://vercel.com/legal/privacy-notice",
+      "quote": "ly responsible for ensuring compliance with all applicable laws and regulations with respect to their end users, including notifying their end users of their personal information collectio",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://vercel.com/legal/privacy-notice",
+    "security": "https://vercel.com/security",
+    "trustCenter": "https://security.vercel.com/",
+    "subprocessors": "https://security.vercel.com/?itemName=legal&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "securityTxt": "https://vercel.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://vercel.com/legal/privacy-notice",
+    "https://vercel.com/legal/job-applicant-privacy-notice",
+    "https://security.vercel.com/",
+    "https://vercel.com/security",
+    "https://security.vercel.com/?itemName=legal&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57",
+    "https://vercel.com/legal/terms",
+    "https://vercel.com/legal/dpa",
+    "https://vercel.com/legal/acceptable-use-policy",
+    "https://vercel.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:46:05.493Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

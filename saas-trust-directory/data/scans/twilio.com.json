@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "twilio.com",
+  "reachable": true,
+  "homeUrl": "https://www.twilio.com/en-us",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/security",
+      "quote": "Secure Communications with Twilio | Twilio",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/security",
+      "quote": "ment, and sendgrid. hipaa eligible products & services soc 2, type ii soc 2, type i pci dss level 1 pci dss level 4 binding corporate ru",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/legal/privacy",
+      "quote": "ned by policies built on industry best practices, including iso 27001 and nist standards. more information about our security measures can be foun",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/legal/sub-processors",
+      "quote": "Twilio Sub-Processors | Twilio",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/legal/privacy",
+      "quote": "country specific requirements data protection addendum (dpa) security overview service level agreements advisory services terms",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/legal/sub-processors",
+      "quote": "services usa*, eu, au aws compliance program ; aws gdpr centre ; aws supplementary measures addendum ; blog aws email (sendgr",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/legal/privacy",
+      "quote": "tifying account takeovers and signs of spam or bot attacks; training ai/ml models to recognize evolving security vulnerabilities and fraud signatures;",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/privacy",
+      "quote": "why data retention and deletion at twilio: learn how we retain data and how to delete your data security overview: learn how we protect and secure your data r",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/security",
+      "quote": "stroke-linecap=\"round\" stroke-linejoin=\"round\"/> </svg> \"> vulnerability disclosure program ensuring the security and integrity of the twilio platform is critic",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.twilio.com/en-us/privacy",
+      "quote": "a in ways that are consistent with current data protection laws and your wishes as a customer. the pillars of twilio data protection privacy by design global protec",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.twilio.com/en-us/privacy",
+    "security": "https://www.twilio.com/en-us/security",
+    "trustCenter": null,
+    "subprocessors": "https://www.twilio.com/en-us/legal/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.twilio.com/en-us/privacy",
+    "https://www.twilio.com/en-us/legal/privacy",
+    "https://www.twilio.com/en-us/security",
+    "https://www.twilio.com/en-us/legal/sub-processors",
+    "https://www.twilio.com/en-us/legal/tos",
+    "https://www.twilio.com/en-us/legal/impressum-germany",
+    "https://www.twilio.com/en-us/legal/binding-corporate-rules"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 29,
+  "scannedAt": "2027-01-01T08:19:56.099Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

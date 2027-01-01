@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "plausible.io",
+  "reachable": true,
+  "homeUrl": "https://plausible.io/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://plausible.io/security",
+      "quote": "Security Practices | Plausible Analytics",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://plausible.io/privacy",
+      "quote": "sible acts as a data controller. for more details, see our data processing agreement . as a visitor to the plausible.io website the privacy of our website visitor",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://plausible.io/privacy",
+      "quote": "at plausible analytics, we are committed to complying with gdpr, ccpa, pecr and other privacy regulations on our website and in our analytics p",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://plausible.io/privacy",
+      "quote": "ausible analytics, we are committed to complying with gdpr, ccpa, pecr and other privacy regulations on our website and in our analytics product",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://plausible.io/privacy",
+      "quote": "y help us draft replies. anthropic doesn’t use this data to train its ai models. nolt (optional) : product feedback, only if you submit feedback for v",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://plausible.io/privacy",
+      "quote": "approved by the european commission. retention of data we retain your information for as long as your account is active and as necessary to provide you with the service. we do not retain personal data longer than ne",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://plausible.io/dpa",
+      "quote": "sary. plausible analytics will notify the customer of any data breach without undue delay (no later than 48 hours) and take appropriate mitigation steps. plausible analytics processes data on",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://plausible.io/security.txt",
+      "quote": "Contact: security@plausible.io",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://plausible.io/privacy",
+      "quote": "and run it yourself if you want to. eu-hosted built and hosted in the eu. your data never leaves european-owned infrastructure. who it's for e",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://plausible.io/privacy",
+    "security": "https://plausible.io/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://plausible.io/security.txt"
+  },
+  "pagesChecked": [
+    "https://plausible.io/privacy",
+    "https://plausible.io/security",
+    "https://plausible.io/terms",
+    "https://plausible.io/dpa",
+    "https://plausible.io/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 15,
+  "scannedAt": "2027-01-01T07:47:57.535Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

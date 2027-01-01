@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "clickhouse.com",
+  "reachable": true,
+  "homeUrl": "https://clickhouse.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.clickhouse.com/",
+      "quote": "ClickHouse Trust center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.clickhouse.com/",
+      "quote": "dpr hipaa iso/iec 27001 iso/iec 27001 soa pci dss soc 2 type 2 iso/iec 27701 documents all public private get access bulk down",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.clickhouse.com/",
+      "quote": "mentation. compliance ccpa eu-us dpf gdpr hipaa iso/iec 27001 iso/iec 27001 soa pci dss soc 2 type 2 iso/iec 27701 documents all",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://clickhouse.com/legal/agreements/subprocessors",
+      "quote": "ClickHouse Sub-Processors and Affiliates | ClickHouse",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://clickhouse.com/legal/agreements/subprocessors",
+      "quote": "endum clickhouse security cloud preview addendum customer data processing addendum subprocessors clickhouse cloud and clickhouse byoc subprocessors langfuse cl",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://clickhouse.com/legal/privacy-policy",
+      "quote": "table below. processing purpose relevant third parties gdpr legal basis site operation and services delivery clickhouse affiliates ser",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://clickhouse.com/legal/privacy-policy",
+      "quote": "state privacy laws including, to the extent applicable, the california consumer privacy act of 2018, as amended (“ccpa”) the colorado privacy act (cpa), the connecticut da",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://clickhouse.com/legal/privacy-policy",
+      "quote": "our website(s), e.g., to attend an event, watch a video, obtain training or get access to a whitepaper, and includes information such as your first and",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://clickhouse.com/legal/privacy-policy",
+      "quote": "v/ , where you can view clickhouse’s certifications. data retention. we retain personal information for as long as necessary to fulfill the purposes for which we collected it, including for the purposes o",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.clickhouse.com/",
+      "quote": "e security standards view more data privacy cookies data breach notifications employee privacy training view more access control data access",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://clickhouse.com/.well-known/security.txt",
+      "quote": "Contact: mailto:security@clickhouse.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://trust.clickhouse.com/",
+      "quote": "eviewed the cryptography used across clickhouse security on aws, in both our hosted and customer-operated deployments, under the same two risk classes (key exchange and au",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://clickhouse.com/legal/privacy-policy",
+    "security": "https://clickhouse.com/security",
+    "trustCenter": "https://trust.clickhouse.com/",
+    "subprocessors": "https://clickhouse.com/legal/agreements/subprocessors",
+    "securityTxt": "https://clickhouse.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://clickhouse.com/legal/privacy-policy",
+    "https://clickhouse.com/legal/privacy-policy/archive/20250422",
+    "https://trust.clickhouse.com/",
+    "https://clickhouse.com/security",
+    "https://clickhouse.com/legal/agreements/subprocessors",
+    "https://clickhouse.com/legal/trademark-policy",
+    "https://clickhouse.com/legal/clickhouse-general-terms-and-conditions",
+    "https://trust.clickhouse.com/?itemUid=94fe1ff9-5aa1-42c6-ab43-98033d745722&source=click",
+    "https://clickhouse.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 19,
+  "scannedAt": "2027-01-01T08:16:31.985Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

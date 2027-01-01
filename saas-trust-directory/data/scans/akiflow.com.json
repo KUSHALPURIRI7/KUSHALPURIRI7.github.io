@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "akiflow.com",
+  "reachable": true,
+  "homeUrl": "https://akiflow.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://product.akiflow.com/help/articles/9413118-security",
+      "quote": "Security - Akiflow",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://product.akiflow.com/help/articles/9413118-security",
+      "quote": "e accounts to ensure access to personal data. do you have soc ii / iso 27001 / compliance with ferpa requirements? we currently don’t have the",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://product.akiflow.com/help/articles/9413118-security",
+      "quote": "s to ensure access to personal data. do you have soc ii / iso 27001 / compliance with ferpa requirements? we currently don’t have these certifica",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://akiflow.com/sub-processors",
+      "quote": "Sub Processors - Akiflow",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://product.akiflow.com/help/articles/9413118-security",
+      "quote": "currently don’t have these certifications. do you have a data processing agreement (dpa)? yes, please send our support team a message in order to get a dpa sign",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://akiflow.com/terms-of-service",
+      "quote": "tegrations, and third-party ai services akiflow may make available application programming interfaces (apis), model context protocol (\"mcp\") servers, and other interoperability mechanisms that al",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://akiflow.com/privacy-policy",
+      "quote": "“do not track” requests. 16. data retention akiflow will retain personal information we process on behalf of our customers or collect directly from our customers for as long as needed to provide service to our customers,",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://product.akiflow.com/help/articles/9413118-security",
+      "quote": "privacy policy privacy policy addendum for ai features vulnerability disclosure policy your privacy and data security are crucial to us at akiflow, and we co",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://akiflow.com/privacy-policy",
+      "quote": "lized storage. secure hosting facilities : our servers are hosted in premises that uphold stringent security measures, safeguarding against unauthor",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://akiflow.com/privacy-policy",
+    "security": "https://product.akiflow.com/help/articles/9413118-security",
+    "trustCenter": null,
+    "subprocessors": "https://akiflow.com/sub-processors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://akiflow.com/privacy-policy",
+    "https://product.akiflow.com/help/articles/9413118-security",
+    "https://akiflow.com/sub-processors",
+    "https://akiflow.com/terms-of-service"
+  ],
+  "robotsSkipped": [
+    "https://akiflow.com/legal/subprocessors"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 19,
+  "scannedAt": "2027-01-01T07:52:25.331Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

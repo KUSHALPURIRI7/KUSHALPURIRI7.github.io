@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "variance.com",
+  "reachable": true,
+  "homeUrl": "https://www.variance.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.variance.com/",
+      "quote": "Variance Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.variance.com/",
+      "quote": "equest access to our security documentation. compliance soc 2 type 2 ccpa gdpr iso/iec 27001 pci dss v4.0.1 documents all public",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.variance.com/",
+      "quote": "documentation. compliance soc 2 type 2 ccpa gdpr iso/iec 27001 pci dss v4.0.1 documents all public private get access bulk download",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.variance.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+      "quote": "Variance Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://trust.variance.com/",
+      "quote": "ecurity documentation. compliance soc 2 type 2 ccpa gdpr iso/iec 27001 pci dss v4.0.1 documents all public private get access",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://trust.variance.com/",
+      "quote": "o our security documentation. compliance soc 2 type 2 ccpa gdpr iso/iec 27001 pci dss v4.0.1 documents all public private get",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.variance.com/security",
+      "quote": "ownership you stay in control of your data we do not train models across customers by default you control how long data is retained based on y",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.variance.com/privacy",
+      "quote": "er's instructions with regard to the data at issue. we will retain such personal data pursuant to our retention policy and will retain it as necessary to comply with our legal obligations, resolve disputes, and enforce o",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.variance.com/terms-of-use",
+      "quote": "y third party, and only in a manner that complies with all laws that apply to you. if your use of the services is prohibited by applicable laws, then you aren't authorized t",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.variance.com/privacy",
+    "security": "https://www.variance.com/security",
+    "trustCenter": "https://trust.variance.com/",
+    "subprocessors": "https://trust.variance.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.variance.com/privacy",
+    "https://trust.variance.com/",
+    "https://www.variance.com/security",
+    "https://trust.variance.com/?itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+    "https://www.variance.com/terms-of-use",
+    "https://trust.variance.com/?itemUid=d04f3376-ffef-40fd-badb-d9b4d9e6b8ab&source=click",
+    "https://trust.variance.com/?itemName=legal&source=click"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:54:49.734Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

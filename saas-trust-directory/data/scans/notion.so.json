@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "notion.so",
+  "reachable": true,
+  "homeUrl": "https://www.notion.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "Notion Security & Compliance | SOC 2 Certified, trusted by Enterprises",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "notion security & compliance | soc 2 certified, trusted by enterprises product how to enterprise resources not",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "multiple, annual, industry standard audits including soc 2, iso 27001, ismap, bsi c5, and more! all audit reports are available on the notion trust c",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "d security, and processes data only under our instructions. subprocessor list privacy-by-design notion embeds privacy by design across the data lifecycle,",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "d the technical and organisational security measures in our data processing addendum . notion also operates a shared responsibility model to ensure that notion and",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "design across the data lifecycle, with controls aligned to gdpr and ccpa and independently attested to against iso 27701 and iso 27018. ccpa",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "cross the data lifecycle, with controls aligned to gdpr and ccpa and independently attested to against iso 27701 and iso 27018. ccpa notion c",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "ion about the technical and organizational measures notion maintains to protect customer data, review our security exhibit and the technical and organisational security meas",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": "u decide what data to enter into the platform, and what you retain and delete, with backup controls for continuity.” back up your data data residency ensu",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://app.notion.com/security.txt",
+      "quote": "Contact: https://www.notion.so/Responsible-Disclosure-Policy-5f18bb6b86804eaf989c006131778b9c",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.notion.com/security",
+      "quote": ", with backup controls for continuity.” back up your data data residency ensure your data is stored in your specified region. available to enterprise c",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": null,
+    "security": "https://www.notion.com/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://app.notion.com/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.notion.com/security",
+    "https://app.notion.com/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [
+    "No privacy policy page was found; text signals were checked on the pages that were reachable."
+  ],
+  "requests": 39,
+  "scannedAt": "2027-01-01T07:47:36.464Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

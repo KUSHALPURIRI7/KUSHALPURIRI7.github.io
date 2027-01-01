@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "monday.com",
+  "reachable": true,
+  "homeUrl": "https://monday.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.monday.com/",
+      "quote": "monday.com security compliance hub",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.monday.com/",
+      "quote": "and industry best practices, such as iso 27001, iso 27018, soc 2 and owasp top 10. searching and content cards use the 'search items' at the",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.monday.com/",
+      "quote": "nternational standards and industry best practices, such as iso 27001, iso 27018, soc 2 and owasp top 10. searching and content cards use the 'se",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://monday.com/l/privacy/sub-processors-subsidiaries-support/",
+      "quote": "Sub-Processors, Subsidiaries & Support - monday.com Legal Portal",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://monday.com/l/privacy/privacy-policy/",
+      "quote": ", subsidiaries & support privacy policy cookie policy data processing addendum (dpa) customer standard contractual clauses (scc) (controller to processors)",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://monday.com/l/privacy/privacy-policy/",
+      "quote": "or) hipaa business associate agreement monday.com & the gdpr and uk gdpr monday.com & the ccpa monday.com & the australian privacy act",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://monday.com/l/privacy/privacy-policy/",
+      "quote": "ment monday.com & the gdpr and uk gdpr monday.com & the ccpa monday.com & the australian privacy act monday.com & brazil’s lgpd monday",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://monday.com/l/privacy/privacy-policy/",
+      "quote": ". monday.com is the “data processor” of personal data contained in customer data, as submitted or otherwise collected by our customers and their users to their",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://monday.com/l/privacy/privacy-policy/",
+      "quote": "enforcement powers of the federal trade commission. data retention : we may retain your personal data for as long as it is reasonably needed to maintain and expand our relationship and provide you",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.monday.com/",
+      "quote": "processing agreement view more data privacy cookies data breach notifications employee security and privacy training product security audit log",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.monday.com/",
+      "quote": "deletion encryption-at-rest view more app security responsible disclosure application penetration testing code analysis view more reports archi",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://monday.com/l/privacy/privacy-policy/",
+      "quote": "f the changes. sale and sharing under us data protection laws : under some us data protection laws, like the ccpa, our disclosure of certain internet activit",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://monday.com/l/privacy/privacy-policy/",
+    "security": "https://monday.com/trustcenter",
+    "trustCenter": "https://trust.monday.com/",
+    "subprocessors": "https://monday.com/l/privacy/sub-processors-subsidiaries-support/",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://monday.com/l/privacy/privacy-policy/",
+    "https://trust.monday.com/",
+    "https://monday.com/trustcenter",
+    "https://monday.com/l/privacy/sub-processors-subsidiaries-support/",
+    "https://monday.com/w/departments/legal",
+    "https://monday.com/l/",
+    "https://monday.com/l/privacy/monday-com-is-gdpr-ready/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 29,
+  "scannedAt": "2027-01-01T07:49:31.896Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

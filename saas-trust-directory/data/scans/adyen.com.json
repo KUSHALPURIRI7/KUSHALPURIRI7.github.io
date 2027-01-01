@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "adyen.com",
+  "reachable": true,
+  "homeUrl": "https://www.adyen.com/",
+  "score": 7,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.adyen.com/",
+      "quote": "Adyen Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.adyen.com/",
+      "quote": "nfidence. announcements dec 23, 2026, 20:16 utc latest soc 2 report for october 2025 to september 2026 we have just published our latest s",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.adyen.com/",
+      "quote": "th an unqualified audit opinion. badges soc 2 type ii iso 27001:2022 pci soc 1 type ii isae 3402 type ii iso pci:dss pci:ssc docu",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.adyen.com/privacy-policy/compliance-obligations",
+      "quote": "dyen platform, including by using automated systems such as machine learning models that detect risks, fraud metrics and patterns, and verify the origins of your",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.adyen.com/privacy-policy/compliance-obligations",
+      "quote": "y laundering, and counter-terrorism financing. however, the retention period may vary depending on local regulatory requirements. data that we have collecte",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.adyen.com/.well-known/security.txt",
+      "quote": "Contact: mailto:responsibledisclosure@adyen.com",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.adyen.com/privacy-policy",
+      "quote": "right to opt-out of profiling: as defined under privacy laws, adyen may profile customers to determine their eligibility for certain financial products, or to offe",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.adyen.com/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.adyen.com/",
+    "subprocessors": null,
+    "securityTxt": "https://www.adyen.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.adyen.com/privacy-policy",
+    "https://www.adyen.com/privacy-policy/compliance-obligations",
+    "https://www.adyen.com/privacy-policy/other",
+    "https://trust.adyen.com/",
+    "https://www.adyen.com/legal",
+    "https://www.adyen.com/legal/adyen-terms-and-conditions",
+    "https://www.adyen.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 23,
+  "scannedAt": "2027-01-01T07:47:58.038Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "lucid.co",
+  "reachable": true,
+  "homeUrl": "https://lucid.co/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.lucid.co/",
+      "quote": "Lucid Software Trust Center | Powered by Conveyor",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.lucid.co/",
+      "quote": "irap iso 27001:2022 iso 27701 iso 42001 pci sig soc 2 type ii tx-ramp quick summary one or more annual third-party audit(s) h",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.lucid.co/",
+      "quote": "ed badges ccpa csa fedramp moderate gdpr irap iso 27001:2022 iso 27701 iso 42001 pci sig soc 2 type ii tx-ramp quick summ",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://lucid.co/eu-personal-data-sub-processor-list",
+      "quote": "Lucid Software Inc. Sub-Processor List | Lucid",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://trust.lucid.co/",
+      "quote": "rs list available has cyber insurance will enter into a dpa has a bug bounty or vulnerability disclosure program deletes customer data",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://trust.lucid.co/",
+      "quote": "are not impacted badges ccpa csa fedramp moderate gdpr irap iso 27001:2022 iso 27701 iso 42001 pci sig soc 2 type ii t",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://trust.lucid.co/",
+      "quote": "s, services, and infrastructure are not impacted badges ccpa csa fedramp moderate gdpr irap iso 27001:2022 iso 27701 iso 42001",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://lucid.co/security",
+      "quote": "cid as part of user feedback. customer data is not used to train any generative ai models available to third parties. lucid stores anonymized and redacted prompts and respons",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.lucid.co/",
+      "quote": "lable has cyber insurance will enter into a dpa has a bug bounty or vulnerability disclosure program deletes customer data on request has an",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://lucid.co/security",
+      "quote": "ses, and controls. lucid is powered by amazon web services (aws), the industry’s leading provider of secure computing infrastructure. we choose aws because",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://lucid.co/privacy",
+    "security": "https://lucid.co/security",
+    "trustCenter": "https://trust.lucid.co/",
+    "subprocessors": "https://lucid.co/eu-personal-data-sub-processor-list",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://lucid.co/privacy",
+    "https://trust.lucid.co/",
+    "https://lucid.co/security",
+    "https://lucid.co/eu-personal-data-sub-processor-list",
+    "https://lucid.co/legal",
+    "https://lucid.co/legal-rss.xml",
+    "https://lucid.co/tos"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 17,
+  "scannedAt": "2027-01-01T08:18:42.050Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

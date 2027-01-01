@@ -1,0 +1,132 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "hackerrank.com",
+  "reachable": true,
+  "homeUrl": "https://www.hackerrank.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/",
+      "quote": "HackerRank - Online Coding Tests and Technical Interviews",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/sub-processor-list",
+      "quote": "Sub-processor list",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/privacy",
+      "quote": "ion agreement service level agreement sub-processor list data processing addendum technical and organizational measures professional services addendum hacker",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/privacy",
+      "quote": "all confirm my choices 8. your rights in your data 8.1. gdpr (european economic area) if you are located in the european economic area, you",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/privacy",
+      "quote": "cc third party share or sale of personal data under the cpra, you have the right to opt-out of the sale or sharing of your personal informat",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/privacy",
+      "quote": "i features for the purpose of uniquely identifying you. no training on your data . we do not train any of our ai feature models on your personal data, nor do we authorize our third party provi",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/data-processing-addendum",
+      "quote": "ackerrank, except to the extent applicable law requires the retention of any personal data. if customer does not notify hackerrank of customer's preferred choice within 30 days following termination of the agreement, hac",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/data-processing-addendum",
+      "quote": "s opposed to the processor). 11. security incidents 11.1. security incident notification. if hackerrank becomes aware of a security incident, hackerrank will notify customer without undue delay, and in any case, within s",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.hackerrank.com/about-us/terms-of-service",
+      "quote": "hackerrank. 6.2. international use hackerrank services are hosted in the united states. if you use hackerrank services from outside the united state",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.hackerrank.com/about-us/privacy",
+    "security": null,
+    "trustCenter": "https://www.hackerrank.com/",
+    "subprocessors": "https://www.hackerrank.com/about-us/sub-processor-list",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.hackerrank.com/about-us/privacy",
+    "https://www.hackerrank.com/",
+    "https://www.hackerrank.com/about-us/sub-processor-list",
+    "https://www.hackerrank.com/about-us/terms-of-service",
+    "https://www.hackerrank.com/about-us/responsible-ai",
+    "https://www.hackerrank.com/about-us/data-processing-addendum"
+  ],
+  "robotsSkipped": [
+    "https://www.hackerrank.com/profile/security",
+    "https://www.hackerrank.com/profile/security"
+  ],
+  "notes": [
+    "Skipped 2 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 29,
+  "scannedAt": "2027-01-01T07:50:24.963Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

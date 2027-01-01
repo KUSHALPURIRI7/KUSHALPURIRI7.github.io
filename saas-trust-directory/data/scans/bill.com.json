@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "bill.com",
+  "reachable": true,
+  "homeUrl": "https://www.bill.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.bill.com/security",
+      "quote": "Security LP",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.bill.com/privacy",
+      "quote": "industry standard attestations and have formal ssae18 soc1, soc2 and soc3 attestation reports. please be aware, however, that no security measur",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.bill.com/legal/terms-of-service",
+      "quote": ". ‍ 10. customer data and privacy 10.1 privacy notice and data processing addendum. customer’s use of the services is subject to bill’s privacy notice, available",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.bill.com/privacy/us-supplemental",
+      "quote": "tristique posuere. effective date: january 30, 2026 the california consumer privacy act of 2018 (“ccpa”) became effective on january 1, 2020, and created a variety of",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.bill.com/legal/terms-of-service",
+      "quote": "vices for benchmarking or competitive analysis, to build or train a competing product or service, or to build or train any other artificial intelligence model except with customer data. 5.4 enforc",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.bill.com/privacy",
+      "quote": "your consent. iv. how long we retain information we will retain your information as long as it is necessary to comply with our internal records retention and management policies and proce",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.bill.com/privacy/us-supplemental",
+      "quote": "purposes such as to provide the services to you, to detect security incidents, and protect against malicious or fraudulent actions. where legally required, we will obtain your consent for collecting this information. for",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.bill.com/security",
+      "quote": "avoid them report identity theft and get a recovery plan responsible disclosure program we take security seriously at bill and are deeply appreciative of the",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.bill.com/privacy",
+      "quote": "ce with anti-money laundering and anti-terrorism financing laws, “know your customer” regulations, and ofac sanctions requirements. ‍ we may also use informa",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.bill.com/privacy",
+    "security": "https://www.bill.com/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.bill.com/privacy",
+    "https://www.bill.com/privacy/consumer",
+    "https://www.bill.com/privacy/us-supplemental",
+    "https://www.bill.com/security",
+    "https://www.bill.com/legal/terms-of-service",
+    "https://www.bill.com/legal/bank-partners",
+    "https://www.bill.com/legal/spend-expense-terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T08:16:18.061Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

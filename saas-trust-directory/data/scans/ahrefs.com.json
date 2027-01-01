@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "ahrefs.com",
+  "reachable": true,
+  "homeUrl": "https://ahrefs.com/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal",
+      "quote": "cessing of customer personal data by ahrefs services llc. sub-processors list this details ahrefs’ sub-processors, their services provided, and their locati",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal/privacy-policy",
+      "quote": "protection laws. for more information, you can refer to our data processing addendum . notwithstanding the above, we may disclose or transfer information that is n",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal/privacy-policy",
+      "quote": "nal data protection act 2012, the regulation (eu) 2016/679 (general data protection regulation) and the california consumer privacy act of 2018 as amended by the california p",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal/privacy-policy",
+      "quote": "hts of the data subject 11. notice at collection under the california consumer privacy act 12. changes to our privacy policy privacy policy under the california consume",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal/privacy-policy",
+      "quote": "d services built on artificial intelligence such as through training of our machine learning models; marketing communications: to communicate marketing or advertising in",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal/privacy-policy",
+      "quote": "ection laws). 6. storage and retention of information we retain the information we collect for different periods of time depending on the type of information. unless otherwise required by da",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal/data-processing-addendum",
+      "quote": "ction in singapore, as may be amended from time to time; \"personal data breach\" means personal data or personal information (as defined under the applicable data protection law) that is subject to t",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://ahrefs.com/legal/data-processing-addendum",
+      "quote": "ta. to the extent required by applicable data protection laws, ahrefs shall notify the customer without undue delay upon becoming aware of any personal data breach. 4. i",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://ahrefs.com/legal/privacy-policy",
+    "security": null,
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://ahrefs.com/legal/privacy-policy",
+    "https://ahrefs.com/legal",
+    "https://ahrefs.com/legal/terms",
+    "https://ahrefs.com/legal/data-processing-addendum"
+  ],
+  "robotsSkipped": [
+    "https://trust.ahrefs.com/"
+  ],
+  "notes": [
+    "Skipped 1 URL(s) disallowed by robots.txt."
+  ],
+  "requests": 20,
+  "scannedAt": "2027-01-01T08:15:34.415Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

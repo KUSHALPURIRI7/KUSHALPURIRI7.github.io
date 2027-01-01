@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "paytm.com",
+  "reachable": true,
+  "homeUrl": "https://paytm.com/",
+  "score": 7,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://paytm.com/water-bill-payment/urban-improvement-trust-uit-bhiwadi",
+      "quote": "Water Bill Payment - Pay Online Water Bill at Paytm.com",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://paytm.com/company/privacy-policy",
+      "quote": "as been made in line with the compliance requirements under iso 27001. 3. what personal data does paytm collect? paytm collects and processes you",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://paytm.com/company/privacy-policy",
+      "quote": "latory, statutory and management reporting and to develop, maintain and implement risk management models. to comply with judgments, decrees, directions and orders issued by courts, t",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://paytm.com/company/privacy-policy",
+      "quote": "rotected. 10. how long does paytm keep your data? paytm retains your personal data for as long as necessary to fulfil the purposes for which it was collected and to comply with applicable",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://paytm.com/company/terms-and-conditions",
+      "quote": "y necessary to prevent an ongoing fraud, an illegality or a security incident, paytm may act forthwith and shall notify you promptly thereafter. 20.3 paytm may discontinue the facility, or the avai",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://paytm.com/company/privacy-policy",
+      "quote": "about us 24x7 help partner with us grievance policy blog bug bounty privacy terms & conditions become a seller & earn paytm for business be safe",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://paytm.com/company/privacy-policy",
+      "quote": "he information technology act, 2000 , and other applicable laws of india, subject to the exclusive jurisdiction of courts of new delhi. further, this privacy statement has bee",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://paytm.com/company/privacy-policy",
+    "security": "https://paytm.com/water-bill-payment/urban-improvement-trust-uit-bhiwadi",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://paytm.com/company/privacy-policy",
+    "https://paytm.com/company/lending-privacy-policy",
+    "https://paytm.com/water-bill-payment/urban-improvement-trust-uit-bhiwadi",
+    "https://paytm.com/company/terms-and-conditions",
+    "https://paytm.com/company/upi-terms-and-conditions"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 46,
+  "scannedAt": "2027-01-01T07:57:55.732Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

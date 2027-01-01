@@ -1,0 +1,125 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "signoz.io",
+  "reachable": true,
+  "homeUrl": "https://signoz.io/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.signoz.io/",
+      "quote": "SigNoz Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/privacy/",
+      "quote": "ll do the needful. for further information, please refer to soc ii policy- data retention policy available at https://trust.signoz.io/ . when we",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/privacy/",
+      "quote": "curity incident. sub-processing signoz shall maintain a list of subprocessors which shall include the identities of the subprocessors, their country of locat",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/privacy/",
+      "quote": "o/terms-of-service/ 15. your data protection rights under general data protection regulation (gdpr) if you are a resident of the european union (eu) and european economic",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/privacy/",
+      "quote": "ur web browser. 17. your data protection rights under the california consumer privacy act (ccpa) if you are a california resident, you are entitled to learn what data",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/terms-of-service/",
+      "quote": ". usage data and customer content may be used to develop, train, or enhance artificial intelligence or machine learning models that are part of saas platform and services, including third-party compo",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/privacy/",
+      "quote": "raud prevention purposes. we determine that the appropriate retention period for personal data is 180 days or 6 months, after consideration of factors such as the amount, nature, and sensitivity of",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/privacy/",
+      "quote": "tection laws. signoz agrees that upon becoming aware of a security incident, signoz shall notify the customer within a reasonable time. without prejudice to signoz’s obligat",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://signoz.io/legal/privacy/",
+      "quote": "licy, unless required under the applicable data protection laws and in such a case signoz shall inform the customer of that legal requirement before processing, unless it is prohibited under",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://signoz.io/legal/privacy/",
+    "security": null,
+    "trustCenter": "https://trust.signoz.io/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://signoz.io/legal/privacy/",
+    "https://trust.signoz.io/",
+    "https://signoz.io/legal/",
+    "https://signoz.io/legal/terms-of-service/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 33,
+  "scannedAt": "2027-01-01T07:52:55.681Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "easol.com",
+  "reachable": true,
+  "homeUrl": "https://easol.com/",
+  "score": 8,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.easol.com/",
+      "quote": "Easol Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://easol.com/privacy-policy/",
+      "quote": "deliver easol teammates. these providers are listed on our sub-processors page and are bound by obligations that provide a level of data protection substantia",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://easol.com/privacy-policy/",
+      "quote": "of data protection laws, such as the european union (‘eu’) general data protection regulation 2016/679 (‘gdpr’) and the uk data protection act 2018, and the california consu",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://easol.com/privacy-policy/",
+      "quote": "6/679 (‘gdpr’) and the uk data protection act 2018, and the california consumer privacy act, cal. civ. code §§ 1798.100 et. seq., as implemented and amended (‘ccpa’), for",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://easol.com/privacy-policy/",
+      "quote": "permit our artificial intelligence providers to use it to train their models. 06 third parties you understand and acknowledge that we use the services",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://easol.com/privacy-policy/",
+      "quote": "he united kingdom’s information commissioner’s office. 09 retention period easol operates an internal data retention policy. in respect of all personal",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://easol.com/security/",
+      "quote": "ble top exercises at least annually. in the event of a cybersecurity breach, we have an established process to track and notify all customers of loss or theft of, or unauthorized access to scoped data. we a",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://easol.com/privacy-policy/",
+      "quote": "mers (our ‘services’). for the purposes of data protection laws, such as the european union (‘eu’) general data protection regulation 2016/679 (‘gdpr’) and the uk data protecti",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://easol.com/privacy-policy/",
+    "security": "https://easol.com/security/",
+    "trustCenter": "https://trust.easol.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://easol.com/privacy-policy/",
+    "https://trust.easol.com/",
+    "https://easol.com/security/",
+    "https://easol.com/creator-terms/",
+    "https://easol.com/acceptable-use-terms/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 21,
+  "scannedAt": "2027-01-01T07:51:12.960Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

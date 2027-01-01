@@ -1,0 +1,130 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "didit.me",
+  "reachable": true,
+  "homeUrl": "https://didit.me/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://didit.me/security-compliance/",
+      "quote": "Security & Compliance, regulator-validated | Didit",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "l legal documents infrastructure for identity and fraud soc 2 · iso 27001 · ibeta pad level 2 · gdpr · mica · amld6 · dora -aligned recogni",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "documents infrastructure for identity and fraud soc 2 · iso 27001 · ibeta pad level 2 · gdpr · mica · amld6 · dora -aligned recognised by spain",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://didit.me/terms/sub-processors/",
+      "quote": "Sub-processors , Didit Protocol legal terms",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "and didit processes personal information under the relevant data processing agreement. categories of personal information collected in the last 12 months (ccpa cate",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "in section 13.6. 5. legal bases for processing where the general data protection regulation (gdpr), united kingdom gdpr, swiss data protection law, or similar laws apply,",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "ogies 11. model training, your opt-out 12. united states, california consumer privacy act (ccpa) / california privacy rights act (cpra) addendum 13. australia: privacy",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "e didit may process limited data to secure the platform, train and improve fraud-detection and verification models, comply with law, and establish, exercise, or defend legal claims. section 11",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "mation, are described in section 13.8. 8. retention didit retains personal data for as long as reasonably necessary for the purposes described in this privacy policy, including to: provide and s",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "ckly and within 30 days at the latest. if it is an eligible data breach, we will notify the oaic and the affected individuals as soon as practicable, as the notifiable data breaches scheme in part iiic of the privacy act",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://didit.me/.well-known/security.txt",
+      "quote": "Contact: mailto:security@didit.me",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://didit.me/terms/privacy-policy/",
+      "quote": "(aes-256) and in transit (tls 1.3), with key management in aws in the australian region; role-based access limited to the people who need it for their role, multi-fac",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://didit.me/terms/privacy-policy/",
+    "security": "https://didit.me/security-compliance/",
+    "trustCenter": null,
+    "subprocessors": "https://didit.me/terms/sub-processors/",
+    "securityTxt": "https://didit.me/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://didit.me/terms/privacy-policy/",
+    "https://didit.me/terms/verification-privacy-notice/",
+    "https://didit.me/terms/privacy-policy/v/v-november-9-2026/",
+    "https://didit.me/security-compliance/",
+    "https://didit.me/terms/sub-processors/",
+    "https://didit.me/terms/",
+    "https://didit.me/terms/business/",
+    "https://didit.me/terms/identity-verification/",
+    "https://didit.me/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T07:57:43.086Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "testrigor.com",
+  "reachable": true,
+  "homeUrl": "https://testrigor.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.testrigor.com/",
+      "quote": "testRigor testRigor Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://testrigor.com/privacy-policy",
+      "quote": "ted? we take security very seriously, which is why we are soc 2, hipaa, and iso/iec 27001:2022 compliant. we maintain measures intended to prot",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://testrigor.com/privacy-policy",
+      "quote": "urity very seriously, which is why we are soc 2, hipaa, and iso/iec 27001:2022 compliant. we maintain measures intended to protect your personal informat",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.testrigor.com/?__hsfp=1288459853&__hssc=210641418.1.1764441667317&__hstc=210641418.a120b6554bbd6941b59391e881c1932b.1764441667317.1764441667317.1764441667317.1&itemName=endpoint_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+      "quote": "testRigor testRigor Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://testrigor.com/privacy-policy",
+      "quote": "cy practices with respect to protected health information data processing agreement do not track contact us privacy notice testrigor knows that you care h",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://testrigor.com/privacy-policy",
+      "quote": "for data protection matters, pursuant to article 27 of the general data protection regulation of the european union. if you are in the european economic area, verasafe can b",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://testrigor.com/privacy-policy",
+      "quote": "our profile. notice to california users pursuant to the california consumer privacy act of 2018 (“ccpa”), natural persons who are california residents have certain rig",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://testrigor.com/privacy-policy",
+      "quote": "e of artificial intelligence (ai). we use both generative ai and large language models in connection with the services for a variety of purposes. we may utilize ai i",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://testrigor.com/privacy-policy",
+      "quote": "beyond the termination of our relationship with you. we may retain certain data as necessary to prevent fraud or future abuse, or for legitimate business purposes, such as",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.testrigor.com/",
+      "quote": "rivacy policy terms of service data privacy cookies data breach notifications data into system view more access control data access interna",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://testrigor.com/terms-of-use/",
+      "quote": "the state of california without regard to its conflict of laws provisions. the exclusive jurisdiction and venue of any action with respect to the subject matter of t",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://testrigor.com/privacy-policy",
+    "security": null,
+    "trustCenter": "https://trust.testrigor.com/",
+    "subprocessors": "https://trust.testrigor.com/?__hsfp=1288459853&__hssc=210641418.1.1764441667317&__hstc=210641418.a120b6554bbd6941b59391e881c1932b.1764441667317.1764441667317.1764441667317.1&itemName=endpoint_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://testrigor.com/privacy-policy",
+    "https://trust.testrigor.com/",
+    "https://trust.testrigor.com/?__hsfp=1288459853&__hssc=210641418.1.1764441667317&__hstc=210641418.a120b6554bbd6941b59391e881c1932b.1764441667317.1764441667317.1764441667317.1&itemName=endpoint_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&source=click",
+    "https://testrigor.com/terms-of-use/",
+    "https://trust.testrigor.com/?__hsfp=1288459853&__hssc=210641418.1.1764441667317&__hstc=210641418.a120b6554bbd6941b59391e881c1932b.1764441667317.1764441667317.1764441667317.1&itemName=legal&itemUid=e93626f7-10d6-4a6e-9e05-aad778472e5f&source=click",
+    "https://trust.testrigor.com/?__hsfp=1288459853&__hssc=210641418.1.1764441667317&__hstc=210641418.a120b6554bbd6941b59391e881c1932b.1764441667317.1764441667317.1764441667317.1&itemName=endpoint_security&itemUid=0d553957-8301-444e-a66f-3a7715270242&source=click"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 22,
+  "scannedAt": "2027-01-01T07:53:26.943Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

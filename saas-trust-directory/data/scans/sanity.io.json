@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "sanity.io",
+  "reachable": true,
+  "homeUrl": "https://www.sanity.io/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://www.sanity.io/security",
+      "quote": "Security & compliance | Sanity",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://www.sanity.io/security",
+      "quote": "not have a bug bounty program issuing rewards. compliance soc 2 type 2 sanity.io is a soc 2 type 2 certified provider. our soc 2 examination c",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://www.sanity.io/security",
+      "quote": "gular independent audits for a range of standards including iso 27001, iso 27017, iso 27018, soc 2, soc 3, csa star, hipaa, and pci dss. infrastruct",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.sanity.io/legal/dpa",
+      "quote": "ly authorizes sanity to engage subprocessors, including the subprocessors listed at https://www.sanity.io/third-party-sub-processors . sanity will enter into",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.sanity.io/legal/privacy",
+      "quote": "s trust and compliance privacy policy terms of service data processing addendum accessibility statement transparency statement security and compliance resp",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.sanity.io/legal/privacy",
+      "quote": "of the data protection law of the kingdom of norway, the eu general data protection regulation no. 2016/679 and uk gdpr (collectively, the \"gdpr\") as incorporated in norwegia",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.sanity.io/legal/privacy",
+      "quote": "al information regarding sanity’s practices pursuant to the california consumer privacy act of 2018 and its implementing regulations, as amended by the california privacy",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.sanity.io/legal/privacy",
+      "quote": "e. customer-controlled data may be deleted via our api. we retain a complete history of all changes to a dataset, including deleted documents, with a maximum retention period given by the project's plan. custom retention",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.sanity.io/legal/dpa",
+      "quote": "fy subscriber without undue delay after becoming aware of a security incident affecting personal data. sanity may provide information in phases as it becomes available. to the extent known and legally permitt",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.sanity.io/.well-known/security.txt",
+      "quote": "Contact: mailto:security@sanity.io",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.sanity.io/legal/privacy",
+      "quote": "n norwegian law, in addition to applicable data protection laws in the united states. terms that we use in this document like \"personal data\", \"processing\", \"data controller\" and \"da",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.sanity.io/legal/privacy",
+    "security": "https://www.sanity.io/security",
+    "trustCenter": null,
+    "subprocessors": null,
+    "securityTxt": "https://www.sanity.io/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://www.sanity.io/legal/privacy",
+    "https://www.sanity.io/security",
+    "https://www.sanity.io/legal/tos",
+    "https://www.sanity.io/legal/dpa",
+    "https://www.sanity.io/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 20,
+  "scannedAt": "2027-01-01T08:19:37.848Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

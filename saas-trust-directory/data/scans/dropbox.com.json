@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "dropbox.com",
+  "reachable": true,
+  "homeUrl": "https://www.dropbox.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.dropbox.com/",
+      "quote": "Dropbox Security & Compliance Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.dropbox.com/",
+      "quote": "tech iso/iec 27001 iso/iec 27001 soa pci dss ueta soc 2 type 2 soc 3 documents all public private get access bulk download r",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.dropbox.com/",
+      "quote": "a eidas esign act eu-us dpf gdpr hipaa hitech iso/iec 27001 iso/iec 27001 soa pci dss ueta soc 2 type 2 soc 3 documents all p",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.dropbox.com/?hubs_content=knowledge.hubspot.com%2Ffr%2Fget-started&hubs_content-cta=payments&itemName=application_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&product=dropboxsign&source=click",
+      "quote": "Dropbox Security & Compliance Trust Center",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://trust.dropbox.com/",
+      "quote": "tion. compliance ccpa eidas esign act eu-us dpf gdpr hipaa hitech iso/iec 27001 iso/iec 27001 soa pci dss ueta soc 2 t",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.dropbox.com/privacy",
+      "quote": "nter contact us privacy & terms cookie policy cookies & ccpa preferences ai principles sitemap learning resources resources blog eve",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://help.dropbox.com/security/privacy-policy-faq",
+      "quote": "s can be done manually by dropbox employee, or as part of a machine learning model that takes user search result selection as an input. we may build models that",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.dropbox.com/privacy",
+      "quote": "ick here to learn how to change your profile information . retention. when you sign up for an account with us, we’ll retain information you store on our services for as long as your account exists or as long as we need i",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.dropbox.com/",
+      "quote": "on cyber insurance view more data privacy cookies data breach notification data privacy overview view more access control password security",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.dropbox.com/",
+      "quote": "on data asset classification view more app security bug bounty application security code analysis view more corporate responsibility",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.dropbox.com/features/security",
+      "quote": "kingdom for eligible users of dropbox team plans. what is data residency? data residency refers to the physical location in which an organization’s da",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.dropbox.com/privacy",
+    "security": "https://www.dropbox.com/features/security",
+    "trustCenter": "https://trust.dropbox.com/",
+    "subprocessors": "https://trust.dropbox.com/?hubs_content=knowledge.hubspot.com%2Ffr%2Fget-started&hubs_content-cta=payments&itemName=application_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&product=dropboxsign&source=click",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.dropbox.com/privacy",
+    "https://help.dropbox.com/security/privacy-policy-faq",
+    "https://trust.dropbox.com/",
+    "https://www.dropbox.com/features/security",
+    "https://trust.dropbox.com/?hubs_content=knowledge.hubspot.com%2Ffr%2Fget-started&hubs_content-cta=payments&itemName=application_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&product=dropboxsign&source=click",
+    "https://www.dropbox.com/terms",
+    "https://www.dropbox.com/ai-principles",
+    "https://trust.dropbox.com/?hubs_content=knowledge.hubspot.com%2Ffr%2Fget-started&hubs_content-cta=payments&itemName=application_security&itemUid=d04f3376-ffef-40fd-badb-d9b4d9e6b8ab&product=dropboxsign&source=click"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T08:17:18.933Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

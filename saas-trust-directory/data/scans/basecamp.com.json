@@ -1,0 +1,123 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "basecamp.com",
+  "reachable": true,
+  "homeUrl": "https://basecamp.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/security",
+      "quote": "37signals — Security Overview",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/security",
+      "quote": "ved out of it as subservice organizations, and their fuller soc 2 type ii is available under nda. need a copy of our dpa or another questionnaire",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/privacy",
+      "quote": "37signals — Privacy Policy",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/privacy",
+      "quote": "s as subprocessors and hold them to the same gdpr-compliant data processing agreements as every other subprocessor. some of our products can be used with ai agents",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/privacy",
+      "quote": "these providers as subprocessors and hold them to the same gdpr-compliant data processing agreements as every other subprocessor. some of our",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/privacy",
+      "quote": "so sets out our commitments as a service provider under the california consumer privacy act and other u.s. state privacy laws, and our terms of service incorporate it for",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/privacy",
+      "quote": "that process your content, and we don’t use your content to train ai models. the ai providers we work with are also contractually prohibited from training their mo",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/privacy",
+      "quote": "for which it is processed. the length of time for which we retain information depends on the purposes for which we collected and use it and your choices, after which time we may delete and/or aggregate it. we may also re",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://37signals.com/policies/security",
+      "quote": "pened. we have processes and defenses in place to prevent data breaches. but in the unfortunate circumstances someone malicious does successfully mount an attack, we will immediately notify all affected customers. want t",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://37signals.com/policies/privacy",
+    "security": "https://37signals.com/policies/security",
+    "trustCenter": null,
+    "subprocessors": "https://37signals.com/policies/privacy",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://37signals.com/policies/privacy",
+    "https://37signals.com/policies/security"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 18,
+  "scannedAt": "2027-01-01T08:16:00.376Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

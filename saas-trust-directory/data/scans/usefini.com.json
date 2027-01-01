@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "usefini.com",
+  "reachable": true,
+  "homeUrl": "https://www.usefini.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://security.usefini.com/",
+      "quote": "Trust Center | Fini AI - Security, Compliance",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://security.usefini.com/",
+      "quote": "curity documentation. compliance gdpr iso/iec 27001 soc 2 fini is reviewed and trusted by us chamber foundation cover genius traini",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://security.usefini.com/",
+      "quote": "access to our security documentation. compliance gdpr iso/iec 27001 soc 2 fini is reviewed and trusted by us chamber foundation cover genius",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.usefini.com/security/subprocessors",
+      "quote": "Subprocessors | Fini AI",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.usefini.com/security/privacy-policy",
+      "quote": "nd-users). our handling of customer data is governed by our data processing addendum (dpa) , which takes precedence over this privacy policy for that data. by usin",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.usefini.com/security/privacy-policy",
+      "quote": "its absolute security. your data protection rights under general data protection regulation (gdpr) if you are a resident of the european union (eu) and european economic",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.usefini.com/security/privacy-policy",
+      "quote": "f your web browser. your data protection rights under the california consumer privacy act (ccpa) if you are a california resident, you are entitled to learn what data",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.usefini.com/security/privacy-policy",
+      "quote": ") we do not use customer data, in raw or derived form, to train or improve any foundational or shared models. per-instance learning is permitted only within the customer's dedicated envir",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.usefini.com/security/privacy-policy",
+      "quote": "ble law. retention of data website and account data. we retain personal data only for as long as necessary for the purposes set out in this privacy policy, or as required to comply with",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://security.usefini.com/",
+      "quote": "ts cyber insurance view more data privacy cookies data breach notifications data into system view more access control data access logging",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.usefini.com/security/terms-of-service",
+      "quote": "contact us enterprise customers : we offer tailored slas, data residency, and uptime commitments. if you have any questions about these terms or your r",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.usefini.com/security/privacy-policy",
+    "security": "https://security.usefini.com/",
+    "trustCenter": null,
+    "subprocessors": "https://www.usefini.com/security/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.usefini.com/security/privacy-policy",
+    "https://security.usefini.com/",
+    "https://www.usefini.com/security/subprocessors",
+    "https://www.usefini.com/security/fini-guarantee-terms",
+    "https://www.usefini.com/security/terms-of-service",
+    "https://www.usefini.com/security/data-processing-addendum"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 29,
+  "scannedAt": "2027-01-01T07:54:23.613Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

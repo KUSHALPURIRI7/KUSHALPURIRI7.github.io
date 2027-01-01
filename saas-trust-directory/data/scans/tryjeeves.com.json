@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "tryjeeves.com",
+  "reachable": true,
+  "homeUrl": "https://www.tryjeeves.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.tryjeeves.com/",
+      "quote": "Jeeves Inc Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.tryjeeves.com/",
+      "quote": "ting sensitive information. compliance pci dss v4.0.1 soc 2 type 2 jeeves inc is reviewed and trusted by sentinelone zscaler cloudfla",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+      "quote": "tionship are governed by the parties' program agreement and data processing addendum, which take precedence over this policy for that data. 5.6.5 retention, deleti",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+      "quote": "stomers. this section describes how, consistent with the eu general data protection regulation (article 22), the eu ai act, the colorado ai act, and other applicable automate",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+      "quote": "contract; legitimate interests; legal obligation develop, train, test, and improve ai/ml models and automated features (see section 5) legitimate interests; consen",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+      "quote": "try practice among ai providers - which commonly default to retaining api and interaction inputs and outputs for approximately 30 days for debugging, safety, and abuse-monitoring purposes, within a generally accept",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+      "quote": "acting on jeeves's behalf. jeeves will notify company of a security incident affecting company (a) where, and within the time, applicable law requires jeeves to notify company, including the brazilian general data protec",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.tryjeeves.com/",
+      "quote": "toring data backups encryption-at-rest app security responsible disclosure application penetration testing bot detection view more legal cyber i",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+      "quote": "ney laundering, counter-terrorist financing, and sanctions laws. you authorize us and our third-party service providers to verify the information you give us wit",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+    "security": "https://www.tryjeeves.com/security",
+    "trustCenter": "https://trust.tryjeeves.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://legal.tryjeeves.com/?_ga=2.81858965.2019397421.1695757539-1948971550.1661841337",
+    "https://trust.tryjeeves.com/",
+    "https://www.tryjeeves.com/security",
+    "https://www.tryjeeves.com/legal-notices",
+    "https://www.tryjeeves.com/legal-es",
+    "https://trust.tryjeeves.com/?_jsmcb=dmw472ftvvha17w&itemName=legal&itemUid=c5993fd0-a6e8-4f3c-b6a6-3f33be05856b&source=click"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 27,
+  "scannedAt": "2027-01-01T08:18:13.525Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

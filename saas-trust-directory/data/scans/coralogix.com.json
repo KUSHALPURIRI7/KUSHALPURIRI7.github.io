@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "coralogix.com",
+  "reachable": true,
+  "homeUrl": "https://coralogix.com/",
+  "score": 12,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.coralogix.com/",
+      "quote": "Coralogix Trust Center | Powered by SafeBase",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.coralogix.com/",
+      "quote": "standards. our controls are independently assessed through soc 2 type ii, and we are certified to iso/iec 27001, 27701, 27017, 27018 and 42001.",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://trust.coralogix.com/",
+      "quote": "tly assessed through soc 2 type ii, and we are certified to iso/iec 27001, 27701, 27017, 27018 and 42001. security and privacy are built into how we de",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://trust.coralogix.com/?itemName=application_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&next=%2F%2Fd261ab72wzzsk0.cloudfront.net&redirect=%2F%2Fd261ab72wzzsk0.cloudfront.net&source=click&url=%2F%2Fd261ab72wzzsk0.cloudfront.net",
+      "quote": "Coralogix Trust Center | Powered by SafeBase",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://coralogix.com/legal/privacy-policy/",
+      "quote": "© coralogix inc. 2026 system status privacy policy terms dpa website terms cookies security & compliance",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://coralogix.com/legal/privacy-policy/",
+      "quote": "s, regulations, or additional legal frameworks, such as the gdpr or the ccpa, two separate roles for parties involved in the processing of perso",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://coralogix.com/legal/privacy-policy/",
+      "quote": "ns, or additional legal frameworks, such as the gdpr or the ccpa, two separate roles for parties involved in the processing of personal data typ",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://trust.coralogix.com/",
+      "quote": "pci dss v4.0.1 gdpr hipaa dora eu-us dpf ccpa eu ai act coralogix is reviewed and trusted by nutanix miro lexisnexis via adobe",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://coralogix.com/legal/privacy-policy/",
+      "quote": "s by phone or in writing). please note that coralogix may retain candidate information submitted to it even after the applied position has been filled or closed for a reasonable time period. this is done so we could re-c",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://trust.coralogix.com/",
+      "quote": "processing agreement view more data privacy cookies data breach notifications data privacy officer view more access control access log manage",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://trust.coralogix.com/",
+      "quote": "of destruction data backups view more app security responsible disclosure application penetration testing code analysis view more ai ai securit",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://coralogix.com/legal/terms-conditions/",
+      "quote": "d between coralogix ltd., a company incorporated under the laws of israel, having its principal place of business at 21 aba hilel st., ramat gan, israel 5252213, or any of its affiliates (",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://coralogix.com/legal/privacy-policy/",
+    "security": null,
+    "trustCenter": "https://trust.coralogix.com/",
+    "subprocessors": "https://trust.coralogix.com/?itemName=application_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&next=%2F%2Fd261ab72wzzsk0.cloudfront.net&redirect=%2F%2Fd261ab72wzzsk0.cloudfront.net&source=click&url=%2F%2Fd261ab72wzzsk0.cloudfront.net",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://coralogix.com/legal/privacy-policy/",
+    "https://trust.coralogix.com/",
+    "https://trust.coralogix.com/?itemName=application_security&itemUid=e3fae2ca-94a9-416b-b577-5c90e382df57&next=%2F%2Fd261ab72wzzsk0.cloudfront.net&redirect=%2F%2Fd261ab72wzzsk0.cloudfront.net&source=click&url=%2F%2Fd261ab72wzzsk0.cloudfront.net",
+    "https://coralogix.com/legal/terms-conditions/",
+    "https://coralogix.com/legal/data-processing-agreement/",
+    "https://coralogix.com/legal/website-terms/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 26,
+  "scannedAt": "2027-01-01T07:49:05.332Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,128 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "bamboohr.com",
+  "reachable": true,
+  "homeUrl": "https://www.bamboohr.com/",
+  "score": 10,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.bamboohr.com/",
+      "quote": "BambooHR's Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://trust.bamboohr.com/",
+      "quote": "2026-12-17t17:12:13.019975+00:00 certifications soc 1 soc 2 type 2 pci dss eu - us dpf uk extension to eu-us dpf swiss-us dpf",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/legal/privacy-policy",
+      "quote": "or or service provider, please see our terms of service and data processing agreement . how we use and disclose personal information bamboohr will not disclose per",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/legal/privacy-policy",
+      "quote": "essible parts of our website and social media features 12. general data protection regulation compliance 13. data privacy framework 14. bamboohr customer information 15.",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/legal/privacy-policy",
+      "quote": "land’s federal act on data protection of 1992 (“fdap”), the california consumer privacy act (“ccpa”), the california privacy rights act (together with the ccpa, “cpra”), a",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/about-bamboohr/ai-principles",
+      "quote": "eatures and functionality that use artificial intelligence, machine learning, large language models, automated tools, and related technologies. certain features may use models or",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/legal/privacy-policy",
+      "quote": "hips. 3. how long do we keep your personal information we retain personal information about you necessary to fulfill the purpose for which that information was collected and if applicab",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/legal/terms-of-service",
+      "quote": "her party is required to notify individuals impacted by the security breach or regulatory agencies, the notifying party will provide the other party with an opportunity to review and approve the notification for accuracy",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/legal/security",
+      "quote": "data, prevent leaks, and block unauthorized access: active bug bounty program. web application firewall. input validation. 24/7 security managemen",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.bamboohr.com/legal/security",
+      "quote": "al hosting sites we host customer data in state-of-the-art data centers located in the united states, canada, or ireland, depending on the location and needs o",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.bamboohr.com/legal/privacy-policy",
+    "security": "https://www.bamboohr.com/legal/security",
+    "trustCenter": "https://trust.bamboohr.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.bamboohr.com/legal/privacy-policy",
+    "https://www.bamboohr.com/legal/california-privacy-notice",
+    "https://trust.bamboohr.com/",
+    "https://www.bamboohr.com/legal/security",
+    "https://www.bamboohr.com/about-bamboohr/ai-principles",
+    "https://www.bamboohr.com/legal",
+    "https://www.bamboohr.com/legal/terms-of-service"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 25,
+  "scannedAt": "2027-01-01T07:47:48.881Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

@@ -1,0 +1,126 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "kustomer.com",
+  "reachable": true,
+  "homeUrl": "https://www.kustomer.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.kustomer.com/",
+      "quote": "Kustomer Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/privacy/dpa/",
+      "quote": "dges and agrees that kustomer may (1) engage the authorized subprocessors listed on kustomer’s website at https://www.kustomer.com/compliance/subprocessors/ o",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/privacy/",
+      "quote": "and ccpa view hipaa compliance view sub-processors view data processing addendum view security view data subject request view candidate privacy statement vie",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/privacy/",
+      "quote": "y statement (platform) view privacy policy (website) view gdpr and ccpa view hipaa compliance view sub-processors view data processing adde",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/privacy/",
+      "quote": "nt (platform) view privacy policy (website) view gdpr and ccpa view hipaa compliance view sub-processors view data processing addendum view",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/privacy/dpa/",
+      "quote": "ere necessary, to deidentify or anonymize personal data, to train the ai and ml features of the services on behalf of client as part of the processing.",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/privacy/dpa/",
+      "quote": "nerally available to its business customers. kustomer shall retain such records for a period of three (3) years after the termination of the agreement. subject to and without limiting applica",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/privacy/dpa/",
+      "quote": "igations set forth in the agreement. 8.4 in the event of a personal data breach, kustomer shall, without undue delay, but no later than seventy-two (72) hours from kustomer’s actual knowledge of such personal data breach",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://www.kustomer.com/legal/website-terms-of-use/",
+      "quote": "protected by copyright, trademark, trade secret and other laws; and as between you and kustomer, kustomer owns and retains all rights in the websites and the kustomer content. kust",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://www.kustomer.com/privacy/",
+    "security": null,
+    "trustCenter": "https://trust.kustomer.com/",
+    "subprocessors": null,
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://www.kustomer.com/privacy/",
+    "https://trust.kustomer.com/",
+    "https://www.kustomer.com/legal/",
+    "https://www.kustomer.com/legal/website-terms-of-use/",
+    "https://www.kustomer.com/privacy/dpa/"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 35,
+  "scannedAt": "2027-01-01T08:18:35.844Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

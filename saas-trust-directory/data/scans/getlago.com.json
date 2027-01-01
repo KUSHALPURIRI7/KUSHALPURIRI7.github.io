@@ -1,0 +1,127 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "getlago.com",
+  "reachable": true,
+  "homeUrl": "https://getlago.com/",
+  "score": 9,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://getlago.com/security",
+      "quote": "Lago Security | Enterprise-Grade Protection",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://getlago.com/security",
+      "quote": "our data. conform to strict security regulations lago is soc 2 type ii certified and undergoes regular third-party penetration tests to preven",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": true,
+      "evidence": "https://getlago.com/legal/subprocessors",
+      "quote": "Sub-processors | Lago",
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://getlago.com/legal/subprocessors",
+      "quote": "ng platform. this list is maintained in accordance with our data processing agreement (dpa) and eu standard contractual clauses (sccs). lago will notify customers o",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://getlago.com/legal/privacy-policy",
+      "quote": "ee movement of such data, and repealing directive 95/46/ec (general data protection regulation) (the \"gdpr\"); the belgian law of 30 july 2018 on the protection of individual",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://getlago.com/legal/subprocessors",
+      "quote": "eu, depending on customer datacenter election mistral ai ai model inference for platform features. may process customer billing data and usage pa",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://getlago.com/legal/privacy-policy",
+      "quote": "ant to article 47 of the gdpr. 11. what are the applicable retention periods? 11.1. we ensure that your personal data are only kept for as long as necessa",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://getlago.com/security",
+      "quote": "tential vulnerability, please let us know by emailing us at security@getlago.com . security and deployment faq does lago update prepaid credit ba",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://getlago.com/glossary",
+      "quote": "repaid credits are a balance a customer buys up front and draws down as they consume, so usage is deducted from money already paid rather than invoiced afterwards. prepa",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://getlago.com/legal/privacy-policy",
+    "security": "https://getlago.com/security",
+    "trustCenter": null,
+    "subprocessors": "https://getlago.com/legal/subprocessors",
+    "securityTxt": null
+  },
+  "pagesChecked": [
+    "https://getlago.com/legal/privacy-policy",
+    "https://getlago.com/security",
+    "https://getlago.com/legal/subprocessors",
+    "https://getlago.com/glossary",
+    "https://getlago.com/legal/lago-cloud-terms",
+    "https://getlago.com/legal"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 14,
+  "scannedAt": "2027-01-01T08:18:36.194Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}

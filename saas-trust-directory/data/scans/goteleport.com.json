@@ -1,0 +1,129 @@
+{
+  "tool": "citetrust-trust-scanner",
+  "version": "0.1.0",
+  "domain": "goteleport.com",
+  "reachable": true,
+  "homeUrl": "https://goteleport.com/",
+  "score": 11,
+  "maxScore": 12,
+  "signals": [
+    {
+      "id": "trust_center_or_security_page",
+      "label": "Trust center or security page",
+      "pass": true,
+      "evidence": "https://trust.goteleport.com/",
+      "quote": "Teleport Trust Center",
+      "fix": "Publish a public security or trust page (for example /security or trust.example.com) that summarises your security program, certifications and documents."
+    },
+    {
+      "id": "soc2_claim",
+      "label": "SOC 2 claim",
+      "pass": true,
+      "evidence": "https://goteleport.com/security/",
+      "quote": "tools like dependabot and trivy . compliance we maintain soc 2 type ii, iso 27001, and hipaa security rule compliance for our cloud and self-h",
+      "fix": "If you have a SOC 2 report, say so on your security or trust page and explain how customers can request it. If you do not, do not claim it."
+    },
+    {
+      "id": "iso27001_claim",
+      "label": "ISO/IEC 27001 claim",
+      "pass": true,
+      "evidence": "https://goteleport.com/security/",
+      "quote": "ndabot and trivy . compliance we maintain soc 2 type ii, iso 27001, and hipaa security rule compliance for our cloud and self-hosted products, whi",
+      "fix": "If you hold ISO/IEC 27001 certification, state it on your security or trust page. If you do not, do not claim it."
+    },
+    {
+      "id": "subprocessor_list",
+      "label": "Subprocessor list",
+      "pass": false,
+      "evidence": null,
+      "quote": null,
+      "fix": "Publish a public list of your subprocessors (vendors that process customer data), with their purpose and location, and link it from your privacy policy or trust page."
+    },
+    {
+      "id": "dpa_available",
+      "label": "Data Processing Addendum (DPA)",
+      "pass": true,
+      "evidence": "https://goteleport.com/legal/tos/",
+      "quote": "g anything to the contrary in these terms or the applicable data processing addendum, teleport reserves the right to monitor customer's use of the software or saas",
+      "fix": "Offer a Data Processing Addendum (DPA) and link to it from your legal, privacy or trust page."
+    },
+    {
+      "id": "gdpr_mention",
+      "label": "GDPR mention",
+      "pass": true,
+      "evidence": "https://goteleport.com/legal/apply/job-applicant/",
+      "quote": "ions for processing criminal offence data set out in the uk gdpr and data protection act 2018 or, where you are in the eu, the eu gdpr and appli",
+      "fix": "If you serve people in the EU or UK, explain in your privacy policy how you handle personal data under the GDPR, including legal bases and data-subject rights."
+    },
+    {
+      "id": "ccpa_cpra_mention",
+      "label": "CCPA/CPRA mention",
+      "pass": true,
+      "evidence": "https://goteleport.com/legal/privacy/",
+      "quote": "a residents how we handle your personal information the california consumer privacy act (ccpa) requires that we make certain disclosures to california residents, inclu",
+      "fix": "If you serve California residents, add a CCPA/CPRA section to your privacy policy describing their rights and how to exercise them."
+    },
+    {
+      "id": "ai_data_disclosure",
+      "label": "AI data-use disclosure",
+      "pass": true,
+      "evidence": "https://goteleport.com/security/",
+      "quote": "ess controls, management, incident response, and more to detail how we protect customer data. public certificates & encryption keys use our signing certificates and publ",
+      "fix": "State clearly whether customer data is used to train AI or machine-learning models, and how customers can control that."
+    },
+    {
+      "id": "data_retention_stated",
+      "label": "Data retention stated",
+      "pass": true,
+      "evidence": "https://goteleport.com/legal/privacy/",
+      "quote": "tion about you, we may be required (by law or otherwise) to retain the personal information and not delete it. however, once those requirements are removed, we will delete personal information about you in accordance wit",
+      "fix": "Explain in your privacy policy how long you keep personal data, or the criteria you use to decide, and when it is deleted."
+    },
+    {
+      "id": "breach_notification",
+      "label": "Breach-notification commitment",
+      "pass": true,
+      "evidence": "https://goteleport.com/legal/security-addendum/",
+      "quote": "curity incident gravitational will promptly investigate a security incident upon discovery. to the extent permitted by applicable law, gravitational will notify customer of a security incident in accordance with the data",
+      "fix": "Add a clear commitment to notify affected customers and, where required, regulators after a personal data breach, ideally with a timeframe."
+    },
+    {
+      "id": "security_contact_or_vdp",
+      "label": "Security contact or vulnerability disclosure",
+      "pass": true,
+      "evidence": "https://goteleport.com/.well-known/security.txt",
+      "quote": "Contact: https://goteleport.com/security",
+      "fix": "Publish /.well-known/security.txt with a Contact field, and/or a vulnerability disclosure policy or security@ address."
+    },
+    {
+      "id": "data_residency_stated",
+      "label": "Data residency stated",
+      "pass": true,
+      "evidence": "https://goteleport.com/legal/tos/",
+      "quote": "al to ensure compliance with these terms of and applicable laws. if teleport reasonably suspects that customer’s account is being used for unlawful activities, including but not limited",
+      "fix": "State where customer data is hosted or stored (countries or cloud regions) on your privacy, security or subprocessors page."
+    }
+  ],
+  "pages": {
+    "privacy": "https://goteleport.com/legal/privacy/",
+    "security": "https://goteleport.com/security/",
+    "trustCenter": "https://trust.goteleport.com/",
+    "subprocessors": null,
+    "securityTxt": "https://goteleport.com/.well-known/security.txt"
+  },
+  "pagesChecked": [
+    "https://goteleport.com/legal/privacy/",
+    "https://goteleport.com/legal/apply/job-applicant/",
+    "https://trust.goteleport.com/",
+    "https://goteleport.com/security/",
+    "https://goteleport.com/legal/tos/",
+    "https://goteleport.com/legal/wtou/",
+    "https://goteleport.com/legal/security-addendum/",
+    "https://goteleport.com/.well-known/security.txt"
+  ],
+  "robotsSkipped": [],
+  "notes": [],
+  "requests": 26,
+  "scannedAt": "2027-01-01T07:50:34.079Z",
+  "disclaimer": "Automated check of public web pages only. Not a security audit, certification or legal opinion."
+}
