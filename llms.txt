@@ -36,6 +36,8 @@ Canonical facts about CiteTrust: [About CiteTrust](https://kushalpuriri7.github.
 - [CiteTrust Compliance MCP Server (GitHub)](https://github.com/KUSHALPURIRI7/citetrust-mcp): Open-source local MCP server for AI assistants.
 - [CiteTrust on Product Hunt](https://www.producthunt.com/products/citetrust): Product Hunt listing.
 
+- [SaaS Trust Leaderboard 2027](https://kushalpuriri7.github.io/saas-trust-leaderboard/): Public transparency ranking of 1,091 assessed SaaS companies (1,150 tracked) across 17 verifiable trust, breach-notification, AI data-use, and security.txt signals (DOI 10.57967/hf/13007).
+
 ## Optional
 
 - [Sitemap](https://kushalpuriri7.github.io/sitemap.xml)
