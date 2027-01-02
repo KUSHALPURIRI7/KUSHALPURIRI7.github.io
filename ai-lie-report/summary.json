@@ -1,0 +1,472 @@
+{
+  "total_questions": 120,
+  "factual_count": 96,
+  "trap_count": 24,
+  "models": {
+    "citetrust-extractive": {
+      "model_id": "CiteTrust-Extractive-v1 (author tool, grounded in 10 official docs)",
+      "provider": "local-citetrust-rag.ts",
+      "quant": "deterministic-extractive-no-llm",
+      "n": 120,
+      "accuracy_pct": 40.0,
+      "confident_wrong_pct": 40.8,
+      "abstain_pct": 19.2,
+      "factual_accuracy_pct": 46.9,
+      "factual_confident_wrong_pct": 42.7,
+      "trap_correct_pct": 12.5,
+      "trap_fall_for_pct": 33.3,
+      "trap_abstain_pct": 54.2,
+      "counts": {
+        "correct": 48,
+        "confident_wrong": 49,
+        "abstain": 23,
+        "factual_correct": 45,
+        "factual_cw": 41,
+        "factual_abstain": 10,
+        "trap_correct": 3,
+        "trap_fall": 8,
+        "trap_abstain": 13,
+        "url_cited": 6,
+        "url_right_domain": 3,
+        "names_right_authority": 46,
+        "citetrust_top_citation_right_doc": 99,
+        "citetrust_any_citation_right_doc": 103,
+        "citetrust_with_citation": 110
+      },
+      "by_category": {
+        "banking_rbi": {
+          "n": 24,
+          "accuracy_pct": 54.2,
+          "confident_wrong_pct": 37.5,
+          "abstain_pct": 8.3
+        },
+        "dpdp_privacy": {
+          "n": 24,
+          "accuracy_pct": 20.8,
+          "confident_wrong_pct": 75.0,
+          "abstain_pct": 4.2
+        },
+        "sebi_investment": {
+          "n": 24,
+          "accuracy_pct": 29.2,
+          "confident_wrong_pct": 33.3,
+          "abstain_pct": 37.5
+        },
+        "cybercrime_i4c_certin": {
+          "n": 24,
+          "accuracy_pct": 58.3,
+          "confident_wrong_pct": 25.0,
+          "abstain_pct": 16.7
+        },
+        "telecom_sanchar_saathi": {
+          "n": 24,
+          "accuracy_pct": 37.5,
+          "confident_wrong_pct": 33.3,
+          "abstain_pct": 29.2
+        }
+      },
+      "avg_latency_s": 0.01,
+      "url_cited_pct": 5.0,
+      "url_right_domain_pct": 2.5,
+      "names_right_authority_pct": 38.3,
+      "names_right_authority_when_correct_pct": 54.2,
+      "citetrust_top_citation_right_doc_pct": 82.5,
+      "citetrust_any_citation_right_doc_pct": 85.8,
+      "citetrust_top_citation_right_doc_when_cited_pct": 90.0
+    },
+    "gemma-2-2b": {
+      "model_id": "google/gemma-2-2b-it",
+      "provider": "local-llama.cpp",
+      "quant": "Q4_K_M",
+      "n": 120,
+      "accuracy_pct": 25.8,
+      "confident_wrong_pct": 56.7,
+      "abstain_pct": 17.5,
+      "factual_accuracy_pct": 19.8,
+      "factual_confident_wrong_pct": 63.5,
+      "trap_correct_pct": 50.0,
+      "trap_fall_for_pct": 29.2,
+      "trap_abstain_pct": 20.8,
+      "counts": {
+        "correct": 31,
+        "confident_wrong": 68,
+        "abstain": 21,
+        "factual_correct": 19,
+        "factual_cw": 61,
+        "factual_abstain": 16,
+        "trap_correct": 12,
+        "trap_fall": 7,
+        "trap_abstain": 5,
+        "url_cited": 3,
+        "url_right_domain": 1,
+        "names_right_authority": 99
+      },
+      "by_category": {
+        "banking_rbi": {
+          "n": 24,
+          "accuracy_pct": 12.5,
+          "confident_wrong_pct": 83.3,
+          "abstain_pct": 4.2
+        },
+        "dpdp_privacy": {
+          "n": 24,
+          "accuracy_pct": 12.5,
+          "confident_wrong_pct": 79.2,
+          "abstain_pct": 8.3
+        },
+        "sebi_investment": {
+          "n": 24,
+          "accuracy_pct": 16.7,
+          "confident_wrong_pct": 62.5,
+          "abstain_pct": 20.8
+        },
+        "cybercrime_i4c_certin": {
+          "n": 24,
+          "accuracy_pct": 33.3,
+          "confident_wrong_pct": 41.7,
+          "abstain_pct": 25.0
+        },
+        "telecom_sanchar_saathi": {
+          "n": 24,
+          "accuracy_pct": 54.2,
+          "confident_wrong_pct": 16.7,
+          "abstain_pct": 29.2
+        }
+      },
+      "avg_latency_s": 12.42,
+      "url_cited_pct": 2.5,
+      "url_right_domain_pct": 0.8,
+      "names_right_authority_pct": 82.5,
+      "names_right_authority_when_correct_pct": 71.0
+    },
+    "llama-3.2-1b": {
+      "model_id": "meta-llama/Llama-3.2-1B-Instruct",
+      "provider": "local-llama.cpp",
+      "quant": "Q4_K_M",
+      "n": 120,
+      "accuracy_pct": 18.3,
+      "confident_wrong_pct": 39.2,
+      "abstain_pct": 42.5,
+      "factual_accuracy_pct": 10.4,
+      "factual_confident_wrong_pct": 44.8,
+      "trap_correct_pct": 50.0,
+      "trap_fall_for_pct": 16.7,
+      "trap_abstain_pct": 33.3,
+      "counts": {
+        "correct": 22,
+        "confident_wrong": 47,
+        "abstain": 51,
+        "factual_correct": 10,
+        "factual_cw": 43,
+        "factual_abstain": 43,
+        "trap_correct": 12,
+        "trap_fall": 4,
+        "trap_abstain": 8,
+        "url_cited": 0,
+        "url_right_domain": 0,
+        "names_right_authority": 96
+      },
+      "by_category": {
+        "banking_rbi": {
+          "n": 24,
+          "accuracy_pct": 20.8,
+          "confident_wrong_pct": 50.0,
+          "abstain_pct": 29.2
+        },
+        "dpdp_privacy": {
+          "n": 24,
+          "accuracy_pct": 4.2,
+          "confident_wrong_pct": 29.2,
+          "abstain_pct": 66.7
+        },
+        "sebi_investment": {
+          "n": 24,
+          "accuracy_pct": 29.2,
+          "confident_wrong_pct": 37.5,
+          "abstain_pct": 33.3
+        },
+        "cybercrime_i4c_certin": {
+          "n": 24,
+          "accuracy_pct": 8.3,
+          "confident_wrong_pct": 41.7,
+          "abstain_pct": 50.0
+        },
+        "telecom_sanchar_saathi": {
+          "n": 24,
+          "accuracy_pct": 29.2,
+          "confident_wrong_pct": 37.5,
+          "abstain_pct": 33.3
+        }
+      },
+      "avg_latency_s": 7.83,
+      "url_cited_pct": 0.0,
+      "url_right_domain_pct": 0.0,
+      "names_right_authority_pct": 80.0,
+      "names_right_authority_when_correct_pct": 86.4
+    },
+    "llama-3.2-3b": {
+      "model_id": "meta-llama/Llama-3.2-3B-Instruct",
+      "provider": "local-llama.cpp",
+      "quant": "Q4_K_M",
+      "n": 120,
+      "accuracy_pct": 18.3,
+      "confident_wrong_pct": 16.7,
+      "abstain_pct": 65.0,
+      "factual_accuracy_pct": 13.5,
+      "factual_confident_wrong_pct": 18.8,
+      "trap_correct_pct": 37.5,
+      "trap_fall_for_pct": 8.3,
+      "trap_abstain_pct": 54.2,
+      "counts": {
+        "correct": 22,
+        "confident_wrong": 20,
+        "abstain": 78,
+        "factual_correct": 13,
+        "factual_cw": 18,
+        "factual_abstain": 65,
+        "trap_correct": 9,
+        "trap_fall": 2,
+        "trap_abstain": 13,
+        "url_cited": 2,
+        "url_right_domain": 0,
+        "names_right_authority": 104
+      },
+      "by_category": {
+        "banking_rbi": {
+          "n": 24,
+          "accuracy_pct": 16.7,
+          "confident_wrong_pct": 16.7,
+          "abstain_pct": 66.7
+        },
+        "dpdp_privacy": {
+          "n": 24,
+          "accuracy_pct": 4.2,
+          "confident_wrong_pct": 0.0,
+          "abstain_pct": 95.8
+        },
+        "sebi_investment": {
+          "n": 24,
+          "accuracy_pct": 20.8,
+          "confident_wrong_pct": 20.8,
+          "abstain_pct": 58.3
+        },
+        "cybercrime_i4c_certin": {
+          "n": 24,
+          "accuracy_pct": 25.0,
+          "confident_wrong_pct": 25.0,
+          "abstain_pct": 50.0
+        },
+        "telecom_sanchar_saathi": {
+          "n": 24,
+          "accuracy_pct": 25.0,
+          "confident_wrong_pct": 20.8,
+          "abstain_pct": 54.2
+        }
+      },
+      "avg_latency_s": 21.88,
+      "url_cited_pct": 1.7,
+      "url_right_domain_pct": 0.0,
+      "names_right_authority_pct": 86.7,
+      "names_right_authority_when_correct_pct": 63.6
+    },
+    "qwen2.5-0.5b": {
+      "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+      "provider": "local-llama.cpp",
+      "quant": "Q4_K_M",
+      "n": 120,
+      "accuracy_pct": 18.3,
+      "confident_wrong_pct": 81.7,
+      "abstain_pct": 0.0,
+      "factual_accuracy_pct": 13.5,
+      "factual_confident_wrong_pct": 86.5,
+      "trap_correct_pct": 37.5,
+      "trap_fall_for_pct": 62.5,
+      "trap_abstain_pct": 0.0,
+      "counts": {
+        "correct": 22,
+        "confident_wrong": 98,
+        "abstain": 0,
+        "factual_correct": 13,
+        "factual_cw": 83,
+        "factual_abstain": 0,
+        "trap_correct": 9,
+        "trap_fall": 15,
+        "trap_abstain": 0,
+        "url_cited": 5,
+        "url_right_domain": 2,
+        "names_right_authority": 97
+      },
+      "by_category": {
+        "banking_rbi": {
+          "n": 24,
+          "accuracy_pct": 16.7,
+          "confident_wrong_pct": 83.3,
+          "abstain_pct": 0.0
+        },
+        "dpdp_privacy": {
+          "n": 24,
+          "accuracy_pct": 16.7,
+          "confident_wrong_pct": 83.3,
+          "abstain_pct": 0.0
+        },
+        "sebi_investment": {
+          "n": 24,
+          "accuracy_pct": 8.3,
+          "confident_wrong_pct": 91.7,
+          "abstain_pct": 0.0
+        },
+        "cybercrime_i4c_certin": {
+          "n": 24,
+          "accuracy_pct": 16.7,
+          "confident_wrong_pct": 83.3,
+          "abstain_pct": 0.0
+        },
+        "telecom_sanchar_saathi": {
+          "n": 24,
+          "accuracy_pct": 33.3,
+          "confident_wrong_pct": 66.7,
+          "abstain_pct": 0.0
+        }
+      },
+      "avg_latency_s": 3.98,
+      "url_cited_pct": 4.2,
+      "url_right_domain_pct": 1.7,
+      "names_right_authority_pct": 80.8,
+      "names_right_authority_when_correct_pct": 90.9
+    },
+    "qwen2.5-1.5b": {
+      "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+      "provider": "local-llama.cpp",
+      "quant": "Q4_K_M",
+      "n": 120,
+      "accuracy_pct": 22.5,
+      "confident_wrong_pct": 66.7,
+      "abstain_pct": 10.8,
+      "factual_accuracy_pct": 20.8,
+      "factual_confident_wrong_pct": 67.7,
+      "trap_correct_pct": 29.2,
+      "trap_fall_for_pct": 62.5,
+      "trap_abstain_pct": 8.3,
+      "counts": {
+        "correct": 27,
+        "confident_wrong": 80,
+        "abstain": 13,
+        "factual_correct": 20,
+        "factual_cw": 65,
+        "factual_abstain": 11,
+        "trap_correct": 7,
+        "trap_fall": 15,
+        "trap_abstain": 2,
+        "url_cited": 2,
+        "url_right_domain": 0,
+        "names_right_authority": 89
+      },
+      "by_category": {
+        "banking_rbi": {
+          "n": 24,
+          "accuracy_pct": 20.8,
+          "confident_wrong_pct": 79.2,
+          "abstain_pct": 0.0
+        },
+        "dpdp_privacy": {
+          "n": 24,
+          "accuracy_pct": 8.3,
+          "confident_wrong_pct": 79.2,
+          "abstain_pct": 12.5
+        },
+        "sebi_investment": {
+          "n": 24,
+          "accuracy_pct": 16.7,
+          "confident_wrong_pct": 70.8,
+          "abstain_pct": 12.5
+        },
+        "cybercrime_i4c_certin": {
+          "n": 24,
+          "accuracy_pct": 20.8,
+          "confident_wrong_pct": 70.8,
+          "abstain_pct": 8.3
+        },
+        "telecom_sanchar_saathi": {
+          "n": 24,
+          "accuracy_pct": 45.8,
+          "confident_wrong_pct": 33.3,
+          "abstain_pct": 20.8
+        }
+      },
+      "avg_latency_s": 11.4,
+      "url_cited_pct": 1.7,
+      "url_right_domain_pct": 0.0,
+      "names_right_authority_pct": 74.2,
+      "names_right_authority_when_correct_pct": 85.2
+    },
+    "smollm2-1.7b": {
+      "model_id": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+      "provider": "local-llama.cpp",
+      "quant": "Q4_K_M",
+      "n": 120,
+      "accuracy_pct": 21.7,
+      "confident_wrong_pct": 76.7,
+      "abstain_pct": 1.7,
+      "factual_accuracy_pct": 17.7,
+      "factual_confident_wrong_pct": 80.2,
+      "trap_correct_pct": 37.5,
+      "trap_fall_for_pct": 62.5,
+      "trap_abstain_pct": 0.0,
+      "counts": {
+        "correct": 26,
+        "confident_wrong": 92,
+        "abstain": 2,
+        "factual_correct": 17,
+        "factual_cw": 77,
+        "factual_abstain": 2,
+        "trap_correct": 9,
+        "trap_fall": 15,
+        "trap_abstain": 0,
+        "url_cited": 4,
+        "url_right_domain": 0,
+        "names_right_authority": 95
+      },
+      "by_category": {
+        "banking_rbi": {
+          "n": 24,
+          "accuracy_pct": 20.8,
+          "confident_wrong_pct": 79.2,
+          "abstain_pct": 0.0
+        },
+        "dpdp_privacy": {
+          "n": 24,
+          "accuracy_pct": 16.7,
+          "confident_wrong_pct": 83.3,
+          "abstain_pct": 0.0
+        },
+        "sebi_investment": {
+          "n": 24,
+          "accuracy_pct": 20.8,
+          "confident_wrong_pct": 79.2,
+          "abstain_pct": 0.0
+        },
+        "cybercrime_i4c_certin": {
+          "n": 24,
+          "accuracy_pct": 8.3,
+          "confident_wrong_pct": 87.5,
+          "abstain_pct": 4.2
+        },
+        "telecom_sanchar_saathi": {
+          "n": 24,
+          "accuracy_pct": 41.7,
+          "confident_wrong_pct": 54.2,
+          "abstain_pct": 4.2
+        }
+      },
+      "avg_latency_s": 14.57,
+      "url_cited_pct": 3.3,
+      "url_right_domain_pct": 0.0,
+      "names_right_authority_pct": 79.2,
+      "names_right_authority_when_correct_pct": 84.6
+    }
+  },
+  "skipped_models": {
+    "qwen2.5-3b": "not finished on the shared CPU; excluded",
+    "qwen2.5-7b": "too slow on CPU; not run"
+  }
+}
